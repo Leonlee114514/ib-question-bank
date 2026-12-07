@@ -1,0 +1,986 @@
+[1/970] Bio Paper 1A HL TZA_698ba6cc.pdf                         fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.1s
+[2/970] Bio Paper 1A SL TZA_6bd56d06.pdf                         fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.1s
+[3/970] Bio Paper 1B HL TZA_02778c21.pdf                         fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.0s
+[4/970] Bio Paper 1B SL TZA_de3ba14b.pdf                         fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.0s
+[5/970] Bio Paper 2 HL TZA_defc5658.pdf                          fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.0s
+[6/970] Bio Paper 2 SL TZA_e76d6d34.pdf                          fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.0s
+[7/970] Biology HL Paper 1A TZA_7aa302e8.pdf                     fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.1s
+[8/970] Biology HL Paper 1B TZA_6ca4c8ab.pdf                     fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.0s
+[9/970] Biology paper 1 HL French_23d4b371.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=22  gfxQ=22  3.6s
+[10/970] Biology paper 1 HL French_322b96a0.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  3.9s
+[11/970] Biology paper 1 HL French_3d18d330.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  3.5s
+[12/970] Biology paper 1 HL French_4677eeff.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  3.1s
+[13/970] Biology paper 1 HL French_8874509f.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=21  gfxQ=21  2.9s
+[14/970] Biology paper 1 HL French_be456df3.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=28  gfxQ=28  24.2s
+[15/970] Biology paper 1 HL French_c13a328c.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=28  gfxQ=28  4.5s
+[16/970] Biology paper 1 HL French_c485c004.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=17  gfxQ=17  2.1s
+[17/970] Biology paper 1 HL German_50e5c5af.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=15  gfxQ=15  2.1s
+[18/970] Biology paper 1 HL German_cc62317b.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  2.0s
+[19/970] Biology paper 1 HL German_eff75895.pdf                   fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  2.2s
+[20/970] Biology paper 1 HL Spanish_17c862c4.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=22  gfxQ=22  2.9s
+[21/970] Biology paper 1 HL Spanish_19227dfc.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=20  gfxQ=20  3.8s
+[22/970] Biology paper 1 HL Spanish_30be2567.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=21  gfxQ=21  2.9s
+[23/970] Biology paper 1 HL Spanish_3275ad10.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  2.3s
+[24/970] Biology paper 1 HL Spanish_501fd644.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=30  gfxQ=30  4.7s
+[25/970] Biology paper 1 HL Spanish_6027fc1b.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  3.3s
+[26/970] Biology paper 1 HL Spanish_65224a0c.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  2.0s
+[27/970] Biology paper 1 HL Spanish_6a4e43aa.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  3.6s
+[28/970] Biology paper 1 HL Spanish_6bb9344b.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  3.0s
+[29/970] Biology paper 1 HL Spanish_751e4d8b.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=16  gfxQ=16  2.5s
+[30/970] Biology paper 1 HL Spanish_7de49eae.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.0s
+[31/970] Biology paper 1 HL Spanish_863f0b9a.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=26  gfxQ=26  5.1s
+[32/970] Biology paper 1 HL Spanish_86af5372.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=17  gfxQ=17  2.6s
+[33/970] Biology paper 1 HL Spanish_8de8291a.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=6   gfxQ=6   1.8s
+[34/970] Biology paper 1 HL Spanish_9bec4aaa.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  3.6s
+[35/970] Biology paper 1 HL Spanish_a8d5c4b3.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=16  gfxQ=16  2.4s
+[36/970] Biology paper 1 HL Spanish_aa9334b1.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  2.0s
+[37/970] Biology paper 1 HL Spanish_d3bba5c0.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=28  gfxQ=28  3.9s
+[38/970] Biology paper 1 HL Spanish_db2eed20.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=28  gfxQ=28  23.7s
+[39/970] Biology paper 1 HL Spanish_db8e4b0d.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   1.5s
+[40/970] Biology paper 1 HL Spanish_e0eb7f40.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=22  gfxQ=22  3.8s
+[41/970] Biology paper 1 HL Spanish_ec5cab14.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  3.6s
+[42/970] Biology paper 1 HL Spanish_ee946252.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  3.9s
+[43/970] Biology paper 1 HL Spanish_eef6efb4.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  3.3s
+[44/970] Biology paper 1 HL Spanish_f042af94.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  2.4s
+[45/970] Biology paper 1 HL Spanish_fa53a600.pdf                  fam=ib_num    chain=5   perfect=True  needsVLM=0   gfxQ=0   0.9s
+[46/970] Biology paper 1 HL Spanish_ff8040e3.pdf                  fam=ib_num    chain=40  perfect=True  needsVLM=15  gfxQ=15  2.3s
+[47/970] Biology paper 1 HL markscheme_050bfac4.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.2s
+[48/970] Biology paper 1 HL markscheme_0ccd87a5.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.2s
+[49/970] Biology paper 1 HL markscheme_46927e8a.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.2s
+[50/970] Biology paper 1 HL markscheme_4dc7d724.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.7s
+[51/970] Biology paper 1 HL markscheme_558b2860.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.7s
+[52/970] Biology paper 1 HL markscheme_663a8e5a.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.9s
+[53/970] Biology paper 1 HL markscheme_9120c57f.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.3s
+[54/970] Biology paper 1 HL markscheme_9355af31.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.3s
+[55/970] Biology paper 1 HL markscheme_963195e2.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.4s
+[56/970] Biology paper 1 HL markscheme_bd15c06c.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.4s
+[57/970] Biology paper 1 HL markscheme_ccb5a411.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.7s
+[58/970] Biology paper 1 HL markscheme_d9aeaadf.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.2s
+[59/970] Biology paper 1 HL markscheme_d9d7d738.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.3s
+[60/970] Biology paper 1 HL markscheme_f18580d4.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.3s
+[61/970] Biology paper 1 HL markscheme_fdf3158e.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.9s
+[62/970] Biology paper 1 HL_1ecf02c2.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  1.8s
+[63/970] Biology paper 1 HL_359f4e16.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=26  gfxQ=26  4.7s
+[64/970] Biology paper 1 HL_39fec292.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  3.0s
+[65/970] Biology paper 1 HL_3ae0c311.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=22  gfxQ=22  2.8s
+[66/970] Biology paper 1 HL_58127485.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  6.3s
+[67/970] Biology paper 1 HL_5ddcb6cb.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=13  gfxQ=13  1.9s
+[68/970] Biology paper 1 HL_5e80eb71.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  2.0s
+[69/970] Biology paper 1 HL_5ff9bbf6.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=30  gfxQ=30  4.0s
+[70/970] Biology paper 1 HL_7b50262c.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  3.1s
+[71/970] Biology paper 1 HL_8e001740.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=17  gfxQ=17  4.1s
+[72/970] Biology paper 1 HL_baa0540b.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=15  gfxQ=15  4.4s
+[73/970] Biology paper 1 HL_c3cb1f8a.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=6   gfxQ=6   3.0s
+[74/970] Biology paper 1 HL_d48e164f.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  4.6s
+[75/970] Biology paper 1 HL_df33abb7.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  4.2s
+[76/970] Biology paper 1 HL_f9bc1f3f.pdf                          fam=ib_num    chain=40  perfect=True  needsVLM=20  gfxQ=20  7.4s
+[77/970] Biology paper 1 SL French_1fbc4a4a.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  5.3s
+[78/970] Biology paper 1 SL French_20977a5b.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.0s
+[79/970] Biology paper 1 SL French_2316101c.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  4.1s
+[80/970] Biology paper 1 SL French_47390ce5.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.7s
+[81/970] Biology paper 1 SL French_6af2dd6e.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=14  gfxQ=14  3.4s
+[82/970] Biology paper 1 SL French_c302a5f3.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  4.2s
+[83/970] Biology paper 1 SL French_e8261726.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  6.8s
+[84/970] Biology paper 1 SL French_f5d2a423.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=21  gfxQ=21  47.8s
+[85/970] Biology paper 1 SL German_44b1f3d0.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=7   gfxQ=7   1.1s
+[86/970] Biology paper 1 SL German_da588aca.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  1.3s
+[87/970] Biology paper 1 SL German_e796c9c1.pdf                   fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  1.4s
+[88/970] Biology paper 1 SL Spanish_074a3e4c.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  4.2s
+[89/970] Biology paper 1 SL Spanish_1c32e27f.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  1.6s
+[90/970] Biology paper 1 SL Spanish_227754dd.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  1.6s
+[91/970] Biology paper 1 SL Spanish_3b51ac99.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  1.9s
+[92/970] Biology paper 1 SL Spanish_53b167ea.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  2.4s
+[93/970] Biology paper 1 SL Spanish_5bc1ff08.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  4.2s
+[94/970] Biology paper 1 SL Spanish_5e82c330.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.6s
+[95/970] Biology paper 1 SL Spanish_61d95f24.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  5.4s
+[96/970] Biology paper 1 SL Spanish_63e40ae7.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  6.2s
+[97/970] Biology paper 1 SL Spanish_6535b98e.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=7   gfxQ=7   2.8s
+[98/970] Biology paper 1 SL Spanish_6af1b709.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  3.1s
+[99/970] Biology paper 1 SL Spanish_6c9dc9c0.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=14  gfxQ=14  3.1s
+[100/970] Biology paper 1 SL Spanish_85ddfa0e.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  3.2s
+[101/970] Biology paper 1 SL Spanish_867aa3a8.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=18  gfxQ=18  7.3s
+[102/970] Biology paper 1 SL Spanish_8e8892db.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=21  gfxQ=21  82.7s
+[103/970] Biology paper 1 SL Spanish_93c9b56b.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=5   gfxQ=5   2.6s
+[104/970] Biology paper 1 SL Spanish_9c3693e6.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=10  gfxQ=10  2.7s
+[105/970] Biology paper 1 SL Spanish_b1b0e98f.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=18  gfxQ=18  4.1s
+[106/970] Biology paper 1 SL Spanish_b534f7e0.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  6.9s
+[107/970] Biology paper 1 SL Spanish_b9a7015a.pdf                  fam=ib_num    chain=1   perfect=True  needsVLM=1   gfxQ=1   1.6s
+[108/970] Biology paper 1 SL Spanish_bacbb8fa.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.3s
+[109/970] Biology paper 1 SL Spanish_c2c23f4d.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=9   gfxQ=9   3.6s
+[110/970] Biology paper 1 SL Spanish_c5ae3bc7.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=7   gfxQ=7   2.9s
+[111/970] Biology paper 1 SL Spanish_ca6b60ea.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  6.6s
+[112/970] Biology paper 1 SL Spanish_f78f1849.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  7.4s
+[113/970] Biology paper 1 SL Spanish_f964e663.pdf                  fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  3.2s
+[114/970] Biology paper 1 SL markscheme_178d7f18.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.4s
+[115/970] Biology paper 1 SL markscheme_211a33d8.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.6s
+[116/970] Biology paper 1 SL markscheme_45990810.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.7s
+[117/970] Biology paper 1 SL markscheme_4cf25c79.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.0s
+[118/970] Biology paper 1 SL markscheme_54f6e626.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[119/970] Biology paper 1 SL markscheme_65f88deb.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.9s
+[120/970] Biology paper 1 SL markscheme_75d22b83.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[121/970] Biology paper 1 SL markscheme_8c834dc2.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.5s
+[122/970] Biology paper 1 SL markscheme_968d2d89.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.4s
+[123/970] Biology paper 1 SL markscheme_a821d890.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.5s
+[124/970] Biology paper 1 SL markscheme_b9644bb6.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.0s
+[125/970] Biology paper 1 SL markscheme_bd463494.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[126/970] Biology paper 1 SL markscheme_f136a5d1.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.2s
+[127/970] Biology paper 1 SL markscheme_fae07b7c.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.0s
+[128/970] Biology paper 1 SL_12328112.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=7   gfxQ=7   3.0s
+[129/970] Biology paper 1 SL_2a557ddc.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=18  gfxQ=18  4.2s
+[130/970] Biology paper 1 SL_308cedc7.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  6.3s
+[131/970] Biology paper 1 SL_33d45a95.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  8.2s
+[132/970] Biology paper 1 SL_3c1e84c7.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  3.3s
+[133/970] Biology paper 1 SL_439e8d22.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  3.6s
+[134/970] Biology paper 1 SL_4bad798a.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=9   gfxQ=9   3.0s
+[135/970] Biology paper 1 SL_505b5331.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=9   gfxQ=9   2.9s
+[136/970] Biology paper 1 SL_7132bc35.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=10  gfxQ=10  2.7s
+[137/970] Biology paper 1 SL_b332d164.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  5.3s
+[138/970] Biology paper 1 SL_be54db31.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  4.2s
+[139/970] Biology paper 1 SL_c88c9974.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  6.7s
+[140/970] Biology paper 1 SL_ceafe177.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=14  gfxQ=14  3.3s
+[141/970] Biology paper 1 SL_e801791e.pdf                          fam=ib_num    chain=30  perfect=True  needsVLM=7   gfxQ=7   3.0s
+[142/970] Biology paper 1 TZ1 HL markscheme_079fcda9.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.2s
+[143/970] Biology paper 1 TZ1 HL markscheme_2189dca6.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.7s
+[144/970] Biology paper 1 TZ1 HL markscheme_290a1d6b.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[145/970] Biology paper 1 TZ1 HL markscheme_36e0f5a4.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.1s
+[146/970] Biology paper 1 TZ1 HL markscheme_382ae576.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.4s
+[147/970] Biology paper 1 TZ1 HL markscheme_51ea76da.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.6s
+[148/970] Biology paper 1 TZ1 HL markscheme_83bfafa5.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.4s
+[149/970] Biology paper 1 TZ1 HL markscheme_8818a9b2.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[150/970] Biology paper 1 TZ1 HL markscheme_89aa0fac.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.9s
+[151/970] Biology paper 1 TZ1 HL markscheme_9f4da9e4.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.3s
+[152/970] Biology paper 1 TZ1 HL markscheme_cd8aea9e.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.4s
+[153/970] Biology paper 1 TZ1 HL markscheme_e5332655.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.1s
+[154/970] Biology paper 1 TZ1 HL markscheme_f5138e75.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[155/970] Biology paper 1 TZ1 HL markscheme_fe5797b4.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.3s
+[156/970] Biology paper 1 TZ1 HL_02aa1e21.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  8.8s
+[157/970] Biology paper 1 TZ1 HL_3154e1bf.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=15  gfxQ=15  4.4s
+[158/970] Biology paper 1 TZ1 HL_3449bfe3.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=14  gfxQ=13  4.2s
+[159/970] Biology paper 1 TZ1 HL_3a2fd9ab.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=20  gfxQ=20  5.2s
+[160/970] Biology paper 1 TZ1 HL_40cc4f3d.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=11  gfxQ=11  3.6s
+[161/970] Biology paper 1 TZ1 HL_5851416c.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=23  gfxQ=23  6.3s
+[162/970] Biology paper 1 TZ1 HL_647ff9ba.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=16  gfxQ=16  7.1s
+[163/970] Biology paper 1 TZ1 HL_9b3e7dea.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=11  gfxQ=11  3.8s
+[164/970] Biology paper 1 TZ1 HL_ae97f7fd.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=14  gfxQ=14  4.1s
+[165/970] Biology paper 1 TZ1 HL_b49ae9a5.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=23  gfxQ=23  6.7s
+[166/970] Biology paper 1 TZ1 HL_cd2d4550.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=11  gfxQ=11  6.3s
+[167/970] Biology paper 1 TZ1 HL_e284b3e0.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  8.1s
+[168/970] Biology paper 1 TZ1 HL_e3f2b346.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  4.6s
+[169/970] Biology paper 1 TZ1 HL_f80985c3.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=13  gfxQ=13  3.6s
+[170/970] Biology paper 1 TZ1 SL markscheme_0a9aadc6.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.4s
+[171/970] Biology paper 1 TZ1 SL markscheme_0ca1bd46.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.1s
+[172/970] Biology paper 1 TZ1 SL markscheme_1bbe4d2d.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[173/970] Biology paper 1 TZ1 SL markscheme_4b2663ca.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.0s
+[174/970] Biology paper 1 TZ1 SL markscheme_7293e8ef.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[175/970] Biology paper 1 TZ1 SL markscheme_89ecd2c0.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.4s
+[176/970] Biology paper 1 TZ1 SL markscheme_a3ea456e.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.0s
+[177/970] Biology paper 1 TZ1 SL markscheme_a6dba043.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.9s
+[178/970] Biology paper 1 TZ1 SL markscheme_a7acfd69.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[179/970] Biology paper 1 TZ1 SL markscheme_a7c7bb5e.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.9s
+[180/970] Biology paper 1 TZ1 SL markscheme_d1f631ef.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.7s
+[181/970] Biology paper 1 TZ1 SL markscheme_e1b10004.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.7s
+[182/970] Biology paper 1 TZ1 SL markscheme_e5a5caf9.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.4s
+[183/970] Biology paper 1 TZ1 SL markscheme_e6eef7a7.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.4s
+[184/970] Biology paper 1 TZ1 SL markscheme_febbf2ac.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.1s
+[185/970] Biology paper 1 TZ1 SL_20f13482.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=15  gfxQ=15  3.9s
+[186/970] Biology paper 1 TZ1 SL_31d2826d.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  6.2s
+[187/970] Biology paper 1 TZ1 SL_3b2aa025.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=9   gfxQ=9   2.7s
+[188/970] Biology paper 1 TZ1 SL_47b66b84.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=10  gfxQ=10  4.0s
+[189/970] Biology paper 1 TZ1 SL_6b575194.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  6.7s
+[190/970] Biology paper 1 TZ1 SL_a3354a15.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  3.2s
+[191/970] Biology paper 1 TZ1 SL_a4ffd00a.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=7   gfxQ=7   2.7s
+[192/970] Biology paper 1 TZ1 SL_c4ca610c.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  6.1s
+[193/970] Biology paper 1 TZ1 SL_c5fb0b36.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  7.1s
+[194/970] Biology paper 1 TZ1 SL_d1fbcad7.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  4.6s
+[195/970] Biology paper 1 TZ1 SL_d67118ca.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  8.3s
+[196/970] Biology paper 1 TZ1 SL_db3bfa21.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=12  gfxQ=12  3.6s
+[197/970] Biology paper 1 TZ1 SL_dde1994f.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=18  gfxQ=18  8.2s
+[198/970] Biology paper 1 TZ1 SL_ddef2e24.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  4.5s
+[199/970] Biology paper 1 TZ1 SL_fbbb7298.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=7   gfxQ=7   3.0s
+[200/970] Biology paper 1 TZ2 HL French_37adceeb.pdf               fam=ib_num    chain=40  perfect=True  needsVLM=12  gfxQ=12  5.5s
+[201/970] Biology paper 1 TZ2 HL German_1fffb560.pdf               fam=ib_num    chain=40  perfect=True  needsVLM=14  gfxQ=14  6.2s
+[202/970] Biology paper 1 TZ2 HL German_41a2d99d.pdf               fam=ib_num    chain=40  perfect=True  needsVLM=12  gfxQ=12  4.7s
+[203/970] Biology paper 1 TZ2 HL Spanish_24d06cd0.pdf              fam=ib_num    chain=40  perfect=True  needsVLM=12  gfxQ=12  5.3s
+[204/970] Biology paper 1 TZ2 HL markscheme_06815ddf.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.7s
+[205/970] Biology paper 1 TZ2 HL markscheme_1a6846cc.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.6s
+[206/970] Biology paper 1 TZ2 HL markscheme_28142137.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.9s
+[207/970] Biology paper 1 TZ2 HL markscheme_4f8b9553.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.9s
+[208/970] Biology paper 1 TZ2 HL markscheme_62fcda44.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.7s
+[209/970] Biology paper 1 TZ2 HL markscheme_653c4e9b.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.9s
+[210/970] Biology paper 1 TZ2 HL markscheme_7f54291b.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.3s
+[211/970] Biology paper 1 TZ2 HL markscheme_b150702f.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.6s
+[212/970] Biology paper 1 TZ2 HL markscheme_cbb2fb45.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.0s
+[213/970] Biology paper 1 TZ2 HL markscheme_d7c5c26b.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.6s
+[214/970] Biology paper 1 TZ2 HL markscheme_e11fc011.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[215/970] Biology paper 1 TZ2 HL markscheme_f571d4dd.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.8s
+[216/970] Biology paper 1 TZ2 HL markscheme_f8f560dd.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.2s
+[217/970] Biology paper 1 TZ2 HL markscheme_fc2f472c.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.0s
+[218/970] Biology paper 1 TZ2 HL_03bc2c5e.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  8.6s
+[219/970] Biology paper 1 TZ2 HL_1ff55958.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=28  gfxQ=28  9.5s
+[220/970] Biology paper 1 TZ2 HL_31da92e7.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=12  gfxQ=12  4.8s
+[221/970] Biology paper 1 TZ2 HL_46a39bb4.pdf                      fam=ib_num    chain=5   perfect=True  needsVLM=0   gfxQ=0   1.9s
+[222/970] Biology paper 1 TZ2 HL_7830662a.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=22  gfxQ=22  8.0s
+[223/970] Biology paper 1 TZ2 HL_7d4e0a8e.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  5.0s
+[224/970] Biology paper 1 TZ2 HL_8d196761.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=16  gfxQ=16  4.5s
+[225/970] Biology paper 1 TZ2 HL_924141a5.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  7.5s
+[226/970] Biology paper 1 TZ2 HL_af39845e.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=15  gfxQ=15  4.6s
+[227/970] Biology paper 1 TZ2 HL_bde27898.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=21  gfxQ=21  6.5s
+[228/970] Biology paper 1 TZ2 HL_d42d4025.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  8.6s
+[229/970] Biology paper 1 TZ2 HL_d6e837a7.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=28  gfxQ=28  99.8s
+[230/970] Biology paper 1 TZ2 HL_f055129c.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=14  gfxQ=14  5.3s
+[231/970] Biology paper 1 TZ2 HL_f20c838d.pdf                      fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  5.6s
+[232/970] Biology paper 1 TZ2 SL French_f5ca66d5.pdf               fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  5.5s
+[233/970] Biology paper 1 TZ2 SL German_8e2563cd.pdf               fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  4.0s
+[234/970] Biology paper 1 TZ2 SL German_f2a12521.pdf               fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  3.9s
+[235/970] Biology paper 1 TZ2 SL Spanish_3f17db66.pdf              fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  4.0s
+[236/970] Biology paper 1 TZ2 SL markscheme_1f07d006.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.3s
+[237/970] Biology paper 1 TZ2 SL markscheme_23663fe7.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.8s
+[238/970] Biology paper 1 TZ2 SL markscheme_23effe8c.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[239/970] Biology paper 1 TZ2 SL markscheme_30be9f18.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.8s
+[240/970] Biology paper 1 TZ2 SL markscheme_913fb3cb.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.9s
+[241/970] Biology paper 1 TZ2 SL markscheme_94e6ec4a.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.9s
+[242/970] Biology paper 1 TZ2 SL markscheme_aaab9ad9.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[243/970] Biology paper 1 TZ2 SL markscheme_c2b2449e.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.6s
+[244/970] Biology paper 1 TZ2 SL markscheme_c3ca2bb8.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.7s
+[245/970] Biology paper 1 TZ2 SL markscheme_ccd604e1.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[246/970] Biology paper 1 TZ2 SL markscheme_dcc14cc0.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.5s
+[247/970] Biology paper 1 TZ2 SL markscheme_e5f788ad.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.5s
+[248/970] Biology paper 1 TZ2 SL markscheme_e9f900a8.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  0.7s
+[249/970] Biology paper 1 TZ2 SL markscheme_ebda59b5.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.6s
+[250/970] Biology paper 1 TZ2 SL markscheme_f440e060.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.0s
+[251/970] Biology paper 1 TZ2 SL_00e89c9c.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=12  gfxQ=12  3.8s
+[252/970] Biology paper 1 TZ2 SL_26ae3ee9.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.6s
+[253/970] Biology paper 1 TZ2 SL_2908acf2.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  3.9s
+[254/970] Biology paper 1 TZ2 SL_34abc758.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  4.1s
+[255/970] Biology paper 1 TZ2 SL_3a930922.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  3.1s
+[256/970] Biology paper 1 TZ2 SL_46d82674.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  3.1s
+[257/970] Biology paper 1 TZ2 SL_4e551f81.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  51.6s
+[258/970] Biology paper 1 TZ2 SL_571de07d.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  4.2s
+[259/970] Biology paper 1 TZ2 SL_6b3220dd.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=5   gfxQ=5   3.0s
+[260/970] Biology paper 1 TZ2 SL_7ba9fe9d.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  8.1s
+[261/970] Biology paper 1 TZ2 SL_83acfc0a.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.1s
+[262/970] Biology paper 1 TZ2 SL_9459368e.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  6.8s
+[263/970] Biology paper 1 TZ2 SL_9ff56e08.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=21  gfxQ=21  85.5s
+[264/970] Biology paper 1 TZ2 SL_d80cf55d.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=11  gfxQ=11  3.3s
+[265/970] Biology paper 1 TZ2 SL_f4d7996c.pdf                      fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.3s
+[266/970] Biology paper 1 [German] HL_175a9d8d.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=30  gfxQ=30  11.2s
+[267/970] Biology paper 1 [German] HL_18510c8a.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  7.9s
+[268/970] Biology paper 1 [German] HL_21a19bd5.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=22  gfxQ=22  9.5s
+[269/970] Biology paper 1 [German] HL_2ae7bf41.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=20  gfxQ=20  7.5s
+[270/970] Biology paper 1 [German] HL_2c0f89dd.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  8.3s
+[271/970] Biology paper 1 [German] HL_6e2c686c.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=17  gfxQ=17  5.2s
+[272/970] Biology paper 1 [German] HL_705e147c.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=28  gfxQ=28  8.3s
+[273/970] Biology paper 1 [German] HL_803640b3.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=26  gfxQ=26  10.9s
+[274/970] Biology paper 1 [German] HL_82a35615.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  9.2s
+[275/970] Biology paper 1 [German] HL_aae3a5b4.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  4.6s
+[276/970] Biology paper 1 [German] HL_b73f09e7.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  8.4s
+[277/970] Biology paper 1 [German] HL_b7682bbf.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  7.1s
+[278/970] Biology paper 1 [German] HL_cb70c125.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=18  gfxQ=18  6.2s
+[279/970] Biology paper 1 [German] HL_d38fd248.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=21  gfxQ=21  6.2s
+[280/970] Biology paper 1 [German] HL_d8bd7d34.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  7.3s
+[281/970] Biology paper 1 [German] HL_e0713dda.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=22  gfxQ=22  6.5s
+[282/970] Biology paper 1 [German] HL_fb740231.pdf                 fam=ib_num    chain=40  perfect=True  needsVLM=28  gfxQ=28  102.0s
+[283/970] Biology paper 1 [German] SL_0390329a.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  6.2s
+[284/970] Biology paper 1 [German] SL_1bea093e.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  8.4s
+[285/970] Biology paper 1 [German] SL_3058b3b8.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  6.0s
+[286/970] Biology paper 1 [German] SL_351898d6.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  5.2s
+[287/970] Biology paper 1 [German] SL_534c6e0c.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=21  gfxQ=21  84.3s
+[288/970] Biology paper 1 [German] SL_5ed79a52.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.0s
+[289/970] Biology paper 1 [German] SL_641c2080.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=18  gfxQ=18  7.3s
+[290/970] Biology paper 1 [German] SL_70e35452.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  7.2s
+[291/970] Biology paper 1 [German] SL_712a2808.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  5.4s
+[292/970] Biology paper 1 [German] SL_72843fbf.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  4.4s
+[293/970] Biology paper 1 [German] SL_8bf3092a.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=10  gfxQ=10  3.1s
+[294/970] Biology paper 1 [German] SL_94bae14f.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=14  gfxQ=14  3.3s
+[295/970] Biology paper 1 [German] SL_9b0f072b.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  8.8s
+[296/970] Biology paper 1 [German] SL_a319ad2a.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  4.8s
+[297/970] Biology paper 1 [German] SL_a792177d.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=16  gfxQ=16  6.8s
+[298/970] Biology paper 1 [German] SL_aecd162b.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  9.2s
+[299/970] Biology paper 1 [German] SL_bb4215d4.pdf                 fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  53.4s
+[300/970] Biology paper 1A TZ1 HL markscheme_3c8b2754.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.3s
+[301/970] Biology paper 1A TZ1 HL markscheme_f2857494.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.7s
+[302/970] Biology paper 1A TZ1 HL_d178fcbe.pdf                     fam=ib_num    chain=40  perfect=True  needsVLM=25  gfxQ=25  9.3s
+[303/970] Biology paper 1A TZ1 HL_e94e4246.pdf                     fam=ib_num    chain=40  perfect=True  needsVLM=22  gfxQ=22  10.1s
+[304/970] Biology paper 1A TZ1 SL markscheme_52b5dad0.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.4s
+[305/970] Biology paper 1A TZ1 SL markscheme_ba1c4451.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.5s
+[306/970] Biology paper 1A TZ1 SL_d9206ce0.pdf                     fam=ib_num    chain=30  perfect=True  needsVLM=20  gfxQ=20  8.4s
+[307/970] Biology paper 1A TZ1 SL_e14b4b3d.pdf                     fam=ib_num    chain=30  perfect=True  needsVLM=19  gfxQ=19  7.2s
+[308/970] Biology paper 1A TZ2 HL French_bf3194a0.pdf              fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  5.9s
+[309/970] Biology paper 1A TZ2 HL Spanish_03b005e9.pdf             fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  6.5s
+[310/970] Biology paper 1A TZ2 HL markscheme_37838847.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.2s
+[311/970] Biology paper 1A TZ2 HL_fdc7ecba.pdf                     fam=ib_num    chain=40  perfect=True  needsVLM=10  gfxQ=10  6.5s
+[312/970] Biology paper 1A TZ2 SL Spanish_ce64c3d7.pdf             fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.5s
+[313/970] Biology paper 1A TZ2 SL markscheme_4cca22b5.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.8s
+[314/970] Biology paper 1A TZ2 SL_3060d69f.pdf                     fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.4s
+[315/970] Biology paper 1A TZ2 [German] SL_22d71bb7.pdf            fam=ib_num    chain=30  perfect=True  needsVLM=13  gfxQ=13  5.5s
+[316/970] Biology paper 1A TZ3 HL Spanish_3aaa6546.pdf             fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  7.9s
+[317/970] Biology paper 1A TZ3 HL Spanish_3ce88a5c.pdf             fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  8.6s
+[318/970] Biology paper 1A TZ3 HL markscheme_35f488d5.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.0s
+[319/970] Biology paper 1A TZ3 HL markscheme_4d11ec33.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  2.4s
+[320/970] Biology paper 1A TZ3 HL_730b26dc.pdf                     fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  7.8s
+[321/970] Biology paper 1A TZ3 HL_e0c27c4e.pdf                     fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  7.8s
+[322/970] Biology paper 1A TZ3 SL French_4a3e8284.pdf              fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  16.0s
+[323/970] Biology paper 1A TZ3 SL Spanish_34388db0.pdf             fam=ib_num    chain=30  perfect=True  needsVLM=21  gfxQ=21  13.3s
+[324/970] Biology paper 1A TZ3 SL Spanish_4998eac4.pdf             fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  6.2s
+[325/970] Biology paper 1A TZ3 SL markscheme_cd79fda7.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.4s
+[326/970] Biology paper 1A TZ3 SL markscheme_d503bbac.pdf          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  1.7s
+[327/970] Biology paper 1A TZ3 SL_089077b3.pdf                     fam=ib_num    chain=30  perfect=True  needsVLM=21  gfxQ=21  6.5s
+[328/970] Biology paper 1A TZ3 SL_af5c12d5.pdf                     fam=ib_num    chain=30  perfect=True  needsVLM=17  gfxQ=17  6.1s
+[329/970] Biology paper 1A TZ3 [German] HL_1a73512f.pdf            fam=ib_num    chain=40  perfect=True  needsVLM=19  gfxQ=19  9.8s
+[330/970] Biology paper 1A TZ3 [German] HL_e8222f41.pdf            fam=ib_num    chain=40  perfect=True  needsVLM=24  gfxQ=24  8.2s
+[331/970] Biology paper 1A TZ3 [German] SL_3cbdd0cc.pdf            fam=ib_num    chain=30  perfect=True  needsVLM=21  gfxQ=21  7.2s
+[332/970] Biology paper 1B TZ1 HL markscheme_03e47400.pdf          fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   3.2s
+[333/970] Biology paper 1B TZ1 HL markscheme_47f6d9e5.pdf          fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   3.8s
+[334/970] Biology paper 1B TZ1 HL_9b2fbe04.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   8.1s
+[335/970] Biology paper 1B TZ1 HL_a7a991f4.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   8.3s
+[336/970] Biology paper 1B TZ1 SL markscheme_04bdd14c.pdf          fam=ib_num    chain=12  perfect=True  needsVLM=1   gfxQ=1   2.9s
+[337/970] Biology paper 1B TZ1 SL markscheme_71746467.pdf          fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   2.9s
+[338/970] Biology paper 1B TZ1 SL_988a2195.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   8.7s
+[339/970] Biology paper 1B TZ1 SL_f14147c2.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   12.1s
+[340/970] Biology paper 1B TZ2 HL French_9b05dd08.pdf              fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   14.5s
+[341/970] Biology paper 1B TZ2 HL Spanish_6ad632ad.pdf             fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   14.5s
+[342/970] Biology paper 1B TZ2 HL markscheme_dacd2642.pdf          fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   4.0s
+[343/970] Biology paper 1B TZ2 HL_99f39fce.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   14.7s
+[344/970] Biology paper 1B TZ2 SL Spanish_3a5b9856.pdf             fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   7.1s
+[345/970] Biology paper 1B TZ2 SL markscheme_6d03e063.pdf          fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   3.4s
+[346/970] Biology paper 1B TZ2 SL_21affe4b.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   6.6s
+[347/970] Biology paper 1B TZ2 [German] SL_716dac8e.pdf            fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   10.9s
+[348/970] Biology paper 1B TZ3 HL Spanish_5c0e01a9.pdf             fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   10.9s
+[349/970] Biology paper 1B TZ3 HL Spanish_6bdfec0b.pdf             fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   12.9s
+[350/970] Biology paper 1B TZ3 HL markscheme_42b70c45.pdf          fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   4.7s
+[351/970] Biology paper 1B TZ3 HL markscheme_5508bed9.pdf          fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   3.5s
+[352/970] Biology paper 1B TZ3 HL_0aa906dc.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   8.8s
+[353/970] Biology paper 1B TZ3 HL_2b79d740.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   12.5s
+[354/970] Biology paper 1B TZ3 SL French_3158d142.pdf              fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   9.5s
+[355/970] Biology paper 1B TZ3 SL Spanish_52d75bf6.pdf             fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   8.0s
+[356/970] Biology paper 1B TZ3 SL Spanish_a22add5f.pdf             fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   8.9s
+[357/970] Biology paper 1B TZ3 SL markscheme Spanish_1c65f112.pdf  fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.0s
+[358/970] Biology paper 1B TZ3 SL markscheme Spanish_287c3743.pdf  fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   3.7s
+[359/970] Biology paper 1B TZ3 SL markscheme_33db5ad0.pdf          fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   3.2s
+[360/970] Biology paper 1B TZ3 SL markscheme_536952b6.pdf          fam=ib_num    chain=12  perfect=True  needsVLM=1   gfxQ=1   2.9s
+[361/970] Biology paper 1B TZ3 SL_14b9d7c6.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   7.9s
+[362/970] Biology paper 1B TZ3 SL_70b9150c.pdf                     fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   10.0s
+[363/970] Biology paper 1B TZ3 [German] HL_95eac313.pdf            fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   9.5s
+[364/970] Biology paper 1B TZ3 [German] HL_ea1a96c4.pdf            fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   11.6s
+[365/970] Biology paper 1B TZ3 [German] SL_fa9192b8.pdf            fam=ib_num    chain=4   perfect=True  needsVLM=4   gfxQ=4   8.0s
+[366/970] Biology paper 2 HL French_16cd3745.pdf                   fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   12.8s
+[367/970] Biology paper 2 HL French_21b437e5.pdf                   fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   13.4s
+[368/970] Biology paper 2 HL French_2a50f4de.pdf                   fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   20.1s
+[369/970] Biology paper 2 HL French_a71021ee.pdf                   fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.5s
+[370/970] Biology paper 2 HL French_b2740826.pdf                   fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   13.9s
+[371/970] Biology paper 2 HL French_cc54b98f.pdf                   fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   27.2s
+[372/970] Biology paper 2 HL French_f3c06ec4.pdf                   fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   13.0s
+[373/970] Biology paper 2 HL French_fe7b2ec9.pdf                   fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   13.3s
+[374/970] Biology paper 2 HL German_5df494ec.pdf                   fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   9.5s
+[375/970] Biology paper 2 HL German_8ecc1a86.pdf                   fam=ib_num    chain=7   perfect=True  needsVLM=4   gfxQ=4   3.6s
+[376/970] Biology paper 2 HL German_bb35ea24.pdf                   fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   8.9s
+[377/970] Biology paper 2 HL Spanish_12947c85.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.9s
+[378/970] Biology paper 2 HL Spanish_1a67f97c.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   14.4s
+[379/970] Biology paper 2 HL Spanish_2252c04c.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   12.3s
+[380/970] Biology paper 2 HL Spanish_22e10b58.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   10.7s
+[381/970] Biology paper 2 HL Spanish_233ebb8b.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=4   gfxQ=4   4.2s
+[382/970] Biology paper 2 HL Spanish_2e3b124a.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   8.3s
+[383/970] Biology paper 2 HL Spanish_396d05cc.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.6s
+[384/970] Biology paper 2 HL Spanish_3e44a092.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   19.3s
+[385/970] Biology paper 2 HL Spanish_413d24e7.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   14.7s
+[386/970] Biology paper 2 HL Spanish_551d1c68.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   19.6s
+[387/970] Biology paper 2 HL Spanish_67aef1f8.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   17.9s
+[388/970] Biology paper 2 HL Spanish_6f282b4b.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   15.3s
+[389/970] Biology paper 2 HL Spanish_7f6d3c07.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   18.5s
+[390/970] Biology paper 2 HL Spanish_83dcdaa4.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   13.0s
+[391/970] Biology paper 2 HL Spanish_864cbede.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   9.5s
+[392/970] Biology paper 2 HL Spanish_8de1a6d7.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   11.4s
+[393/970] Biology paper 2 HL Spanish_a1493a29.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.7s
+[394/970] Biology paper 2 HL Spanish_b8185a9d.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   9.8s
+[395/970] Biology paper 2 HL Spanish_bbe3c3ae.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   14.7s
+[396/970] Biology paper 2 HL Spanish_c7af6b47.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   29.4s
+[397/970] Biology paper 2 HL Spanish_ce68f4b1.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   8.8s
+[398/970] Biology paper 2 HL Spanish_cf66ab95.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.1s
+[399/970] Biology paper 2 HL Spanish_d2f209b0.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   9.1s
+[400/970] Biology paper 2 HL Spanish_e80e0e27.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.1s
+[401/970] Biology paper 2 HL Spanish_f0b6fe1a.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   20.0s
+[402/970] Biology paper 2 HL Spanish_f4ce64ec.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   14.8s
+[403/970] Biology paper 2 HL Spanish_fa7c2ad6.pdf                  fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   9.9s
+[404/970] Biology paper 2 HL markscheme_0ed764a1.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   7.1s
+[405/970] Biology paper 2 HL markscheme_1da3aa8c.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   5.8s
+[406/970] Biology paper 2 HL markscheme_3169962c.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   5.2s
+[407/970] Biology paper 2 HL markscheme_32f74511.pdf               fam=ib_num    chain=13  perfect=True  needsVLM=0   gfxQ=0   2.9s
+[408/970] Biology paper 2 HL markscheme_5ea52167.pdf               fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   4.7s
+[409/970] Biology paper 2 HL markscheme_634c7463.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   4.4s
+[410/970] Biology paper 2 HL markscheme_6655bd3d.pdf               fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.3s
+[411/970] Biology paper 2 HL markscheme_76b64266.pdf               fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.8s
+[412/970] Biology paper 2 HL markscheme_77dcc601.pdf               fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.8s
+[413/970] Biology paper 2 HL markscheme_79b52bb3.pdf               fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.0s
+[414/970] Biology paper 2 HL markscheme_7dfdca90.pdf               fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   3.5s
+[415/970] Biology paper 2 HL markscheme_97f15be0.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=5   gfxQ=5   2.7s
+[416/970] Biology paper 2 HL markscheme_9d67ec41.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   4.8s
+[417/970] Biology paper 2 HL markscheme_d5699001.pdf               fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.9s
+[418/970] Biology paper 2 HL markscheme_e8e20180.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=4   gfxQ=4   3.2s
+[419/970] Biology paper 2 HL_0d0dce38.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.5s
+[420/970] Biology paper 2 HL_34a5d79c.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.7s
+[421/970] Biology paper 2 HL_509b90ee.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   19.0s
+[422/970] Biology paper 2 HL_77b3fc47.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   9.1s
+[423/970] Biology paper 2 HL_78a6efbb.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   17.6s
+[424/970] Biology paper 2 HL_8a9c240a.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   7.5s
+[425/970] Biology paper 2 HL_8d9da3a4.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   10.4s
+[426/970] Biology paper 2 HL_9f53d5f3.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   11.6s
+[427/970] Biology paper 2 HL_c5ef0584.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=4   gfxQ=4   3.3s
+[428/970] Biology paper 2 HL_c708c22d.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   15.5s
+[429/970] Biology paper 2 HL_ca164154.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   10.0s
+[430/970] Biology paper 2 HL_cf836ae3.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   9.8s
+[431/970] Biology paper 2 HL_dcef5fad.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   7.8s
+[432/970] Biology paper 2 HL_ed61949e.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   9.2s
+[433/970] Biology paper 2 HL_fd831f91.pdf                          fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   17.1s
+[434/970] Biology paper 2 SL French_024f71c1.pdf                   fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   26.0s
+[435/970] Biology paper 2 SL French_32fab59d.pdf                   fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   9.2s
+[436/970] Biology paper 2 SL French_4d3399b0.pdf                   fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   13.6s
+[437/970] Biology paper 2 SL French_5b3cf82a.pdf                   fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   14.0s
+[438/970] Biology paper 2 SL French_7669f5cc.pdf                   fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   13.1s
+[439/970] Biology paper 2 SL French_bc6f2f4b.pdf                   fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   17.7s
+[440/970] Biology paper 2 SL French_f16fb1ac.pdf                   fam=ib_num    chain=2   perfect=True  needsVLM=2   gfxQ=2   12.6s
+[441/970] Biology paper 2 SL French_f4938ced.pdf                   fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   18.5s
+[442/970] Biology paper 2 SL German_0c08d6ce.pdf                   fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   9.7s
+[443/970] Biology paper 2 SL German_35525d2a.pdf                   fam=ib_num    chain=6   perfect=True  needsVLM=4   gfxQ=4   3.0s
+[444/970] Biology paper 2 SL German_dcd80fad.pdf                   fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   7.0s
+[445/970] Biology paper 2 SL Spanish_09f017f0.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   11.9s
+[446/970] Biology paper 2 SL Spanish_120fdbca.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   10.7s
+[447/970] Biology paper 2 SL Spanish_12161c17.pdf                  fam=ib_num    chain=2   perfect=True  needsVLM=2   gfxQ=2   3.8s
+[448/970] Biology paper 2 SL Spanish_17b07ea1.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   5.2s
+[449/970] Biology paper 2 SL Spanish_1b8be5d2.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   2.6s
+[450/970] Biology paper 2 SL Spanish_218c220f.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   7.1s
+[451/970] Biology paper 2 SL Spanish_22523232.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   8.1s
+[452/970] Biology paper 2 SL Spanish_438abd24.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   1.4s
+[453/970] Biology paper 2 SL Spanish_563ac84f.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   6.4s
+[454/970] Biology paper 2 SL Spanish_5b0c36fc.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   3.1s
+[455/970] Biology paper 2 SL Spanish_5d4d0b2b.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   4.9s
+[456/970] Biology paper 2 SL Spanish_674bff4e.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   4.4s
+[457/970] Biology paper 2 SL Spanish_70c36e16.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   4.4s
+[458/970] Biology paper 2 SL Spanish_809d8446.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   9.8s
+[459/970] Biology paper 2 SL Spanish_83828c6b.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   6.0s
+[460/970] Biology paper 2 SL Spanish_870a2e78.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   5.7s
+[461/970] Biology paper 2 SL Spanish_892f8072.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.0s
+[462/970] Biology paper 2 SL Spanish_90f84f8c.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   7.4s
+[463/970] Biology paper 2 SL Spanish_97a2dda0.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   4.5s
+[464/970] Biology paper 2 SL Spanish_b2af6084.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   6.1s
+[465/970] Biology paper 2 SL Spanish_b8170938.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   30.5s
+[466/970] Biology paper 2 SL Spanish_d02546fd.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   8.3s
+[467/970] Biology paper 2 SL Spanish_d1258fe8.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   16.1s
+[468/970] Biology paper 2 SL Spanish_e1a41acf.pdf                  fam=ib_num    chain=6   perfect=True  needsVLM=4   gfxQ=4   2.2s
+[469/970] Biology paper 2 SL Spanish_e2afd917.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   7.3s
+[470/970] Biology paper 2 SL Spanish_f5581f95.pdf                  fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   8.9s
+[471/970] Biology paper 2 SL markscheme Spanish_0442b68e.pdf       fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   5.7s
+[472/970] Biology paper 2 SL markscheme Spanish_1acbc5cd.pdf       fam=ib_num    chain=14  perfect=True  needsVLM=2   gfxQ=1   6.0s
+[473/970] Biology paper 2 SL markscheme Spanish_1b406bfe.pdf       fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   5.7s
+[474/970] Biology paper 2 SL markscheme Spanish_2d00b357.pdf       fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   3.8s
+[475/970] Biology paper 2 SL markscheme Spanish_3f6c86bc.pdf       fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   4.5s
+[476/970] Biology paper 2 SL markscheme Spanish_451f1f60.pdf       fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   4.4s
+[477/970] Biology paper 2 SL markscheme Spanish_597acb98.pdf       fam=ib_num    chain=14  perfect=True  needsVLM=2   gfxQ=1   4.6s
+[478/970] Biology paper 2 SL markscheme Spanish_59f10370.pdf       fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   3.4s
+[479/970] Biology paper 2 SL markscheme Spanish_66241e11.pdf       fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   4.1s
+[480/970] Biology paper 2 SL markscheme Spanish_74bf3971.pdf       fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   5.2s
+[481/970] Biology paper 2 SL markscheme Spanish_78718b52.pdf       fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   3.5s
+[482/970] Biology paper 2 SL markscheme Spanish_93668833.pdf       fam=ib_num    chain=7   perfect=True  needsVLM=3   gfxQ=3   3.5s
+[483/970] Biology paper 2 SL markscheme Spanish_b09eb452.pdf       fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.6s
+[484/970] Biology paper 2 SL markscheme Spanish_c60b633c.pdf       fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   3.5s
+[485/970] Biology paper 2 SL markscheme Spanish_c91837c0.pdf       fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   3.9s
+[486/970] Biology paper 2 SL markscheme Spanish_e31550e8.pdf       fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   3.6s
+[487/970] Biology paper 2 SL markscheme Spanish_eee5c7bc.pdf       fam=ib_num    chain=14  perfect=True  needsVLM=2   gfxQ=1   4.2s
+[488/970] Biology paper 2 SL markscheme Spanish_fe886ca1.pdf       fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   4.6s
+[489/970] Biology paper 2 SL markscheme_06605ca4.pdf               fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   3.6s
+[490/970] Biology paper 2 SL markscheme_0b7be377.pdf               fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   1.9s
+[491/970] Biology paper 2 SL markscheme_3cd24177.pdf               fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   2.8s
+[492/970] Biology paper 2 SL markscheme_45f14bc2.pdf               fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   3.8s
+[493/970] Biology paper 2 SL markscheme_4cd3088c.pdf               fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   2.8s
+[494/970] Biology paper 2 SL markscheme_5bfcc403.pdf               fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   5.0s
+[495/970] Biology paper 2 SL markscheme_625052cd.pdf               fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.9s
+[496/970] Biology paper 2 SL markscheme_649cf8ff.pdf               fam=ib_num    chain=13  perfect=True  needsVLM=0   gfxQ=0   2.5s
+[497/970] Biology paper 2 SL markscheme_678c1f69.pdf               fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   3.5s
+[498/970] Biology paper 2 SL markscheme_761edbf7.pdf               fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   1.8s
+[499/970] Biology paper 2 SL markscheme_78da5832.pdf               fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   3.1s
+[500/970] Biology paper 2 SL markscheme_daf8c925.pdf               fam=ib_num    chain=7   perfect=True  needsVLM=3   gfxQ=3   3.2s
+[501/970] Biology paper 2 SL markscheme_e1261885.pdf               fam=ib_num    chain=7   perfect=True  needsVLM=5   gfxQ=5   2.3s
+[502/970] Biology paper 2 SL markscheme_f6853baa.pdf               fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.5s
+[503/970] Biology paper 2 SL_031ea754.pdf                          fam=ib_num    chain=6   perfect=True  needsVLM=4   gfxQ=4   3.1s
+[504/970] Biology paper 2 SL_130aa87e.pdf                          fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   7.8s
+[505/970] Biology paper 2 SL_38a34660.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.8s
+[506/970] Biology paper 2 SL_44bb31c3.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   9.1s
+[507/970] Biology paper 2 SL_62eca2f9.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   8.5s
+[508/970] Biology paper 2 SL_6661ab3e.pdf                          fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   14.8s
+[509/970] Biology paper 2 SL_8e9096b2.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   18.0s
+[510/970] Biology paper 2 SL_99d26bd3.pdf                          fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   12.1s
+[511/970] Biology paper 2 SL_a14a7370.pdf                          fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   14.2s
+[512/970] Biology paper 2 SL_a5d618fa.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   5.8s
+[513/970] Biology paper 2 SL_a7870313.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   9.5s
+[514/970] Biology paper 2 SL_a930dc4b.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   3.5s
+[515/970] Biology paper 2 SL_d32d5b0c.pdf                          fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   3.2s
+[516/970] Biology paper 2 SL_e620048f.pdf                          fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   5.3s
+[517/970] Biology paper 2 TZ0 SL_000bb528.pdf                      fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.1s
+[518/970] Biology paper 2 TZ1 HL markscheme_0876c068.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   1.3s
+[519/970] Biology paper 2 TZ1 HL markscheme_08aae709.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=1   gfxQ=1   2.0s
+[520/970] Biology paper 2 TZ1 HL markscheme_15d4c435.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   1.2s
+[521/970] Biology paper 2 TZ1 HL markscheme_1962458d.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   4.3s
+[522/970] Biology paper 2 TZ1 HL markscheme_197bb414.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   3.7s
+[523/970] Biology paper 2 TZ1 HL markscheme_23dbbdaa.pdf           fam=ib_num    chain=9   perfect=True  needsVLM=1   gfxQ=1   2.5s
+[524/970] Biology paper 2 TZ1 HL markscheme_31f067b7.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   5.2s
+[525/970] Biology paper 2 TZ1 HL markscheme_471c5f10.pdf           fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   7.0s
+[526/970] Biology paper 2 TZ1 HL markscheme_4fe8a37d.pdf           fam=ib_num    chain=8   perfect=True  needsVLM=7   gfxQ=7   5.2s
+[527/970] Biology paper 2 TZ1 HL markscheme_a48b0522.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   5.0s
+[528/970] Biology paper 2 TZ1 HL markscheme_bbde725b.pdf           fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   4.9s
+[529/970] Biology paper 2 TZ1 HL markscheme_bc071bc9.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=1   gfxQ=1   5.8s
+[530/970] Biology paper 2 TZ1 HL markscheme_e39b23b0.pdf           fam=ib_num    chain=7   perfect=True  needsVLM=3   gfxQ=3   4.1s
+[531/970] Biology paper 2 TZ1 HL markscheme_e55c42b1.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   5.1s
+[532/970] Biology paper 2 TZ1 HL markscheme_f1b50367.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   5.0s
+[533/970] Biology paper 2 TZ1 HL markscheme_fffeafa2.pdf           fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   6.2s
+[534/970] Biology paper 2 TZ1 HL_1f7822fb.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   10.6s
+[535/970] Biology paper 2 TZ1 HL_302cb582.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   20.2s
+[536/970] Biology paper 2 TZ1 HL_482b0880.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   13.3s
+[537/970] Biology paper 2 TZ1 HL_4dad9e4d.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   14.7s
+[538/970] Biology paper 2 TZ1 HL_69c834bb.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   18.3s
+[539/970] Biology paper 2 TZ1 HL_73f4a392.pdf                      fam=ib_num    chain=9   perfect=True  needsVLM=9   gfxQ=9   20.1s
+[540/970] Biology paper 2 TZ1 HL_8d1e60ce.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   17.1s
+[541/970] Biology paper 2 TZ1 HL_9662a545.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   15.4s
+[542/970] Biology paper 2 TZ1 HL_9aab25ff.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   19.2s
+[543/970] Biology paper 2 TZ1 HL_b9599f6d.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.2s
+[544/970] Biology paper 2 TZ1 HL_d14bd854.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=3   gfxQ=3   3.3s
+[545/970] Biology paper 2 TZ1 HL_db97f340.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   13.2s
+[546/970] Biology paper 2 TZ1 HL_e14b82bd.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   14.6s
+[547/970] Biology paper 2 TZ1 HL_e2f89aab.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   12.2s
+[548/970] Biology paper 2 TZ1 HL_f98fde97.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.2s
+[549/970] Biology paper 2 TZ1 HL_fe26c868.pdf                      fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  19.2s
+[550/970] Biology paper 2 TZ1 SL markscheme_08cb4190.pdf           fam=ib_num    chain=7   perfect=True  needsVLM=3   gfxQ=3   2.4s
+[551/970] Biology paper 2 TZ1 SL markscheme_0cd50460.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.6s
+[552/970] Biology paper 2 TZ1 SL markscheme_32a53884.pdf           fam=ib_num    chain=9   perfect=True  needsVLM=1   gfxQ=1   1.9s
+[553/970] Biology paper 2 TZ1 SL markscheme_3db5a5e3.pdf           fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   2.8s
+[554/970] Biology paper 2 TZ1 SL markscheme_437d2771.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   4.0s
+[555/970] Biology paper 2 TZ1 SL markscheme_463640e1.pdf           fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   4.7s
+[556/970] Biology paper 2 TZ1 SL markscheme_644d4f25.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=1   gfxQ=1   4.4s
+[557/970] Biology paper 2 TZ1 SL markscheme_658eae6e.pdf           fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   3.9s
+[558/970] Biology paper 2 TZ1 SL markscheme_78405c9a.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   3.9s
+[559/970] Biology paper 2 TZ1 SL markscheme_91d337c0.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=2   gfxQ=1   3.9s
+[560/970] Biology paper 2 TZ1 SL markscheme_9270549b.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.1s
+[561/970] Biology paper 2 TZ1 SL markscheme_a2f81034.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   4.0s
+[562/970] Biology paper 2 TZ1 SL markscheme_dbde611e.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.8s
+[563/970] Biology paper 2 TZ1 SL markscheme_e50c22d4.pdf           fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   3.7s
+[564/970] Biology paper 2 TZ1 SL markscheme_f32c27ec.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=2   gfxQ=1   5.3s
+[565/970] Biology paper 2 TZ1 SL markscheme_f9de5a95.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.1s
+[566/970] Biology paper 2 TZ1 SL markscheme_fc8ca761.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.6s
+[567/970] Biology paper 2 TZ1 SL_14809c86.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   23.4s
+[568/970] Biology paper 2 TZ1 SL_1d390577.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   19.0s
+[569/970] Biology paper 2 TZ1 SL_250702f6.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   8.2s
+[570/970] Biology paper 2 TZ1 SL_31091e35.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   7.0s
+[571/970] Biology paper 2 TZ1 SL_4741bfce.pdf                      fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   8.1s
+[572/970] Biology paper 2 TZ1 SL_58a1defb.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   15.6s
+[573/970] Biology paper 2 TZ1 SL_6fac2e30.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   17.2s
+[574/970] Biology paper 2 TZ1 SL_78e77a2a.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=4   gfxQ=4   2.2s
+[575/970] Biology paper 2 TZ1 SL_7ef7b1aa.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   12.7s
+[576/970] Biology paper 2 TZ1 SL_8279336d.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   15.0s
+[577/970] Biology paper 2 TZ1 SL_adcc5d06.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   12.6s
+[578/970] Biology paper 2 TZ1 SL_ba392b62.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.3s
+[579/970] Biology paper 2 TZ1 SL_c22b91ba.pdf                      fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   15.3s
+[580/970] Biology paper 2 TZ1 SL_c90d4588.pdf                      fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   10.8s
+[581/970] Biology paper 2 TZ1 SL_cc17f9c4.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   13.0s
+[582/970] Biology paper 2 TZ1 SL_dbf83d67.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   18.1s
+[583/970] Biology paper 2 TZ1 SL_f4a50e57.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.9s
+[584/970] Biology paper 2 TZ2 HL French_136b8f0f.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=5   gfxQ=5   3.5s
+[585/970] Biology paper 2 TZ2 HL French_23a9f5a1.pdf               fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  20.1s
+[586/970] Biology paper 2 TZ2 HL German_22893dba.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=5   gfxQ=5   10.5s
+[587/970] Biology paper 2 TZ2 HL Spanish_9ca72f79.pdf              fam=ib_num    chain=8   perfect=True  needsVLM=5   gfxQ=5   5.8s
+[588/970] Biology paper 2 TZ2 HL Spanish_eaaea1f1.pdf              fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  29.5s
+[589/970] Biology paper 2 TZ2 HL markscheme_06ff77c0.pdf           fam=ib_num    chain=8   perfect=True  needsVLM=4   gfxQ=4   4.3s
+[590/970] Biology paper 2 TZ2 HL markscheme_0dfb87e8.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   4.6s
+[591/970] Biology paper 2 TZ2 HL markscheme_0ec7b295.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   5.1s
+[592/970] Biology paper 2 TZ2 HL markscheme_0f5f480d.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   7.0s
+[593/970] Biology paper 2 TZ2 HL markscheme_224f12c1.pdf           fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   7.0s
+[594/970] Biology paper 2 TZ2 HL markscheme_2acd59d1.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=2   gfxQ=1   7.2s
+[595/970] Biology paper 2 TZ2 HL markscheme_3dbe97c0.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   8.0s
+[596/970] Biology paper 2 TZ2 HL markscheme_3e8dfe9d.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.0s
+[597/970] Biology paper 2 TZ2 HL markscheme_4f058e2d.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   5.3s
+[598/970] Biology paper 2 TZ2 HL markscheme_55bee74c.pdf           fam=ib_num    chain=9   perfect=True  needsVLM=1   gfxQ=1   2.6s
+[599/970] Biology paper 2 TZ2 HL markscheme_64d825bd.pdf           fam=ib_num    chain=8   perfect=True  needsVLM=7   gfxQ=7   3.2s
+[600/970] Biology paper 2 TZ2 HL markscheme_9934091f.pdf           fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   5.1s
+[601/970] Biology paper 2 TZ2 HL markscheme_b44f0427.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   6.3s
+[602/970] Biology paper 2 TZ2 HL markscheme_b638fda6.pdf           fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   4.6s
+[603/970] Biology paper 2 TZ2 HL markscheme_cda90ada.pdf           fam=ib_num    chain=9   perfect=True  needsVLM=1   gfxQ=1   2.1s
+[604/970] Biology paper 2 TZ2 HL_100b8382.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   8.2s
+[605/970] Biology paper 2 TZ2 HL_10dde2a1.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   12.6s
+[606/970] Biology paper 2 TZ2 HL_1d8d5433.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   21.2s
+[607/970] Biology paper 2 TZ2 HL_209758bf.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   10.2s
+[608/970] Biology paper 2 TZ2 HL_45b9f01f.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   13.9s
+[609/970] Biology paper 2 TZ2 HL_5ec29f6d.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   10.2s
+[610/970] Biology paper 2 TZ2 HL_644152dc.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   8.0s
+[611/970] Biology paper 2 TZ2 HL_73feaefe.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.0s
+[612/970] Biology paper 2 TZ2 HL_751613de.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=5   gfxQ=5   3.5s
+[613/970] Biology paper 2 TZ2 HL_81f236fa.pdf                      fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  21.3s
+[614/970] Biology paper 2 TZ2 HL_86000475.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   10.0s
+[615/970] Biology paper 2 TZ2 HL_9f33bd5e.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   19.4s
+[616/970] Biology paper 2 TZ2 HL_de63adff.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   15.4s
+[617/970] Biology paper 2 TZ2 HL_e225b097.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   29.0s
+[618/970] Biology paper 2 TZ2 HL_f47a8b8b.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   17.7s
+[619/970] Biology paper 2 TZ2 SL French_53406bbf.pdf               fam=ib_num    chain=7   perfect=True  needsVLM=5   gfxQ=5   3.2s
+[620/970] Biology paper 2 TZ2 SL German_1f888cc5.pdf               fam=ib_num    chain=7   perfect=True  needsVLM=5   gfxQ=5   2.9s
+[621/970] Biology paper 2 TZ2 SL Spanish_a07b0124.pdf              fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.4s
+[622/970] Biology paper 2 TZ2 SL Spanish_b7ac5bd3.pdf              fam=ib_num    chain=7   perfect=True  needsVLM=5   gfxQ=5   2.5s
+[623/970] Biology paper 2 TZ2 SL markscheme Spanish_e058c94f.pdf   fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   4.0s
+[624/970] Biology paper 2 TZ2 SL markscheme_2d8893f5.pdf           fam=ib_num    chain=9   perfect=True  needsVLM=1   gfxQ=1   2.0s
+[625/970] Biology paper 2 TZ2 SL markscheme_3de1e81b.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.5s
+[626/970] Biology paper 2 TZ2 SL markscheme_49d31929.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   2.2s
+[627/970] Biology paper 2 TZ2 SL markscheme_567603fe.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   3.4s
+[628/970] Biology paper 2 TZ2 SL markscheme_5ff2c05d.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   1.6s
+[629/970] Biology paper 2 TZ2 SL markscheme_7314237e.pdf           fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   2.7s
+[630/970] Biology paper 2 TZ2 SL markscheme_764ed4e7.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   4.1s
+[631/970] Biology paper 2 TZ2 SL markscheme_7747279b.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   1.8s
+[632/970] Biology paper 2 TZ2 SL markscheme_86c953b8.pdf           fam=ib_num    chain=7   perfect=True  needsVLM=6   gfxQ=6   3.2s
+[633/970] Biology paper 2 TZ2 SL markscheme_8e0ac778.pdf           fam=ib_num    chain=7   perfect=True  needsVLM=3   gfxQ=3   2.7s
+[634/970] Biology paper 2 TZ2 SL markscheme_a31a74c7.pdf           fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   4.7s
+[635/970] Biology paper 2 TZ2 SL markscheme_a6785f14.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   4.6s
+[636/970] Biology paper 2 TZ2 SL markscheme_a908b178.pdf           fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   5.2s
+[637/970] Biology paper 2 TZ2 SL markscheme_cef7770f.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   5.5s
+[638/970] Biology paper 2 TZ2 SL markscheme_d21c3f5a.pdf           fam=ib_num    chain=9   perfect=True  needsVLM=1   gfxQ=1   2.3s
+[639/970] Biology paper 2 TZ2 SL markscheme_d38186a4.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   4.5s
+[640/970] Biology paper 2 TZ2 SL_0454b34a.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=5   gfxQ=5   2.8s
+[641/970] Biology paper 2 TZ2 SL_22100f76.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   17.7s
+[642/970] Biology paper 2 TZ2 SL_3f150e96.pdf                      fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   15.0s
+[643/970] Biology paper 2 TZ2 SL_45d2f0a7.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.4s
+[644/970] Biology paper 2 TZ2 SL_64de1d54.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   12.9s
+[645/970] Biology paper 2 TZ2 SL_6f6e19e5.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=5   gfxQ=5   4.0s
+[646/970] Biology paper 2 TZ2 SL_8b74a519.pdf                      fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   27.8s
+[647/970] Biology paper 2 TZ2 SL_a72bcede.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.7s
+[648/970] Biology paper 2 TZ2 SL_ad41820a.pdf                      fam=ib_num    chain=2   perfect=True  needsVLM=2   gfxQ=2   8.0s
+[649/970] Biology paper 2 TZ2 SL_b82095d2.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   9.4s
+[650/970] Biology paper 2 TZ2 SL_bfa290e5.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.0s
+[651/970] Biology paper 2 TZ2 SL_c53c52fb.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   9.4s
+[652/970] Biology paper 2 TZ2 SL_d22e9a79.pdf                      fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   12.2s
+[653/970] Biology paper 2 TZ2 SL_d6d48054.pdf                      fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   9.6s
+[654/970] Biology paper 2 TZ2 SL_de9943fb.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   24.9s
+[655/970] Biology paper 2 TZ2 SL_f2aa1a2c.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   17.4s
+[656/970] Biology paper 2 TZ2 [German] SL_c51b1b4b.pdf             fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.1s
+[657/970] Biology paper 2 TZ3 HL Spanish_3fe59605.pdf              fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  19.6s
+[658/970] Biology paper 2 TZ3 HL Spanish_85e83ddc.pdf              fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  23.7s
+[659/970] Biology paper 2 TZ3 HL markscheme_072f9f6a.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=1   gfxQ=1   6.7s
+[660/970] Biology paper 2 TZ3 HL markscheme_3fba2f23.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   5.3s
+[661/970] Biology paper 2 TZ3 HL_7185fc99.pdf                      fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  19.5s
+[662/970] Biology paper 2 TZ3 HL_e2b9dac6.pdf                      fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  21.0s
+[663/970] Biology paper 2 TZ3 SL French_7d7a39a3.pdf               fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.0s
+[664/970] Biology paper 2 TZ3 SL Spanish_045cb123.pdf              fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   17.4s
+[665/970] Biology paper 2 TZ3 SL Spanish_76245bdd.pdf              fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   17.5s
+[666/970] Biology paper 2 TZ3 SL markscheme Spanish_c6adcf9d.pdf   fam=ib_num    chain=12  perfect=True  needsVLM=3   gfxQ=1   5.2s
+[667/970] Biology paper 2 TZ3 SL markscheme Spanish_dd0d69b3.pdf   fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   5.0s
+[668/970] Biology paper 2 TZ3 SL markscheme_98d5125c.pdf           fam=ib_num    chain=12  perfect=True  needsVLM=2   gfxQ=1   4.7s
+[669/970] Biology paper 2 TZ3 SL markscheme_b4a169a0.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=1   gfxQ=1   4.4s
+[670/970] Biology paper 2 TZ3 SL_39e1cce8.pdf                      fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   17.8s
+[671/970] Biology paper 2 TZ3 SL_5d24c8a6.pdf                      fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   18.1s
+[672/970] Biology paper 2 TZ3 [German] HL_665a5c5c.pdf             fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  20.9s
+[673/970] Biology paper 2 TZ3 [German] HL_b8d5e501.pdf             fam=ib_num    chain=10  perfect=True  needsVLM=10  gfxQ=10  22.7s
+[674/970] Biology paper 2 TZ3 [German] SL_ae4db345.pdf             fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   16.8s
+[675/970] Biology paper 2 [German] HL_03757c0f.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   11.2s
+[676/970] Biology paper 2 [German] HL_088f14ee.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   13.3s
+[677/970] Biology paper 2 [German] HL_376ba6f2.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   17.6s
+[678/970] Biology paper 2 [German] HL_6a09fe2a.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   22.6s
+[679/970] Biology paper 2 [German] HL_7a1334ea.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   24.4s
+[680/970] Biology paper 2 [German] HL_7bb874be.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   21.4s
+[681/970] Biology paper 2 [German] HL_7ed53410.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   21.0s
+[682/970] Biology paper 2 [German] HL_8f4cdc70.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   13.9s
+[683/970] Biology paper 2 [German] HL_a53059fc.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   12.6s
+[684/970] Biology paper 2 [German] HL_aa07a257.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   16.5s
+[685/970] Biology paper 2 [German] HL_bb242792.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   14.4s
+[686/970] Biology paper 2 [German] HL_c71f6314.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   18.3s
+[687/970] Biology paper 2 [German] HL_c7feb3b9.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   16.2s
+[688/970] Biology paper 2 [German] HL_d60d1413.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   32.2s
+[689/970] Biology paper 2 [German] HL_ddd3c700.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   20.9s
+[690/970] Biology paper 2 [German] HL_e33b7579.pdf                 fam=ib_num    chain=8   perfect=True  needsVLM=8   gfxQ=8   22.3s
+[691/970] Biology paper 2 [German] HL_ec9842f4.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   13.0s
+[692/970] Biology paper 2 [German] SL_124e15ac.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   12.9s
+[693/970] Biology paper 2 [German] SL_1fd6c866.pdf                 fam=ib_num    chain=2   perfect=True  needsVLM=2   gfxQ=2   15.1s
+[694/970] Biology paper 2 [German] SL_20d96669.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   21.1s
+[695/970] Biology paper 2 [German] SL_27550876.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.5s
+[696/970] Biology paper 2 [German] SL_2fbfa557.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   17.0s
+[697/970] Biology paper 2 [German] SL_3055ba3b.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   13.1s
+[698/970] Biology paper 2 [German] SL_5724a3c1.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   25.9s
+[699/970] Biology paper 2 [German] SL_774c1dfa.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   14.3s
+[700/970] Biology paper 2 [German] SL_82005424.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   10.9s
+[701/970] Biology paper 2 [German] SL_849d2bfd.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   20.4s
+[702/970] Biology paper 2 [German] SL_8960c2ec.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   10.3s
+[703/970] Biology paper 2 [German] SL_a52846f1.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   13.4s
+[704/970] Biology paper 2 [German] SL_a9d4486a.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   20.3s
+[705/970] Biology paper 2 [German] SL_bfd6be97.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   12.1s
+[706/970] Biology paper 2 [German] SL_cc0df6fb.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   28.6s
+[707/970] Biology paper 2 [German] SL_cc528e6f.pdf                 fam=ib_num    chain=7   perfect=True  needsVLM=7   gfxQ=7   14.9s
+[708/970] Biology paper 2 [German] SL_f09167bc.pdf                 fam=ib_num    chain=6   perfect=True  needsVLM=6   gfxQ=6   13.9s
+[709/970] Biology paper 3 HL French_04567803.pdf                   fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  35.0s
+[710/970] Biology paper 3 HL French_58958bf8.pdf                   fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  41.5s
+[711/970] Biology paper 3 HL French_77860917.pdf                   fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  19.7s
+[712/970] Biology paper 3 HL French_b56e2d8e.pdf                   fam=ib_num    chain=27  perfect=True  needsVLM=27  gfxQ=27  43.5s
+[713/970] Biology paper 3 HL French_eb8c3ea0.pdf                   fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  38.4s
+[714/970] Biology paper 3 HL French_ff1b0170.pdf                   fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  31.0s
+[715/970] Biology paper 3 HL German_4b683033.pdf                   fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  16.8s
+[716/970] Biology paper 3 HL German_89b74320.pdf                   fam=ib_section chain=15  perfect=True  needsVLM=12  gfxQ=12  8.8s
+[717/970] Biology paper 3 HL German_bfb942be.pdf                   fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  15.5s
+[718/970] Biology paper 3 HL Spanish_061137a4.pdf                  fam=ib_num    chain=27  perfect=True  needsVLM=27  gfxQ=27  45.1s
+[719/970] Biology paper 3 HL Spanish_10c0bddf.pdf                  fam=ib_section chain=15  perfect=True  needsVLM=12  gfxQ=12  8.7s
+[720/970] Biology paper 3 HL Spanish_1b5869be.pdf                  fam=ib_num    chain=26  perfect=True  needsVLM=26  gfxQ=26  50.7s
+[721/970] Biology paper 3 HL Spanish_2eb4decf.pdf                  fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  34.3s
+[722/970] Biology paper 3 HL Spanish_4b091734.pdf                  fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  35.2s
+[723/970] Biology paper 3 HL Spanish_5965acae.pdf                  fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  26.4s
+[724/970] Biology paper 3 HL Spanish_5e3c7860.pdf                  fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  16.1s
+[725/970] Biology paper 3 HL Spanish_5ee43b23.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   2.8s
+[726/970] Biology paper 3 HL Spanish_636e38b6.pdf                  fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  22.5s
+[727/970] Biology paper 3 HL Spanish_68469642.pdf                  fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  31.9s
+[728/970] Biology paper 3 HL Spanish_68ca8690.pdf                  fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  19.2s
+[729/970] Biology paper 3 HL Spanish_71939272.pdf                  fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  16.8s
+[730/970] Biology paper 3 HL Spanish_71ae1ea3.pdf                  fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  17.1s
+[731/970] Biology paper 3 HL Spanish_882c7941.pdf                  fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  41.8s
+[732/970] Biology paper 3 HL Spanish_8db7c9cd.pdf                  fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  30.7s
+[733/970] Biology paper 3 HL Spanish_90dd1a18.pdf                  fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  41.6s
+[734/970] Biology paper 3 HL Spanish_a0200b7f.pdf                  fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  42.5s
+[735/970] Biology paper 3 HL Spanish_c5df9371.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.2s
+[736/970] Biology paper 3 HL Spanish_d52a6f8f.pdf                  fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  25.3s
+[737/970] Biology paper 3 HL Spanish_e783c3bf.pdf                  fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  23.8s
+[738/970] Biology paper 3 HL Spanish_e9cf3e0a.pdf                  fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  40.4s
+[739/970] Biology paper 3 HL Spanish_e9ec5ccd.pdf                  fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  16.7s
+[740/970] Biology paper 3 HL markscheme_07f05db1.pdf               fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  7.3s
+[741/970] Biology paper 3 HL markscheme_15990269.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=7   gfxQ=7   5.0s
+[742/970] Biology paper 3 HL markscheme_376a0ff9.pdf               fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  7.8s
+[743/970] Biology paper 3 HL markscheme_4e40552e.pdf               fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  7.5s
+[744/970] Biology paper 3 HL markscheme_6f603481.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=7   gfxQ=7   3.1s
+[745/970] Biology paper 3 HL markscheme_7203a03f.pdf               fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  12.2s
+[746/970] Biology paper 3 HL markscheme_782dd05e.pdf               fam=ib_section chain=15  perfect=True  needsVLM=5   gfxQ=5   4.3s
+[747/970] Biology paper 3 HL markscheme_797262e0.pdf               fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  13.2s
+[748/970] Biology paper 3 HL markscheme_cd44f12d.pdf               fam=ib_section chain=15  perfect=True  needsVLM=2   gfxQ=2   3.4s
+[749/970] Biology paper 3 HL markscheme_cfa72a97.pdf               fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  8.7s
+[750/970] Biology paper 3 HL markscheme_d3d329b4.pdf               fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  9.9s
+[751/970] Biology paper 3 HL markscheme_f3fa3478.pdf               fam=ib_section chain=15  perfect=True  needsVLM=10  gfxQ=10  4.5s
+[752/970] Biology paper 3 HL markscheme_f74009c4.pdf               fam=ib_num    chain=15  perfect=True  needsVLM=6   gfxQ=6   3.4s
+[753/970] Biology paper 3 HL_0b8f4ec6.pdf                          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  17.8s
+[754/970] Biology paper 3 HL_2255bb81.pdf                          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  18.1s
+[755/970] Biology paper 3 HL_56240f2d.pdf                          fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  16.6s
+[756/970] Biology paper 3 HL_58671de3.pdf                          fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  45.5s
+[757/970] Biology paper 3 HL_5cfa34c8.pdf                          fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  15.1s
+[758/970] Biology paper 3 HL_86d76317.pdf                          fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  21.8s
+[759/970] Biology paper 3 HL_9254380c.pdf                          fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  18.8s
+[760/970] Biology paper 3 HL_95ce41ac.pdf                          fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  22.8s
+[761/970] Biology paper 3 HL_a493ac37.pdf                          fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  17.8s
+[762/970] Biology paper 3 HL_b1afc95d.pdf                          fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  23.4s
+[763/970] Biology paper 3 HL_b2484f58.pdf                          fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  40.7s
+[764/970] Biology paper 3 HL_f382bf2b.pdf                          fam=ib_section chain=15  perfect=True  needsVLM=12  gfxQ=12  5.6s
+[765/970] Biology paper 3 HL_f7d73f33.pdf                          fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  33.2s
+[766/970] Biology paper 3 SL French_24276f1d.pdf                   fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  14.3s
+[767/970] Biology paper 3 SL French_62969bc2.pdf                   fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  27.8s
+[768/970] Biology paper 3 SL French_dac6dc55.pdf                   fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  26.4s
+[769/970] Biology paper 3 SL French_e056f52d.pdf                   fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  28.6s
+[770/970] Biology paper 3 SL French_eefb87a3.pdf                   fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  63.8s
+[771/970] Biology paper 3 SL French_f8fd09b6.pdf                   fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  24.8s
+[772/970] Biology paper 3 SL German_5e07d091.pdf                   fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  9.6s
+[773/970] Biology paper 3 SL German_c9dea643.pdf                   fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  18.9s
+[774/970] Biology paper 3 SL German_ee45cc1c.pdf                   fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  16.9s
+[775/970] Biology paper 3 SL Spanish_03bda360.pdf                  fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  16.7s
+[776/970] Biology paper 3 SL Spanish_0702c3e6.pdf                  fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  25.8s
+[777/970] Biology paper 3 SL Spanish_19a88990.pdf                  fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  20.1s
+[778/970] Biology paper 3 SL Spanish_3f6c8346.pdf                  fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  17.6s
+[779/970] Biology paper 3 SL Spanish_49310ab1.pdf                  fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  17.4s
+[780/970] Biology paper 3 SL Spanish_4a20dd08.pdf                  fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  15.3s
+[781/970] Biology paper 3 SL Spanish_5214dbbf.pdf                  fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  9.0s
+[782/970] Biology paper 3 SL Spanish_552ef934.pdf                  fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  8.6s
+[783/970] Biology paper 3 SL Spanish_66f74eea.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.1s
+[784/970] Biology paper 3 SL Spanish_78e0ea30.pdf                  fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  6.2s
+[785/970] Biology paper 3 SL Spanish_87ab3a6d.pdf                  fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  3.5s
+[786/970] Biology paper 3 SL Spanish_909b307a.pdf                  fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  5.8s
+[787/970] Biology paper 3 SL Spanish_92f04e31.pdf                  fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  8.5s
+[788/970] Biology paper 3 SL Spanish_a66ba572.pdf                  fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  18.8s
+[789/970] Biology paper 3 SL Spanish_a871228e.pdf                  fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  8.6s
+[790/970] Biology paper 3 SL Spanish_cdce375d.pdf                  fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  8.5s
+[791/970] Biology paper 3 SL Spanish_d9c56672.pdf                  fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  9.9s
+[792/970] Biology paper 3 SL Spanish_e3ee406b.pdf                  fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  6.0s
+[793/970] Biology paper 3 SL Spanish_e55ba991.pdf                  fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   1.1s
+[794/970] Biology paper 3 SL Spanish_e80e528b.pdf                  fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  11.6s
+[795/970] Biology paper 3 SL Spanish_f270cefc.pdf                  fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  7.9s
+[796/970] Biology paper 3 SL Spanish_f898ec96.pdf                  fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  8.0s
+[797/970] Biology paper 3 SL Spanish_ff0791e6.pdf                  fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  14.4s
+[798/970] Biology paper 3 SL markscheme Spanish_0da79111.pdf       fam=ib_num    chain=19  perfect=True  needsVLM=10  gfxQ=10  3.4s
+[799/970] Biology paper 3 SL markscheme Spanish_1cb680ec.pdf       fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  4.0s
+[800/970] Biology paper 3 SL markscheme Spanish_30db9496.pdf       fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  3.4s
+[801/970] Biology paper 3 SL markscheme Spanish_421b4694.pdf       fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  3.2s
+[802/970] Biology paper 3 SL markscheme Spanish_468843a9.pdf       fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  2.6s
+[803/970] Biology paper 3 SL markscheme Spanish_4e4ddff1.pdf       fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  2.7s
+[804/970] Biology paper 3 SL markscheme Spanish_671d1d1a.pdf       fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  1.9s
+[805/970] Biology paper 3 SL markscheme Spanish_6c02f77e.pdf       fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  2.7s
+[806/970] Biology paper 3 SL markscheme Spanish_6c9946e0.pdf       fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  2.6s
+[807/970] Biology paper 3 SL markscheme Spanish_87ba3cff.pdf       fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  3.5s
+[808/970] Biology paper 3 SL markscheme Spanish_99288656.pdf       fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  2.1s
+[809/970] Biology paper 3 SL markscheme Spanish_b04ece7b.pdf       fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  3.4s
+[810/970] Biology paper 3 SL markscheme Spanish_d6864934.pdf       fam=ib_num    chain=21  perfect=True  needsVLM=13  gfxQ=13  1.7s
+[811/970] Biology paper 3 SL markscheme Spanish_eb916516.pdf       fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  1.9s
+[812/970] Biology paper 3 SL markscheme_052f84e1.pdf               fam=ib_section chain=21  perfect=True  needsVLM=12  gfxQ=12  1.7s
+[813/970] Biology paper 3 SL markscheme_1ada4507.pdf               fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  1.6s
+[814/970] Biology paper 3 SL markscheme_221d4190.pdf               fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  2.1s
+[815/970] Biology paper 3 SL markscheme_6ce20665.pdf               fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  2.6s
+[816/970] Biology paper 3 SL markscheme_8d246f9b.pdf               fam=ib_num    chain=21  perfect=True  needsVLM=12  gfxQ=12  1.6s
+[817/970] Biology paper 3 SL markscheme_9255116e.pdf               fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  2.6s
+[818/970] Biology paper 3 SL markscheme_98164449.pdf               fam=ib_num    chain=21  perfect=True  needsVLM=10  gfxQ=10  2.1s
+[819/970] Biology paper 3 SL markscheme_9f8d80da.pdf               fam=ib_section chain=21  perfect=True  needsVLM=11  gfxQ=11  1.6s
+[820/970] Biology paper 3 SL markscheme_a0f496d4.pdf               fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  1.9s
+[821/970] Biology paper 3 SL markscheme_d4d3a1f9.pdf               fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  1.8s
+[822/970] Biology paper 3 SL markscheme_d600efda.pdf               fam=ib_num    chain=21  perfect=True  needsVLM=13  gfxQ=13  1.3s
+[823/970] Biology paper 3 SL markscheme_ff530c1e.pdf               fam=ib_section chain=21  perfect=True  needsVLM=4   gfxQ=4   1.8s
+[824/970] Biology paper 3 SL_0607625a.pdf                          fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  17.3s
+[825/970] Biology paper 3 SL_0927ce8e.pdf                          fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  16.6s
+[826/970] Biology paper 3 SL_0e3ce921.pdf                          fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  10.3s
+[827/970] Biology paper 3 SL_2958daf1.pdf                          fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  12.2s
+[828/970] Biology paper 3 SL_5e338659.pdf                          fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  16.5s
+[829/970] Biology paper 3 SL_6c113afe.pdf                          fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  26.7s
+[830/970] Biology paper 3 SL_930b3278.pdf                          fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  16.7s
+[831/970] Biology paper 3 SL_934ec0bb.pdf                          fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  15.1s
+[832/970] Biology paper 3 SL_d7aef654.pdf                          fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  18.0s
+[833/970] Biology paper 3 SL_edd58825.pdf                          fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  17.2s
+[834/970] Biology paper 3 SL_fc2f1fe9.pdf                          fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  36.3s
+[835/970] Biology paper 3 SL_fe9c817c.pdf                          fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  20.2s
+[836/970] Biology paper 3 TZ1 HL markscheme_20e326e7.pdf           fam=ib_section chain=15  perfect=True  needsVLM=6   gfxQ=6   5.4s
+[837/970] Biology paper 3 TZ1 HL markscheme_43bee77c.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=10  gfxQ=10  2.5s
+[838/970] Biology paper 3 TZ1 HL markscheme_4be403ff.pdf           fam=ib_num    chain=25  perfect=True  needsVLM=25  gfxQ=25  8.3s
+[839/970] Biology paper 3 TZ1 HL markscheme_4d71645b.pdf           fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  8.8s
+[840/970] Biology paper 3 TZ1 HL markscheme_5555bbc0.pdf           fam=ib_section chain=15  perfect=True  needsVLM=6   gfxQ=6   4.0s
+[841/970] Biology paper 3 TZ1 HL markscheme_5fbe3308.pdf           fam=ib_num    chain=26  perfect=True  needsVLM=26  gfxQ=26  11.8s
+[842/970] Biology paper 3 TZ1 HL markscheme_711f0378.pdf           fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  8.9s
+[843/970] Biology paper 3 TZ1 HL markscheme_7ded99ec.pdf           fam=ib_section chain=15  perfect=True  needsVLM=6   gfxQ=6   4.0s
+[844/970] Biology paper 3 TZ1 HL markscheme_9e6f189d.pdf           fam=ib_num    chain=19  perfect=True  needsVLM=9   gfxQ=8   7.4s
+[845/970] Biology paper 3 TZ1 HL markscheme_a3b1b37a.pdf           fam=ib_section chain=15  perfect=True  needsVLM=5   gfxQ=5   3.2s
+[846/970] Biology paper 3 TZ1 HL markscheme_bf17958b.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=9   gfxQ=9   3.1s
+[847/970] Biology paper 3 TZ1 HL markscheme_cc95ecc1.pdf           fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  6.0s
+[848/970] Biology paper 3 TZ1 HL_0387620a.pdf                      fam=ib_num    chain=25  perfect=True  needsVLM=25  gfxQ=25  32.4s
+[849/970] Biology paper 3 TZ1 HL_0685797a.pdf                      fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  28.2s
+[850/970] Biology paper 3 TZ1 HL_0d5ea99d.pdf                      fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  23.8s
+[851/970] Biology paper 3 TZ1 HL_405f2f89.pdf                      fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  14.8s
+[852/970] Biology paper 3 TZ1 HL_7ba187bc.pdf                      fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  33.0s
+[853/970] Biology paper 3 TZ1 HL_c3687de4.pdf                      fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  21.9s
+[854/970] Biology paper 3 TZ1 HL_c67fc6f3.pdf                      fam=ib_num    chain=26  perfect=True  needsVLM=26  gfxQ=26  43.4s
+[855/970] Biology paper 3 TZ1 HL_ce106eb0.pdf                      fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  16.4s
+[856/970] Biology paper 3 TZ1 HL_d6bde8f3.pdf                      fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  35.7s
+[857/970] Biology paper 3 TZ1 HL_e2cc9362.pdf                      fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  7.5s
+[858/970] Biology paper 3 TZ1 HL_efae5a7d.pdf                      fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  33.6s
+[859/970] Biology paper 3 TZ1 HL_f3d17252.pdf                      fam=ib_section chain=14  perfect=True  needsVLM=14  gfxQ=14  14.9s
+[860/970] Biology paper 3 TZ1 SL markscheme_19ecdeed.pdf           fam=ib_num    chain=14  perfect=True  needsVLM=2   gfxQ=1   5.3s
+[861/970] Biology paper 3 TZ1 SL markscheme_3097644e.pdf           fam=ib_num    chain=21  perfect=True  needsVLM=7   gfxQ=7   4.2s
+[862/970] Biology paper 3 TZ1 SL markscheme_38282ad5.pdf           fam=ib_section chain=21  perfect=True  needsVLM=10  gfxQ=10  3.5s
+[863/970] Biology paper 3 TZ1 SL markscheme_4324cb47.pdf           fam=ib_num    chain=10  perfect=True  needsVLM=1   gfxQ=1   4.2s
+[864/970] Biology paper 3 TZ1 SL markscheme_631693cc.pdf           fam=ib_section chain=21  perfect=True  needsVLM=9   gfxQ=9   6.5s
+[865/970] Biology paper 3 TZ1 SL markscheme_7315abfe.pdf           fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  8.0s
+[866/970] Biology paper 3 TZ1 SL markscheme_76ccb57b.pdf           fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  6.9s
+[867/970] Biology paper 3 TZ1 SL markscheme_896662ba.pdf           fam=ib_section chain=28  perfect=True  needsVLM=8   gfxQ=8   6.4s
+[868/970] Biology paper 3 TZ1 SL markscheme_aab9d1d4.pdf           fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  4.5s
+[869/970] Biology paper 3 TZ1 SL markscheme_c4c91414.pdf           fam=ib_num    chain=21  perfect=True  needsVLM=6   gfxQ=6   5.6s
+[870/970] Biology paper 3 TZ1 SL markscheme_c572acbd.pdf           fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  5.7s
+[871/970] Biology paper 3 TZ1 SL markscheme_ca3b7a5b.pdf           fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  4.3s
+[872/970] Biology paper 3 TZ1 SL markscheme_fdfef618.pdf           fam=ib_section chain=21  perfect=True  needsVLM=11  gfxQ=11  4.5s
+[873/970] Biology paper 3 TZ1 SL_112db665.pdf                      fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  21.2s
+[874/970] Biology paper 3 TZ1 SL_1abb33d9.pdf                      fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  32.1s
+[875/970] Biology paper 3 TZ1 SL_23ebcb12.pdf                      fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  20.2s
+[876/970] Biology paper 3 TZ1 SL_4948a4ac.pdf                      fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  43.1s
+[877/970] Biology paper 3 TZ1 SL_66af7cbc.pdf                      fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  17.6s
+[878/970] Biology paper 3 TZ1 SL_71b05b7c.pdf                      fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  9.3s
+[879/970] Biology paper 3 TZ1 SL_84bd7091.pdf                      fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  22.2s
+[880/970] Biology paper 3 TZ1 SL_8c42e1ec.pdf                      fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  22.4s
+[881/970] Biology paper 3 TZ1 SL_ae28b14d.pdf                      fam=ib_section chain=28  perfect=True  needsVLM=22  gfxQ=22  9.3s
+[882/970] Biology paper 3 TZ1 SL_bed26e0d.pdf                      fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  23.2s
+[883/970] Biology paper 3 TZ1 SL_c728ff0c.pdf                      fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  20.6s
+[884/970] Biology paper 3 TZ1 SL_defe3a69.pdf                      fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  22.2s
+[885/970] Biology paper 3 TZ1 SL_e9f50cd6.pdf                      fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  25.4s
+[886/970] Biology paper 3 TZ2 HL French_6e7cfaf9.pdf               fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  6.5s
+[887/970] Biology paper 3 TZ2 HL German_9cdb8d05.pdf               fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  7.1s
+[888/970] Biology paper 3 TZ2 HL Spanish_08d46131.pdf              fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  6.9s
+[889/970] Biology paper 3 TZ2 HL markscheme_1d7eb3d1.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=7   gfxQ=7   3.4s
+[890/970] Biology paper 3 TZ2 HL markscheme_2041e21a.pdf           fam=ib_section chain=15  perfect=True  needsVLM=7   gfxQ=7   2.9s
+[891/970] Biology paper 3 TZ2 HL markscheme_27dba2c9.pdf           fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  9.8s
+[892/970] Biology paper 3 TZ2 HL markscheme_41b528b0.pdf           fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  5.8s
+[893/970] Biology paper 3 TZ2 HL markscheme_4366a8df.pdf           fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  10.7s
+[894/970] Biology paper 3 TZ2 HL markscheme_6667e738.pdf           fam=ib_num    chain=26  perfect=True  needsVLM=26  gfxQ=26  11.4s
+[895/970] Biology paper 3 TZ2 HL markscheme_7f36e13f.pdf           fam=ib_num    chain=15  perfect=True  needsVLM=6   gfxQ=6   3.3s
+[896/970] Biology paper 3 TZ2 HL markscheme_95f6da0e.pdf           fam=ib_section chain=15  perfect=True  needsVLM=7   gfxQ=7   3.6s
+[897/970] Biology paper 3 TZ2 HL markscheme_b5d3ef6b.pdf           fam=ib_section chain=15  perfect=True  needsVLM=9   gfxQ=9   3.7s
+[898/970] Biology paper 3 TZ2 HL markscheme_ce85238f.pdf           fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  9.6s
+[899/970] Biology paper 3 TZ2 HL markscheme_de9098a6.pdf           fam=ib_section chain=15  perfect=True  needsVLM=8   gfxQ=8   3.2s
+[900/970] Biology paper 3 TZ2 HL markscheme_f36a1e31.pdf           fam=ib_num    chain=27  perfect=True  needsVLM=20  gfxQ=20  9.3s
+[901/970] Biology paper 3 TZ2 HL_0e1c47fd.pdf                      fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  33.9s
+[902/970] Biology paper 3 TZ2 HL_11b4a2cf.pdf                      fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  15.3s
+[903/970] Biology paper 3 TZ2 HL_1daea4ef.pdf                      fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  13.6s
+[904/970] Biology paper 3 TZ2 HL_52272e33.pdf                      fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  28.0s
+[905/970] Biology paper 3 TZ2 HL_66dd4205.pdf                      fam=ib_num    chain=27  perfect=True  needsVLM=27  gfxQ=27  39.0s
+[906/970] Biology paper 3 TZ2 HL_69e42e31.pdf                      fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  7.2s
+[907/970] Biology paper 3 TZ2 HL_79d51964.pdf                      fam=ib_num    chain=26  perfect=True  needsVLM=26  gfxQ=26  40.8s
+[908/970] Biology paper 3 TZ2 HL_7d69917d.pdf                      fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  25.9s
+[909/970] Biology paper 3 TZ2 HL_95f3520d.pdf                      fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  17.7s
+[910/970] Biology paper 3 TZ2 HL_b3e77f66.pdf                      fam=ib_num    chain=15  perfect=True  needsVLM=15  gfxQ=15  12.9s
+[911/970] Biology paper 3 TZ2 HL_d7b5858b.pdf                      fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  8.5s
+[912/970] Biology paper 3 TZ2 HL_eb4942f6.pdf                      fam=ib_section chain=15  perfect=True  needsVLM=15  gfxQ=15  13.7s
+[913/970] Biology paper 3 TZ2 SL French_4f5cad09.pdf               fam=ib_section chain=21  perfect=True  needsVLM=20  gfxQ=20  7.3s
+[914/970] Biology paper 3 TZ2 SL German_fdea00a5.pdf               fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  7.2s
+[915/970] Biology paper 3 TZ2 SL Spanish_bf33637e.pdf              fam=ib_section chain=21  perfect=True  needsVLM=20  gfxQ=20  6.9s
+[916/970] Biology paper 3 TZ2 SL markscheme_0678b4c9.pdf           fam=ib_num    chain=21  perfect=True  needsVLM=10  gfxQ=10  8.1s
+[917/970] Biology paper 3 TZ2 SL markscheme_3f44f214.pdf           fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  6.1s
+[918/970] Biology paper 3 TZ2 SL markscheme_41ce28f6.pdf           fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  5.9s
+[919/970] Biology paper 3 TZ2 SL markscheme_4a3a3d18.pdf           fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  6.5s
+[920/970] Biology paper 3 TZ2 SL markscheme_4b1ae1e9.pdf           fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  6.4s
+[921/970] Biology paper 3 TZ2 SL markscheme_5f03e832.pdf           fam=ib_section chain=21  perfect=True  needsVLM=7   gfxQ=7   4.0s
+[922/970] Biology paper 3 TZ2 SL markscheme_8af6b8f4.pdf           fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  7.9s
+[923/970] Biology paper 3 TZ2 SL markscheme_9900432f.pdf           fam=ib_section chain=21  perfect=True  needsVLM=9   gfxQ=9   4.2s
+[924/970] Biology paper 3 TZ2 SL markscheme_aafbd6f5.pdf           fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  5.5s
+[925/970] Biology paper 3 TZ2 SL markscheme_c5977892.pdf           fam=ib_section chain=21  perfect=True  needsVLM=8   gfxQ=8   4.4s
+[926/970] Biology paper 3 TZ2 SL markscheme_ca91a9e2.pdf           fam=ib_num    chain=21  perfect=True  needsVLM=7   gfxQ=7   3.4s
+[927/970] Biology paper 3 TZ2 SL markscheme_dafb76e4.pdf           fam=ib_section chain=21  perfect=True  needsVLM=11  gfxQ=11  3.8s
+[928/970] Biology paper 3 TZ2 SL markscheme_e76d6d5e.pdf           fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  7.4s
+[929/970] Biology paper 3 TZ2 SL_12f10a33.pdf                      fam=ib_section chain=21  perfect=True  needsVLM=20  gfxQ=20  6.5s
+[930/970] Biology paper 3 TZ2 SL_3b8aa001.pdf                      fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  24.9s
+[931/970] Biology paper 3 TZ2 SL_4a006ccf.pdf                      fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  22.3s
+[932/970] Biology paper 3 TZ2 SL_5f430631.pdf                      fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  28.2s
+[933/970] Biology paper 3 TZ2 SL_783911e3.pdf                      fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  16.6s
+[934/970] Biology paper 3 TZ2 SL_82366f9d.pdf                      fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  29.1s
+[935/970] Biology paper 3 TZ2 SL_8c9c90d7.pdf                      fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  23.5s
+[936/970] Biology paper 3 TZ2 SL_9eb36f29.pdf                      fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  16.0s
+[937/970] Biology paper 3 TZ2 SL_d6a71e9c.pdf                      fam=ib_section chain=21  perfect=True  needsVLM=21  gfxQ=21  8.2s
+[938/970] Biology paper 3 TZ2 SL_da547399.pdf                      fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  17.6s
+[939/970] Biology paper 3 TZ2 SL_e4da2733.pdf                      fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  52.1s
+[940/970] Biology paper 3 TZ2 SL_e67b7fd6.pdf                      fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  16.1s
+[941/970] Biology paper 3 TZ2 SL_ff55c9e9.pdf                      fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  14.5s
+[942/970] Biology paper 3 [German] HL_06164516.pdf                 fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  24.3s
+[943/970] Biology paper 3 [German] HL_086eda41.pdf                 fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  19.8s
+[944/970] Biology paper 3 [German] HL_0b0ebd27.pdf                 fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  35.7s
+[945/970] Biology paper 3 [German] HL_0d40d7f6.pdf                 fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  32.3s
+[946/970] Biology paper 3 [German] HL_1eefdc9c.pdf                 fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  37.3s
+[947/970] Biology paper 3 [German] HL_2850e51f.pdf                 fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  24.5s
+[948/970] Biology paper 3 [German] HL_3fb36fb0.pdf                 fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  27.6s
+[949/970] Biology paper 3 [German] HL_5afa17d1.pdf                 fam=ib_num    chain=26  perfect=True  needsVLM=26  gfxQ=26  41.2s
+[950/970] Biology paper 3 [German] HL_5dd1802b.pdf                 fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  22.6s
+[951/970] Biology paper 3 [German] HL_6a121fe2.pdf                 fam=ib_num    chain=23  perfect=True  needsVLM=23  gfxQ=23  29.9s
+[952/970] Biology paper 3 [German] HL_92b0b3cc.pdf                 fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  27.2s
+[953/970] Biology paper 3 [German] HL_a7ab9652.pdf                 fam=ib_num    chain=24  perfect=True  needsVLM=24  gfxQ=24  37.7s
+[954/970] Biology paper 3 [German] HL_f6043d3c.pdf                 fam=ib_num    chain=27  perfect=True  needsVLM=27  gfxQ=27  43.5s
+[955/970] Biology paper 3 [German] SL_0b618629.pdf                 fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  32.2s
+[956/970] Biology paper 3 [German] SL_1a03947c.pdf                 fam=ib_num    chain=21  perfect=True  needsVLM=21  gfxQ=21  25.9s
+[957/970] Biology paper 3 [German] SL_2f1fe7e5.pdf                 fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  51.5s
+[958/970] Biology paper 3 [German] SL_621b0f90.pdf                 fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  24.6s
+[959/970] Biology paper 3 [German] SL_7bc8c35a.pdf                 fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  16.7s
+[960/970] Biology paper 3 [German] SL_868a6d39.pdf                 fam=ib_num    chain=22  perfect=True  needsVLM=22  gfxQ=22  19.8s
+[961/970] Biology paper 3 [German] SL_90ebb610.pdf                 fam=ib_num    chain=18  perfect=True  needsVLM=18  gfxQ=18  25.2s
+[962/970] Biology paper 3 [German] SL_92143875.pdf                 fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  36.6s
+[963/970] Biology paper 3 [German] SL_afeea02a.pdf                 fam=ib_num    chain=20  perfect=True  needsVLM=20  gfxQ=20  17.2s
+[964/970] Biology paper 3 [German] SL_c0758652.pdf                 fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  24.0s
+[965/970] Biology paper 3 [German] SL_d74175dd.pdf                 fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  26.4s
+[966/970] Biology paper 3 [German] SL_eb317848.pdf                 fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  26.4s
+[967/970] Biology paper 3 [German] SL_eb524c22.pdf                 fam=ib_num    chain=19  perfect=True  needsVLM=19  gfxQ=19  22.3s
+[968/970] biology HL paper 1 tz b_dc595469.pdf                     fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.2s
+[969/970] biology HL paper 2 tz b_f575cb46.pdf                     fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.1s
+[970/970] biology HL paper 3 tz b_2f682932.pdf                     fam=ib_num    chain=0   perfect=False needsVLM=0   gfxQ=0   0.2s
+
+=== SEGMENT V2 ===
+{
+ "files": 970,
+ "files_ok": 970,
+ "total_questions": 17225,
+ "perfect_files": 943,
+ "needs_vlm": 11783,
+ "with_graphics": 11758,
+ "by_family": {
+  "ib_num": 907,
+  "ib_section": 63
+ },
+ "crops": true
+}
+WROTE data/v2/BOUNDARIES.csv  (17225 rows)

@@ -1,0 +1,281 @@
+{
+  "manifest": {
+    "rows": 972,
+    "by_source": {
+      "iblaurel": 17,
+      "smashing_science": 54,
+      "ibdocs": 899,
+      "crushchemistry": 2
+    },
+    "by_kind": {
+      "pdf": 969,
+      "zip": 3
+    }
+  },
+  "local_pdfs": {
+    "count": 969,
+    "unique_hashes": 966,
+    "total_bytes_gb": 1.207,
+    "dup_groups": 3,
+    "dup_extra_files": 3,
+    "dup_pct": 0.31,
+    "duplicates": [
+      {
+        "sha256": "16db69f8cacb0717",
+        "size": 443727,
+        "files": [
+          "data/pdfs/ibdocs/Chemistry paper 2 HL markscheme Spanish_93da5bdc.pdf",
+          "data/pdfs/ibdocs/Chemistry paper 2 TZ2 HL markscheme Spanish_a27ab7af.pdf"
+        ]
+      },
+      {
+        "sha256": "45a19b9ab9f1201b",
+        "size": 4207326,
+        "files": [
+          "data/pdfs/smashing_science/9 HL EQ Click Here_3141d716.pdf",
+          "data/pdfs/smashing_science/ALL Topic Paper 2 click here_6abc83be.pdf"
+        ]
+      },
+      {
+        "sha256": "ca27849e519c1ab4",
+        "size": 3621908,
+        "files": [
+          "data/pdfs/smashing_science/8 HL EQ Click Here;_b9cb8b3b.pdf",
+          "data/pdfs/smashing_science/unnamed_6d17f5c9.pdf"
+        ]
+      }
+    ]
+  },
+  "zips": [
+    {
+      "file": "data/pdfs/smashing_science/Balancing Redox Equations Part 1 (SL)_c85f9835.zip",
+      "members": [
+        "IB 9 BL Video Balancing Redox Reactions Part 1 Intro.mp4",
+        "IB 9 BL WS Balancing Redox Reactions For Tutorial.docx"
+      ],
+      "pdf_members": 0,
+      "pdf_dup_with_local": 0,
+      "pdf_unique": 0
+    },
+    {
+      "file": "data/pdfs/smashing_science/Balancing Redox Equations Part 2 (SL)_578ff50f.zip",
+      "members": [
+        "IB 9 BL Video Balancing Redox Reactions Part 2 With MS.mp4",
+        "IB 9 BL WS Balancing Redox Reactions For Tutorial mark scheme.docx"
+      ],
+      "pdf_members": 0,
+      "pdf_dup_with_local": 0,
+      "pdf_unique": 0
+    },
+    {
+      "file": "data/pdfs/smashing_science/in individual zipped files_4129c2c9.zip",
+      "members": [
+        "IB HL 1 EQ Paper 2 s99 to s13 incl W 4Students.pdf",
+        "IB HL 10 EQ All Paper 2 s1999 to s2013 including winter 4Students.pdf",
+        "IB HL 2 EQ All Paper 2 s1999 to s2013 including winter 4Students v2.pdf",
+        "IB HL 3 EQ Paper 2 s99 to s13 incl W 4Students.pdf",
+        "IB HL 4 EQ Paper 2 s99 to s13 incl W 4Students.pdf",
+        "IB HL 5 EQ Paper 2 s99 to s13 incl W 4Students.pdf",
+        "IB HL 6 EQ Paper 2 s99 to s13 incl W 4Students.pdf",
+        "IB HL 7 EQ Paper 2 s99 to s13 incl W 4Students.pdf",
+        "IB HL 8 EQ Paper 2 s99 to s13 incl W 4Students.pdf",
+        "IB HL 9 EQ All Paper 2 s1999 to s2013 including winter 4Students.pdf"
+      ],
+      "pdf_members": 10,
+      "pdf_dup_with_local": 5,
+      "pdf_unique": 5
+    }
+  ],
+  "ibdocs": {
+    "total": 899,
+    "years": {
+      "2010": 54,
+      "2011": 39,
+      "2012": 45,
+      "2013": 51,
+      "2014": 51,
+      "2015": 48,
+      "2016": 50,
+      "2017": 58,
+      "2018": 60,
+      "2019": 58,
+      "2020": 18,
+      "2021": 45,
+      "2022": 48,
+      "2023": 86,
+      "2024": 74,
+      "2025": 110,
+      "2026": 4
+    },
+    "languages": {
+      "en": 585,
+      "de": 46,
+      "es": 184,
+      "fr": 84
+    },
+    "papers": {
+      "1a": 37,
+      "1b": 39,
+      "2": 323,
+      "1": 267,
+      "3": 233
+    },
+    "levels": {
+      "HL": 438,
+      "SL": 461
+    },
+    "qp_ms": {
+      "QP": 587,
+      "MS": 312
+    },
+    "session_grid": {
+      "2010": {
+        "November": 18,
+        "May": 36
+      },
+      "2011": {
+        "November": 12,
+        "May": 27
+      },
+      "2012": {
+        "November": 12,
+        "May": 33
+      },
+      "2013": {
+        "November": 18,
+        "May": 33
+      },
+      "2014": {
+        "November": 15,
+        "May": 36
+      },
+      "2015": {
+        "November": 18,
+        "May": 30
+      },
+      "2016": {
+        "November": 20,
+        "May": 30
+      },
+      "2017": {
+        "November": 20,
+        "May": 38
+      },
+      "2018": {
+        "November": 20,
+        "May": 40
+      },
+      "2019": {
+        "November": 20,
+        "May": 38
+      },
+      "2020": {
+        "November": 18
+      },
+      "2021": {
+        "November": 16,
+        "May": 29
+      },
+      "2022": {
+        "November": 15,
+        "MorePapers": 4,
+        "May": 29
+      },
+      "2023": {
+        "November": 38,
+        "MorePapers": 4,
+        "May": 44
+      },
+      "2024": {
+        "November": 26,
+        "MorePapers": 4,
+        "May": 44
+      },
+      "2025": {
+        "November": 38,
+        "MorePapers": 14,
+        "May": 58
+      },
+      "2026": {
+        "MorePapers": 4
+      }
+    },
+    "en_core_total": 585,
+    "en_qp_ms_by_year": {
+      "2010": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2011": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2012": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2013": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2014": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2015": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2016": {
+        "QP": 12,
+        "MS": 16
+      },
+      "2017": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2018": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2019": {
+        "QP": 18,
+        "MS": 18
+      },
+      "2020": {
+        "QP": 6,
+        "MS": 6
+      },
+      "2021": {
+        "QP": 12,
+        "MS": 12
+      },
+      "2022": {
+        "QP": 16,
+        "MS": 12
+      },
+      "2023": {
+        "QP": 28,
+        "MS": 24
+      },
+      "2024": {
+        "QP": 22,
+        "MS": 18
+      },
+      "2025": {
+        "QP": 43,
+        "MS": 30
+      },
+      "2026": {
+        "QP": 4,
+        "MS": 0
+      }
+    },
+    "qp_ms_pairing": {
+      "volumes_csv_rows": 227,
+      "pair_stats_volume_pairs": 227,
+      "pair_stats_pairs_written": 3444,
+      "pair_stats_joined_cells": 3444
+    }
+  }
+}

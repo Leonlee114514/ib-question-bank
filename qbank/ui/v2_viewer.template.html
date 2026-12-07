@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IB 化学题库 · 图像真相层</title>
+<style>
+:root{
+  --paper:#F1F3F1; --paper-2:#FBFCFA; --paper-3:#E6E9E5;
+  --ink:#1B2733; --ink-2:#4B5A66; --ink-3:#55636C;
+  --rule:#CFD6D2; --rule-soft:#DDE3DF;
+  --accent:#1E6257; --accent-2:#2A7E70; --accent-soft:#DDEBE6;
+  --warn:#8A4E1D; --warn-soft:#F2E3D3;
+  --ok:#2C6B4F; --ok-soft:#DFEBE2;
+  --sel:#EAF1ED; --focus:#1E6257;
+  --shadow:0 12px 34px -18px rgba(20,32,40,.42), 0 2px 8px -3px rgba(20,32,40,.18);
+  --row-h:78px;
+  --sans:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Microsoft YaHei",sans-serif;
+  --read:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,"Songti SC",serif;
+  --mono:"Cascadia Mono",Consolas,"SFMono-Regular",ui-monospace,monospace;
+}
+html[data-theme="bench"]{
+  --paper:#141C22; --paper-2:#1B252C; --paper-3:#10171C;
+  --ink:#E8E4D9; --ink-2:#AEB9BF; --ink-3:#9AA8B0;
+  --rule:#333F47; --rule-soft:#273239;
+  --accent:#7FCDBB; --accent-2:#A4E0D2; --accent-soft:#1D3835;
+  --warn:#E0A46B; --warn-soft:#3A2C1E;
+  --ok:#8FCBA9; --ok-soft:#1E3529;
+  --sel:#23343A; --focus:#7FCDBB;
+  --shadow:0 14px 38px -18px rgba(0,0,0,.8), 0 2px 8px -3px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow:hidden}
+::selection{background:var(--accent-soft);color:var(--ink)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:3px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent-2)}
+svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+*{scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--rule);border:3px solid var(--paper);border-radius:8px}
+::-webkit-scrollbar-thumb:hover{background:var(--ink-3)}
+input,textarea{caret-color:var(--accent)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+.app{height:100dvh;display:grid;grid-template-rows:56px 1fr;grid-template-columns:392px minmax(0,1fr)}
+.top{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:0 18px;border-bottom:1px solid var(--rule);background:var(--paper-2);z-index:20}
+.brand{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.brand h1{font-family:var(--read);font-size:19px;font-weight:600;letter-spacing:-.012em;margin:0}
+.brand .sub{color:var(--ink-3);font-size:12px}
+.tabs{display:flex;gap:2px;margin-left:8px}
+.tab{padding:7px 12px;border-radius:6px;color:var(--ink-2);font-size:13px;display:flex;align-items:center;gap:7px}
+.tab:hover{background:var(--paper-3);color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.top-spacer{flex:1}
+.topmeta{display:flex;align-items:center;gap:16px;color:var(--ink-2);font-size:12px;white-space:nowrap}
+.topmeta b{color:var(--ink);font-weight:600}
+.iconbtn{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:7px;color:var(--ink-2);background:var(--paper-2)}
+.iconbtn:hover{background:var(--paper-3);color:var(--ink);border-color:var(--ink-3)}
+
+/* left list */
+.list{grid-column:1;grid-row:2;display:flex;flex-direction:column;border-right:1px solid var(--rule);min-height:0;background:var(--paper)}
+.controls{padding:14px 14px 10px;border-bottom:1px solid var(--rule-soft);display:flex;flex-direction:column;gap:10px}
+.search{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:8px;padding:7px 10px;background:var(--paper-2)}
+.search:focus-within{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.search input{border:0;outline:0;background:none;width:100%;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--rule);border-radius:999px;padding:4px 11px;font-size:12px;color:var(--ink-2);background:var(--paper-2);white-space:nowrap}
+.chip:hover{border-color:var(--ink-3);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper-2);font-weight:600}
+.chip.clear{color:var(--warn);border-color:var(--warn-soft)}
+.result-n{padding:7px 14px;font-size:12px;color:var(--ink-3);border-bottom:1px solid var(--rule-soft)}
+.result-n b{color:var(--ink);font-family:var(--mono)}
+.vscroll{position:relative;flex:1;overflow-y:auto;min-height:0}
+.vspacer{position:relative;width:100%}
+.vrows{position:absolute;top:0;left:0;right:0}
+.qrow{position:absolute;left:0;right:0;height:var(--row-h);display:flex;flex-direction:column;justify-content:center;gap:3px;padding:8px 14px;border-bottom:1px solid var(--rule-soft);cursor:pointer}
+.qrow:hover{background:var(--paper-3)}
+.qrow[aria-selected="true"]{background:var(--sel);box-shadow:inset 3px 0 0 var(--accent)}
+.qrow .qh{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-3)}
+.qrow .qh .qn{font-family:var(--mono);color:var(--accent);font-weight:600}
+.qrow .qh .fname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:210px}
+.qrow .qtext{font-family:var(--read);font-size:13.5px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badges{display:flex;gap:5px;margin-left:auto}
+.badge{font-size:11px;padding:1px 6px;border-radius:4px;line-height:1.5;white-space:nowrap}
+.badge.vis{background:var(--accent-soft);color:var(--accent)}
+.badge.vlm{background:var(--ok-soft);color:var(--ok)}
+.badge.pend{background:var(--warn-soft);color:var(--warn)}
+.badge.lang{background:var(--paper-3);color:var(--ink-3)}
+
+/* right detail */
+.detail{grid-column:2;grid-row:2;overflow-y:auto;min-height:0;background:var(--paper)}
+.detail-inner{max-width:920px;margin:0 auto;padding:22px 26px 80px}
+.dhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.dhead h2{font-family:var(--read);font-size:20px;font-weight:600;margin:0;letter-spacing:-.01em}
+.dhead .meta{font-size:12px;color:var(--ink-3);font-family:var(--mono)}
+.srcline{font-size:12px;color:var(--ink-3);margin-bottom:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sect{margin:0 0 22px}
+.sect > h3{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin:0 0 9px;display:flex;align-items:center;gap:8px}
+.sect > h3 .tag{font-family:var(--mono);font-weight:400;letter-spacing:0;text-transform:none;font-size:11px;color:var(--accent)}
+.imgframe{border:1px solid var(--rule);border-radius:9px;background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.imgframe img{display:block;width:100%;height:auto;background:#fff}
+.imgcap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3);padding:8px 11px;border-top:1px solid var(--rule-soft);font-family:var(--mono);background:var(--paper-2)}
+.imgcap a{font-family:var(--sans)}
+.stem{font-family:var(--read);font-size:16px;line-height:1.62;white-space:pre-wrap;word-break:break-word}
+.opts{display:flex;flex-direction:column;gap:5px}
+.opt{font-family:var(--read);font-size:14.5px;padding:7px 11px;border:1px solid var(--rule-soft);border-radius:7px;background:var(--paper-2);white-space:pre-wrap;word-break:break-word}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:13px}
+.kv dt{color:var(--ink-3)}
+.kv dd{margin:0;word-break:break-word}
+.formulas{font-family:var(--mono);font-size:13px;background:var(--paper-3);border-radius:7px;padding:10px 12px;white-space:pre-wrap;word-break:break-word}
+.callout{border:1px solid var(--warn-soft);background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:11px 13px;font-size:13px;line-height:1.55}
+.callout b{color:var(--ink)}
+.answerbox{font-family:var(--read);font-size:15px;background:var(--ok-soft);border-radius:8px;padding:12px 14px;white-space:pre-wrap;word-break:break-word}
+.empty{display:grid;place-items:center;height:60vh;color:var(--ink-3);text-align:center}
+.empty h2{font-family:var(--read);font-weight:600;font-size:18px;margin:0 0 8px;color:var(--ink-2)}
+.empty p{font-size:13px;max-width:420px;margin:0}
+
+/* about page */
+.page{grid-column:1/-1;grid-row:2;overflow-y:auto;background:var(--paper);padding:30px 34px 90px}
+.page-inner{max-width:860px;margin:0 auto}
+.page h2{font-family:var(--read);font-size:24px;font-weight:600;margin:0 0 6px;letter-spacing:-.015em}
+.page .lead{color:var(--ink-2);font-size:14.5px;line-height:1.65;max-width:70ch;margin:0 0 28px}
+.page h3{font-family:var(--read);font-size:17px;font-weight:600;margin:30px 0 10px}
+.layer{display:grid;grid-template-columns:38px 1fr auto;gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid var(--rule-soft)}
+.layer .ln{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:600;padding-top:2px}
+.layer .ttl{font-weight:600;font-size:14.5px}
+.layer .desc{color:var(--ink-2);font-size:13px;line-height:1.55;margin-top:3px}
+.layer .desc code{font-family:var(--mono);font-size:12px;background:var(--paper-3);padding:1px 5px;border-radius:4px}
+.layer .sz{font-family:var(--mono);font-size:12px;color:var(--ink-3);white-space:nowrap;padding-top:2px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0 8px}
+.stat{border:1px solid var(--rule);border-radius:9px;padding:12px 14px;background:var(--paper-2)}
+.stat .n{font-family:var(--mono);font-size:20px;font-weight:600;color:var(--accent)}
+.stat .l{font-size:12px;color:var(--ink-3);margin-top:2px}
+.sbs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.sbs .col{min-width:0}
+.sbs .cap{font-size:12px;color:var(--ink-3);margin-bottom:8px;font-family:var(--mono)}
+.sbs .imgframe img{max-height:360px;object-fit:contain}
+.sbs pre{font-family:var(--mono);font-size:12px;line-height:1.6;background:var(--paper-3);border-radius:8px;padding:12px;white-space:pre-wrap;word-break:break-word;margin:0;color:var(--ink)}
+.page table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+.page th,.page td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule-soft)}
+.page th{color:var(--ink-3);font-weight:600;font-size:12px}
+.page td code{font-family:var(--mono);font-size:12px}
+.hidden{display:none !important}
+
+@media (max-width:1080px){
+  .app{grid-template-columns:320px minmax(0,1fr)}
+  .sbs{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .app{grid-template-columns:1fr;grid-template-rows:56px 44vh 1fr}
+  .list{grid-column:1;grid-row:2;border-right:0;border-bottom:1px solid var(--rule)}
+  .detail{grid-column:1;grid-row:3}
+  .page{grid-column:1;grid-row:2 / span 2}
+  .topmeta .hide-sm{display:none}
+  .kv{grid-template-columns:110px 1fr}
+  .detail-inner{padding:16px 16px 70px}
+  .page{padding:20px 16px 70px}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <div class="brand"><h1>IB 化学题库</h1><span class="sub">图像真相层 · V2</span></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-view="browse" aria-selected="true">浏览</button>
+      <button class="tab" role="tab" data-view="about" aria-selected="false">图像怎么保留</button>
+    </div>
+    <div class="top-spacer"></div>
+    <div class="topmeta"><span class="hide-sm">题干 <b id="mTotal">—</b> · 带图 <b id="mVis">—</b></span></div>
+    <button class="iconbtn" id="themeBtn" title="切换明暗主题" aria-label="切换明暗主题">
+      <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </header>
+
+  <!-- browse view -->
+  <aside class="list" id="listView">
+    <div class="controls">
+      <label class="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="搜索题干 / 文件 / 题号 …" autocomplete="off">
+      </label>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="result-n">命中 <b id="resultN">—</b> 题</div>
+    <div class="vscroll" id="vscroll"><div class="vspacer" id="vspacer"><div class="vrows" id="vrows"></div></div></div>
+  </aside>
+  <main class="detail" id="detailView"><div class="detail-inner" id="detailInner"></div></main>
+
+  <!-- about view -->
+  <section class="page hidden" id="aboutView"><div class="page-inner" id="aboutInner"></div></section>
+</div>
+
+<script id="qbank-data" type="application/json">__QBANK_DATA__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("qbank-data").textContent);
+const rows = D.rows, META = D.meta;
+const $ = s => document.querySelector(s);
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function nfmt(n){return (n==null?0:n).toLocaleString("zh-CN");}
+
+/* theme */
+const themeBtn = $("#themeBtn");
+function setTheme(t){document.documentElement.setAttribute("data-theme",t);try{localStorage.setItem("qbank-v2-theme",t)}catch(e){}}
+setTheme((function(){try{return localStorage.getItem("qbank-v2-theme")||"paper"}catch(e){return "paper"}})());
+themeBtn.addEventListener("click",()=>setTheme(document.documentElement.getAttribute("data-theme")==="paper"?"bench":"paper"));
+
+$("#mTotal").textContent = nfmt(META.total);
+$("#mVis").textContent = nfmt(META.visual);
+
+/* filters */
+const CHIPS = [
+  {k:"visual",  label:"带图",       test:r=>r.avis===1},
+  {k:"vlm",     label:"已转录",     test:r=>r.src==="vlm"},
+  {k:"pending", label:"待转录",     test:r=>r.src==="native_fallback"},
+  {k:"en",      label:"英语",       test:r=>r.lang==="en"},
+  {k:"nonen",   label:"官方译本",   test:r=>r.lang!=="en"},
+  {k:"answered",label:"有答案",     test:r=>!!r.ans},
+  {k:"classed", label:"已分类",     test:r=>!!r.tp},
+];
+const active = new Set(["visual"]);
+const chipsEl = $("#chips");
+function renderChips(){
+  let html = "";
+  for(const c of CHIPS){html += '<button class="chip" data-k="'+c.k+'" aria-pressed="'+active.has(c.k)+'">'+c.label+"</button>";}
+  html += '<button class="chip clear" data-k="__clear">全部清除</button>';
+  chipsEl.innerHTML = html;
+  chipsEl.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{
+    const k=b.dataset.k;
+    if(k==="__clear"){active.clear();}
+    else if(active.has(k)){active.delete(k);} else {active.add(k);}
+    renderChips(); apply();
+  }));
+}
+renderChips();
+
+let filtered = rows, sel = -1, qterm = "";
+function apply(){
+  qterm = $("#q").value.trim().toLowerCase();
+  const tests = CHIPS.filter(c=>active.has(c.k)).map(c=>c.test);
+  filtered = rows.filter(r=>{
+    for(const t of tests){if(!t(r))return false;}
+    if(qterm){
+      const hay = (r.stem+" "+r.f+" "+r.qid).toLowerCase();
+      if(hay.indexOf(qterm)<0)return false;
+    }
+    return true;
+  });
+  sel = -1;
+  $("#resultN").textContent = nfmt(filtered.length);
+  $("#vspacer").style.height = (filtered.length*78)+"px";
+  $("#vscroll").scrollTop = 0;
+  renderWindow();
+  renderEmptyDetail();
+}
+let tid=null;
+$("#q").addEventListener("input",()=>{clearTimeout(tid);tid=setTimeout(apply,110);});
+
+/* virtual list */
+const ROW_H = 78;
+function renderWindow(){
+  const sc = $("#vscroll"), top = sc.scrollTop, h = sc.clientHeight;
+  const a = Math.max(0,Math.floor(top/ROW_H)-6), b = Math.min(filtered.length,Math.ceil((top+h)/ROW_H)+6);
+  let html = "";
+  for(let i=a;i<b;i++){
+    const r = filtered[i];
+    const badges =
+      (r.avis===1?'<span class="badge vis">带图</span>':"") +
+      (r.src==="vlm"?'<span class="badge vlm">VLM</span>':'<span class="badge pend">待转录</span>') +
+      (r.lang!=="en"?'<span class="badge lang">'+esc(r.lang)+"</span>":"") +
+      (r.ans?'<span class="badge vlm">答案</span>':"") +
+      (r.tp?'<span class="badge" title="'+esc(r.tp)+'">'+esc(r.fm||"分类")+'</span>':"");
+    html += '<div class="qrow" data-i="'+i+'" aria-selected="'+(sel===i)+'" style="transform:translateY('+(i*ROW_H)+'px)">'+
+      '<div class="qh"><span class="qn">Q'+esc(r.q)+'</span><span class="fname">'+esc(r.f)+'</span><span class="badges">'+badges+"</span></div>"+
+      '<div class="qtext">'+esc(r.stem||"（无文字 · 见位图）")+"</div></div>";
+  }
+  $("#vrows").innerHTML = html;
+  $("#vrows").querySelectorAll(".qrow").forEach(el=>el.addEventListener("click",()=>select(+el.dataset.i)));
+}
+$("#vscroll").addEventListener("scroll",renderWindow);
+
+function select(i){
+  sel = i;
+  $("#vrows").querySelectorAll(".qrow").forEach(el=>el.setAttribute("aria-selected",(+el.dataset.i)===i));
+  renderDetail(filtered[i]);
+}
+
+function renderEmptyDetail(){
+  $("#detailInner").innerHTML = '<div class="empty"><div><h2>选一道题，看它的位图与文字</h2>'+
+    '<p>左侧每一道题都对应一张从 PDF 渲染的逐题裁图。文字只是可检索的索引，'+
+    '谱图 / 结构式 / 表格以位图为唯一真相。默认已筛出「带图」题。</p></div></div>';
+}
+
+function kv(pairs){
+  let h = '<dl class="kv">';
+  for(const [k,v] of pairs){if(v==null||v==="")continue;h += "<dt>"+esc(k)+"</dt><dd>"+v+"</dd>";}
+  return h+"</dl>";
+}
+function optList(o){
+  if(!o||!o.length)return "";
+  return '<div class="opts">'+o.map(x=>'<div class="opt">'+esc(x)+"</div>").join("")+"</div>";
+}
+function parseJsonArr(s){try{const v=JSON.parse(s);return Array.isArray(v)?v:[]}catch(e){return s?[s]:[]}}
+
+function renderDetail(r){
+  if(!r){renderEmptyDetail();return;}
+  const crop = r.crop;
+  const opts = parseJsonArr(r.opt);
+  const fml = parseJsonArr(r.fml);
+  const caps = parseJsonArr(r.caps);
+  const isStruct = r.st==="crop_bitmap";
+  let h = "";
+  h += '<div class="dhead"><h2>Q'+esc(r.q)+" · "+esc(r.lvl||"")+"</h2>"+
+       '<span class="meta">'+esc(r.qid)+" · "+esc(r.lang)+" · "+esc(r.src)+"</span></div>";
+  h += '<div class="srcline">'+esc(r.f)+" · "+esc(r.ses||"—")+"</div>";
+
+  h += '<section class="sect"><h3>① 位图 · 真相层 <span class="tag">crop_bitmap</span></h3>'+
+       '<div class="imgframe"><img loading="lazy" src="'+esc(crop)+'" alt="Q'+esc(r.q)+' 逐题裁图">'+
+       '<div class="imgcap"><span>'+esc(crop)+"</span><span>page "+esc(r.ps)+"→"+esc(r.pe)+
+       " · y "+esc(r.ys)+"→"+esc(r.ye)+" · gfx "+esc(r.ng)+"</span></div></div></section>";
+
+  h += '<section class="sect"><h3>② 文字 · 索引层 <span class="tag">'+(r.src==="vlm"?"VLM 转录":"原生文本兜底")+"</span></h3>"+
+       '<div class="stem">'+esc(r.stem||"（此题文字尚待转录，位图已完整保留）")+"</div>"+
+       (opts.length?optList(opts):"")+"</section>";
+
+  if(fml.length||r.chart||caps.length){
+    h += '<section class="sect"><h3>③ 化学式 / 图表 / 结构说明</h3>';
+    if(fml.length)h += '<div class="formulas">'+esc(fml.join("   "))+"</div>";
+    if(r.chart)h += '<p style="font-size:13px;color:var(--ink-2);margin:10px 0 0">'+esc(r.chart)+"</p>";
+    if(caps.length)h += '<p style="font-size:13px;color:var(--ink-2);margin:8px 0 0">结构说明：'+esc(caps.join("；"))+"</p>";
+    h += "</section>";
+  }
+
+  if(isStruct){
+    h += '<section class="sect"><div class="callout"><b>结构式以位图为唯一真相。</b> '+
+         "本机没有 OCSR / RDKit 校验器，schema 里 <b>structures[SMILES] 已硬禁</b>（maxItems:0），"+
+         "VLM 只输出可读文字 caption，绝不编造机器可读的化学记号。要看结构式，看上方裁图。</div></section>";
+  }
+
+  if(r.ans){
+    h += '<section class="sect"><h3>答案</h3><div class="answerbox">'+esc(r.ans)+"</div></section>";
+  }
+
+  if(r.tp){
+    const ttl = (META.tax_title||{})[r.tp]||"";
+    const dec = r.tpd==="auto"?"置信足够 · 自动归类":(r.tpd==="review"?"需人工复核":"");
+    h += '<section class="sect"><h3>分类 <span class="tag">L0 + L2 嵌入</span></h3>'+kv([
+      ["题型", esc(r.fm||"—")],
+      ["用途", esc(r.stp||"—")],
+      ["主题", '<code>'+esc(r.tp)+"</code>"+(ttl?" · "+esc(ttl):"")],
+      ["相似度", '<span class="num">'+esc(r.tps||"—")+"</span>"+(dec?" · "+esc(dec):"")],
+    ])+"</section>";
+  }
+
+  h += '<section class="sect"><h3>溯源 / Provenance</h3>'+kv([
+    ["来源", esc(r.f)],
+    ["考季", esc(r.ses||"—")],
+    ["逐题裁图", '<a href="'+esc(crop)+'" target="_blank">打开 PNG</a>'],
+    ["原始 PDF", r.pdf?'<a href="'+esc(r.pdf)+'" target="_blank">打开 PDF 原件</a>':""],
+    ["原始 URL", r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.url.slice(0,72))+"…</a>":""],
+    ["边界 bbox", '<span class="num">p'+esc(r.ps)+" y"+esc(r.ys)+" → p"+esc(r.pe)+" y"+esc(r.ye)+"</span>"],
+    ["矢量对象数", '<span class="num">'+esc(r.ng)+"</span>"],
+    ["结构标记", '<span class="num">'+esc(r.sm||"none")+" / "+esc(r.st||"—")+"</span>"],
+  ])+"</section>";
+
+  $("#detailInner").innerHTML = h;
+}
+
+/* about */
+function renderAbout(){
+  const L = META.layers;
+  const st = META.stats;
+  let h = "";
+  h += "<h2>转录只出文字，图片怎么保留？</h2>";
+  h += '<p class="lead">视觉模型（qwen2.5vl:7b）的输入是<b>逐题裁图位图</b>，输出是'+
+       "<b>结构化文字 JSON</b>——题干、选项、化学式、图表描述、置信度。"+
+       "转录记录里没有任何 base64 或图像字段（实测 "+nfmt(META.transcript_records)+" 条记录，"+
+       "图像字段 0）。所以图片不是「被转成文字丢掉」，而是<b>另开一条无损位图链路</b>保留，文字只是它的检索索引。</p>";
+
+  h += "<h3>三层保留</h3>";
+  for(const l of L){
+    h += '<div class="layer"><div class="ln">'+esc(l.n)+'</div><div><div class="ttl">'+esc(l.title)+"</div>"+
+         '<div class="desc">'+l.desc+"</div></div><div class=\"sz\">"+esc(l.size)+"</div></div>";
+  }
+
+  h += '<div class="stats">';
+  for(const s of st){h += '<div class="stat"><div class="n">'+esc(s.n)+'</div><div class="l">'+esc(s.l)+"</div></div>";}
+  h += "</div>";
+
+  h += "<h3>同一道题：位图 vs 文字</h3>";
+  h += '<p style="color:var(--ink-2);font-size:13.5px;max-width:70ch;margin:0 0 8px">以 Q39（¹H-NMR 谱图题）为例。'+
+       "文字转录能还原题干与四个分子式选项，但谱峰、刻度、峰形只在位图里；"+
+       "这也是为什么旧「pdftotext + 正则」路线不可逆——它把版面/矢量图形压成了一维字符流。</p>";
+  h += '<div class="sbs">';
+  h += '<div class="col"><div class="cap">① 位图（真相）</div><div class="imgframe"><img src="'+esc(META.example.crop)+'" alt="Q39 NMR 裁图"></div></div>';
+  h += '<div class="col"><div class="cap">② VLM 文字（索引）</div><pre>'+esc(META.example.json)+"</pre></div>";
+  h += "</div>";
+
+  h += "<h3>字段对照（QBANK_V2.csv，每行 100% 填充且文件存在）</h3>";
+  h += "<table><thead><tr><th>字段</th><th>承载</th></tr></thead><tbody>"+
+       "<tr><td><code>crop</code></td><td>逐题裁图 PNG 相对路径（位图真相层入口）</td></tr>"+
+       "<tr><td><code>pdf</code> / <code>url</code></td><td>原始 PDF 绝对路径 / 来源 URL（无损矢量原件）</td></tr>"+
+       "<tr><td><code>page_start / y_start / page_end / y_end</code></td><td>裁图在 PDF 中的几何边界，可回溯到页与坐标</td></tr>"+
+       "<tr><td><code>n_gfx_objects</code></td><td>区域内矢量对象数（判断含图含表）</td></tr>"+
+       "<tr><td><code>has_visual / structure_mode / structure_truth</code></td><td>是否含图 / <code>unsupported_structure</code> / <code>crop_bitmap</code></td></tr>"+
+       "<tr><td><code>stem / options / formulas / chart / structure_captions</code></td><td>文字索引层（可检索，不替代位图）</td></tr>"+
+       "<tr><td><code>structures</code></td><td>恒为空数组：无 OCSR/RDKit 校验器，硬禁 SMILES</td></tr>"+
+       "</tbody></table>";
+
+  const CB = META.classify || {};
+  h += "<h3>分类覆盖到什么语言</h3>";
+  h += '<p style="color:var(--ink-2);font-size:13.5px;max-width:74ch">'+
+       "L0 规则 + L2 向量分类现在覆盖 <b>"+nfmt(CB.rows||0)+"</b> 行，其中官方译本 <b>"+
+       nfmt(CB.non_en||0)+"</b> 行。<b>译本不继承英语卷的主题</b>："+
+       "同一考季的 TZ1 / TZ2 卷有约七成题目逐字相同，靠内容指纹无法判定某份语言卷对应哪一份英文卷，"+
+       "继承会给上千行贴错标签。所以译本走自己的 L0 + L2 判定，代价是多跑一次嵌入。</p>";
+
+  h += "<h3>为什么不用 OCR / 不把图片文字化存进库</h3>";
+  h += '<p style="color:var(--ink-2);font-size:13.5px;max-width:74ch">化学题的谱图、结构式、能量曲线、数据表格是'+
+       "<b>矢量图形</b>，born-digital PDF 的原生文本层根本读不出它们（旧路线里变成 <code>109876543210</code>、<code>H3C CH3 C A. C Cl Br</code> 这类乱码）。"+
+       "V2 把每道题按连续题号 Viterbi 解码出几何边界后，直接从 PDF 渲染成 1191px 宽的位图切片（跨页题纵向拼接），"+
+       "位图无损保留一切视觉信息；VLM 读位图产出可检索文字。两层互补，缺一不可：要检索用文字，要核对图形用位图。</p>";
+
+  $("#aboutInner").innerHTML = h;
+}
+
+/* view switch */
+function switchView(v){
+  const browse = v==="browse";
+  document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",String(t.dataset.view===v)));
+  $("#listView").classList.toggle("hidden",!browse);
+  $("#detailView").classList.toggle("hidden",!browse);
+  $("#aboutView").classList.toggle("hidden",browse);
+  if(browse){renderWindow();}else{renderAbout();}
+}
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>switchView(t.dataset.view)));
+
+apply();
+</script>
+</body>
+</html>

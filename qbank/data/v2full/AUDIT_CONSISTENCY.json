@@ -1,0 +1,920 @@
+{
+  "duplicates": {
+    "groups": 465,
+    "rows_in_groups": 941,
+    "answer_conflicts": []
+  },
+  "answer_vs_options": {
+    "checked": 3436,
+    "out_of_range": [],
+    "short_options": [
+      {
+        "qid": "V2-98317ba2d123-029",
+        "answer": "C",
+        "options": 2,
+        "file": "Chemistry paper 1 TZ2 HL_34b8145d.pdf",
+        "qnum": "29"
+      },
+      {
+        "qid": "V2-2423ef51f558-023",
+        "answer": "C",
+        "options": 2,
+        "file": "Chemistry paper 1 TZ2 SL_bc54ab38.pdf",
+        "qnum": "23"
+      }
+    ]
+  },
+  "qnum_continuity": {
+    "files": 560,
+    "files_not_1_to_n": 0,
+    "detail": []
+  },
+  "translated_twins": [
+    {
+      "key": [
+        "2010/2010",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 120
+      }
+    },
+    {
+      "key": [
+        "2010/2010",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 90
+      }
+    },
+    {
+      "key": [
+        "2010/2010",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 9,
+      "translations": {
+        "non-en": 25
+      }
+    },
+    {
+      "key": [
+        "2010/2010",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 7,
+      "translations": {
+        "non-en": 20
+      }
+    },
+    {
+      "key": [
+        "2012/2012",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 40
+      }
+    },
+    {
+      "key": [
+        "2012/2012",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 30
+      }
+    },
+    {
+      "key": [
+        "2012/2012",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 10,
+      "translations": {
+        "non-en": 10
+      }
+    },
+    {
+      "key": [
+        "2012/2012",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 7,
+      "translations": {
+        "non-en": 7
+      }
+    },
+    {
+      "key": [
+        "2013/2013",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 80
+      }
+    },
+    {
+      "key": [
+        "2013/2013",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 60
+      }
+    },
+    {
+      "key": [
+        "2013/2013",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 9,
+      "translations": {
+        "non-en": 16
+      }
+    },
+    {
+      "key": [
+        "2013/2013",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 8,
+      "translations": {
+        "non-en": 13
+      }
+    },
+    {
+      "key": [
+        "2013/2013",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 30
+      }
+    },
+    {
+      "key": [
+        "2013/2013",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 24,
+      "translations": {
+        "non-en": 24
+      }
+    },
+    {
+      "key": [
+        "2014/2014",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 80
+      }
+    },
+    {
+      "key": [
+        "2014/2014",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 90
+      }
+    },
+    {
+      "key": [
+        "2014/2014",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 11,
+      "translations": {
+        "non-en": 16
+      }
+    },
+    {
+      "key": [
+        "2014/2014",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 8,
+      "translations": {
+        "non-en": 20
+      }
+    },
+    {
+      "key": [
+        "2014/2014",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 29,
+      "translations": {
+        "non-en": 54
+      }
+    },
+    {
+      "key": [
+        "2014/2014",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 26,
+      "translations": {
+        "non-en": 70
+      }
+    },
+    {
+      "key": [
+        "2015/2015",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 80
+      }
+    },
+    {
+      "key": [
+        "2015/2015",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 60
+      }
+    },
+    {
+      "key": [
+        "2015/2015",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 10,
+      "translations": {
+        "non-en": 19
+      }
+    },
+    {
+      "key": [
+        "2015/2015",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 7,
+      "translations": {
+        "non-en": 14
+      }
+    },
+    {
+      "key": [
+        "2015/2015",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 37,
+      "translations": {
+        "non-en": 69
+      }
+    },
+    {
+      "key": [
+        "2015/2015",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 32,
+      "translations": {
+        "non-en": 60
+      }
+    },
+    {
+      "key": [
+        "2016/2016",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 120
+      }
+    },
+    {
+      "key": [
+        "2016/2016",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 90
+      }
+    },
+    {
+      "key": [
+        "2016/2016",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 7,
+      "translations": {
+        "non-en": 17
+      }
+    },
+    {
+      "key": [
+        "2016/2016",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 5,
+      "translations": {
+        "non-en": 13
+      }
+    },
+    {
+      "key": [
+        "2016/2016",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 29,
+      "translations": {
+        "non-en": 81
+      }
+    },
+    {
+      "key": [
+        "2016/2016",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 20,
+      "translations": {
+        "non-en": 58
+      }
+    },
+    {
+      "key": [
+        "2017/2017",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 120
+      }
+    },
+    {
+      "key": [
+        "2017/2017",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 90
+      }
+    },
+    {
+      "key": [
+        "2017/2017",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 9,
+      "translations": {
+        "non-en": 26
+      }
+    },
+    {
+      "key": [
+        "2017/2017",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 8,
+      "translations": {
+        "non-en": 22
+      }
+    },
+    {
+      "key": [
+        "2017/2017",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 29,
+      "translations": {
+        "non-en": 79
+      }
+    },
+    {
+      "key": [
+        "2017/2017",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 21,
+      "translations": {
+        "non-en": 59
+      }
+    },
+    {
+      "key": [
+        "2018/2018",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 120
+      }
+    },
+    {
+      "key": [
+        "2018/2018",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 90
+      }
+    },
+    {
+      "key": [
+        "2018/2018",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 10,
+      "translations": {
+        "non-en": 28
+      }
+    },
+    {
+      "key": [
+        "2018/2018",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 7,
+      "translations": {
+        "non-en": 21
+      }
+    },
+    {
+      "key": [
+        "2018/2018",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 27,
+      "translations": {
+        "non-en": 77
+      }
+    },
+    {
+      "key": [
+        "2018/2018",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 20,
+      "translations": {
+        "non-en": 56
+      }
+    },
+    {
+      "key": [
+        "2019/2019",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 120
+      }
+    },
+    {
+      "key": [
+        "2019/2019",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 90
+      }
+    },
+    {
+      "key": [
+        "2019/2019",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 7,
+      "translations": {
+        "non-en": 19
+      }
+    },
+    {
+      "key": [
+        "2019/2019",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 6,
+      "translations": {
+        "non-en": 16
+      }
+    },
+    {
+      "key": [
+        "2019/2019",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 27,
+      "translations": {
+        "non-en": 81
+      }
+    },
+    {
+      "key": [
+        "2019/2019",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 19,
+      "translations": {
+        "non-en": 53
+      }
+    },
+    {
+      "key": [
+        "2020/2020",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 40
+      }
+    },
+    {
+      "key": [
+        "2020/2020",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 30
+      }
+    },
+    {
+      "key": [
+        "2020/2020",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 7,
+      "translations": {
+        "non-en": 7
+      }
+    },
+    {
+      "key": [
+        "2020/2020",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 4,
+      "translations": {
+        "non-en": 4
+      }
+    },
+    {
+      "key": [
+        "2020/2020",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 19,
+      "translations": {
+        "non-en": 19
+      }
+    },
+    {
+      "key": [
+        "2020/2020",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 14,
+      "translations": {
+        "non-en": 14
+      }
+    },
+    {
+      "key": [
+        "2021/2021",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 200
+      }
+    },
+    {
+      "key": [
+        "2021/2021",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 150
+      }
+    },
+    {
+      "key": [
+        "2021/2021",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 11,
+      "translations": {
+        "non-en": 43
+      }
+    },
+    {
+      "key": [
+        "2021/2021",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 8,
+      "translations": {
+        "non-en": 28
+      }
+    },
+    {
+      "key": [
+        "2022/2022",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 200
+      }
+    },
+    {
+      "key": [
+        "2022/2022",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 120
+      }
+    },
+    {
+      "key": [
+        "2022/2022",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 8,
+      "translations": {
+        "non-en": 36
+      }
+    },
+    {
+      "key": [
+        "2022/2022",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 5,
+      "translations": {
+        "non-en": 20
+      }
+    },
+    {
+      "key": [
+        "2023/2023",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 200
+      }
+    },
+    {
+      "key": [
+        "2023/2023",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 150
+      }
+    },
+    {
+      "key": [
+        "2023/2023",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 9,
+      "translations": {
+        "non-en": 39
+      }
+    },
+    {
+      "key": [
+        "2023/2023",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 6,
+      "translations": {
+        "non-en": 28
+      }
+    },
+    {
+      "key": [
+        "2023/2023",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 28,
+      "translations": {
+        "non-en": 122
+      }
+    },
+    {
+      "key": [
+        "2023/2023",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 21,
+      "translations": {
+        "non-en": 91
+      }
+    },
+    {
+      "key": [
+        "2024/2024",
+        "paper_1",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 200
+      }
+    },
+    {
+      "key": [
+        "2024/2024",
+        "paper_1",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 150
+      }
+    },
+    {
+      "key": [
+        "2024/2024",
+        "paper_2",
+        "HL"
+      ],
+      "en_qnums": 8,
+      "translations": {
+        "non-en": 37
+      }
+    },
+    {
+      "key": [
+        "2024/2024",
+        "paper_2",
+        "SL"
+      ],
+      "en_qnums": 7,
+      "translations": {
+        "non-en": 26
+      }
+    },
+    {
+      "key": [
+        "2024/2024",
+        "paper_3",
+        "HL"
+      ],
+      "en_qnums": 24,
+      "translations": {
+        "non-en": 100
+      }
+    },
+    {
+      "key": [
+        "2024/2024",
+        "paper_3",
+        "SL"
+      ],
+      "en_qnums": 17,
+      "translations": {
+        "non-en": 75
+      }
+    },
+    {
+      "key": [
+        "2025/2025",
+        "paper_1a",
+        "HL"
+      ],
+      "en_qnums": 40,
+      "translations": {
+        "non-en": 200
+      }
+    },
+    {
+      "key": [
+        "2025/2025",
+        "paper_1a",
+        "SL"
+      ],
+      "en_qnums": 30,
+      "translations": {
+        "non-en": 180
+      }
+    },
+    {
+      "key": [
+        "2025/2025",
+        "paper_1b",
+        "HL"
+      ],
+      "en_qnums": 4,
+      "translations": {
+        "non-en": 17
+      }
+    },
+    {
+      "key": [
+        "2025/2025",
+        "paper_1b",
+        "SL"
+      ],
+      "en_qnums": 4,
+      "translations": {
+        "non-en": 18
+      }
+    }
+  ],
+  "answer_confidence": {
+    "none/none": 7876,
+    "pairs_exact/high": 3541,
+    "volume_letter/high": 97,
+    "pairs_exact/medium": 43
+  }
+}

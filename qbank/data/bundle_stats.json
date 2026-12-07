@@ -1,0 +1,44 @@
+{
+  "catalog_rows": 1922,
+  "manifest_rows": 972,
+  "per_source": {
+    "iblaurel": {
+      "db": "ib_iblaurel.db",
+      "rows": 17,
+      "binary": 17
+    },
+    "smashing_science": {
+      "db": "ib_smashing.db",
+      "rows": 54,
+      "binary": 54
+    },
+    "ibdocs": {
+      "db": "ib_ibdocs.db",
+      "rows": 899,
+      "binary": 0
+    },
+    "revisionprep": {
+      "db": "ib_revisionprep.db",
+      "rows": 24,
+      "binary": 0
+    },
+    "crushchemistry": {
+      "db": "ib_crushchem.db",
+      "rows": 17,
+      "binary": 0
+    },
+    "ibmaster": {
+      "db": "ib_ibmaster.db",
+      "rows": 10,
+      "binary": 0
+    },
+    "ibdocs_detail": {
+      "db": "ib_ibdocs_detail.db",
+      "rows": 899,
+      "contentUrl": 899
+    },
+    "crushchemistry_drive": {
+      "rows": 2
+    }
+  }
+}

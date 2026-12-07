@@ -1,0 +1,31 @@
+{
+  "question_rows": 13678,
+  "per_source": {
+    "iblaurel": {
+      "pdf_total": 17,
+      "text_ok": 17,
+      "questions": 57,
+      "pdf_with_questions": 2
+    },
+    "smashing_science": {
+      "pdf_total": 54,
+      "text_ok": 51,
+      "questions": 754,
+      "pdf_with_questions": 14,
+      "zip_skip": 3
+    },
+    "ibdocs": {
+      "pdf_total": 899,
+      "needs_ocr": 38,
+      "text_ok": 861,
+      "questions": 12867,
+      "pdf_with_questions": 768,
+      "mcq_answer_keys": 244
+    },
+    "crushchemistry": {
+      "pdf_total": 2,
+      "text_ok": 2,
+      "reference_skip": 2
+    }
+  }
+}

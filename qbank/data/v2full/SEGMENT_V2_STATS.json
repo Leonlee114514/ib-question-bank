@@ -1,0 +1,16 @@
+{
+ "files": 973,
+ "files_ok": 973,
+ "total_questions": 16627,
+ "perfect_files": 877,
+ "needs_vlm": 9980,
+ "with_graphics": 9908,
+ "by_family": {
+  "ib_num": 955,
+  "ib_qhash": 13,
+  "ib_q": 2,
+  "ib_section": 3
+ },
+ "crops": true,
+ "note": "incremental merge m01820/m01948/m02150: +74 rows (4 May 2026 paper 1A/1B volumes) +73 rows (May 2011/12/13 paper 3, ib_section family) on top of the 16480-row whole run"
+}

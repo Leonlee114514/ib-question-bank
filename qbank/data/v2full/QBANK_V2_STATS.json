@@ -1,0 +1,60 @@
+{
+ "boundaries": 16627,
+ "transcripts": 4933,
+ "questions": 11557,
+ "reference_excluded": 98,
+ "reference_files": [
+  "Chemistry data book 2025_gdrive.pdf",
+  "IB Chem Guide 2025_gdrive.pdf",
+  "same book but 2 pages per sheet (215 pages)_1c11aa28.pdf",
+  "syllabus click here_fce512b4.pdf"
+ ],
+ "answer_side_excluded": 4972,
+ "answer_side_files": 313,
+ "qid_unique": 11557,
+ "stem_source": {
+  "native_fallback": 6721,
+  "vlm": 4836
+ },
+ "quality": {
+  "low_untranscribed": 6721,
+  "high": 4836
+ },
+ "answer_source": {
+  "none": 7876,
+  "pairs_exact": 3584,
+  "volume_letter": 97
+ },
+ "with_answer": 3681,
+ "with_visual": 5531,
+ "with_crop": 11557,
+ "with_formula": 2374,
+ "structure_gate": {
+  "structures_nonempty": 0,
+  "structure_mode": {
+   "none": 4365,
+   "unsupported_structure": 7192
+  },
+  "with_structure_captions": 929,
+  "policy": "no OCSR/RDKit validator -> SMILES forbidden; crop_bitmap only"
+ },
+ "empty_stem": 0,
+ "replacement_char_rows": 0,
+ "low_quality_no_answer": 4731,
+ "low_confidence_rejected": 0,
+ "review_queue_excluded": 520,
+ "validation_gate": {
+  "transcripts_accepted": 4836,
+  "policy": "RESPONSE_SCHEMA guided decoding + pydantic(extra=forbid) + latex_lint + low-confidence/fragment gate; failures retried then routed to REVIEW_QUEUE.jsonl"
+ },
+ "languages": {
+  "en": 6208,
+  "non-en": 5349
+ },
+ "sources": {
+  "smashing_science": 508,
+  "ibdocs": 10736,
+  "iblaurel": 313
+ },
+ "sessions": 18
+}

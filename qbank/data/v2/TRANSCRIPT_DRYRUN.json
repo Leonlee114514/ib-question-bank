@@ -1,0 +1,9 @@
+[
+ {
+  "image": "data\\v2\\crops\\Chemistry_paper_1_TZ1_HL_d55b1957.pdf\\q039.png",
+  "prompt_chars": 1103,
+  "image_b64_chars": 46972,
+  "dry_run": true,
+  "model": "qwen2.5vl:7b"
+ }
+]

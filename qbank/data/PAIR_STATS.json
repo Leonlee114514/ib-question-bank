@@ -1,0 +1,83 @@
+{
+  "input_question_rows": 13678,
+  "input_manifest_urls": 972,
+  "volume_pairs_strict": 226,
+  "volume_pairs_iblaurel": 1,
+  "volume_pairs_total": 227,
+  "qp_cells": 4666,
+  "ms_cells": 3556,
+  "joined_cells": 3444,
+  "pairs_written": 3444,
+  "volumes_written": 227,
+  "unpaired_written": 1334,
+  "volume_answers_written": 227,
+  "by_confidence": {
+    "high": 3401,
+    "medium": 43
+  },
+  "by_answer_type": {
+    "mcq_letter": 3374,
+    "markscheme_text": 43,
+    "iblaurel_key": 27
+  },
+  "by_pair_method": {
+    "exact_url": 3417,
+    "iblaurel_topic": 27
+  },
+  "by_quality_flag": {
+    "clean": 3436,
+    "spillover_next_qnum": 8
+  },
+  "unpaired_by_reason": {
+    "no_matching_answer_qnum": 1222,
+    "no_matching_question_qnum": 112
+  },
+  "unpaired_by_side": {
+    "question": 1222,
+    "answer": 112
+  },
+  "volumes_by_session": {
+    "2010/M2010": 8,
+    "2010/N2010": 4,
+    "2011/M2011": 9,
+    "2011/N2011": 4,
+    "2012/M2012": 8,
+    "2012/N2012": 4,
+    "2013/M2013": 8,
+    "2013/N2013": 6,
+    "2014/M2014": 12,
+    "2014/N2014": 6,
+    "2015/M2015": 12,
+    "2015/N2015": 6,
+    "2016/M2016": 6,
+    "2016/N2016": 2,
+    "2017/M2017": 4,
+    "2017/N2017": 2,
+    "2018/M2018": 4,
+    "2018/N2018": 2,
+    "2019/M2019": 4,
+    "2019/N2019": 6,
+    "2020/N2020": 6,
+    "2021/M2021": 8,
+    "2021/N2021": 4,
+    "2022/M2022": 8,
+    "2022/N2022": 5,
+    "2023/M2023": 14,
+    "2023/N2023": 12,
+    "2024/M2024": 13,
+    "2024/N2024": 7,
+    "2025/M2025": 18,
+    "2025/N2025": 14,
+    "": 1
+  },
+  "volume_answers_by_doc_type": {
+    "mcq_answer_key": 219,
+    "markscheme": 7,
+    "practice": 1
+  },
+  "volume_answers_by_qnum_count": {
+    "full_10plus": 98,
+    "collapsed_1": 120,
+    "partial_2_9": 9
+  }
+}

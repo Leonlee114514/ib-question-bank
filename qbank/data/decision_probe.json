@@ -1,0 +1,38 @@
+{
+  "C_answer_length": {
+    "n": 3444,
+    "median": 1,
+    "le_3_chars": 3374,
+    "gt_40_chars": 64,
+    "pct_single_letter": 0.9797
+  },
+  "A_seconds": 209.3,
+  "A_margin_gate": {
+    "auto": {
+      "n": 100,
+      "valid": 96,
+      "invalid_json_or_range": 4,
+      "agree_with_embed_top1": 70,
+      "agree_rate": 0.7292,
+      "mean_margin": 0.0489,
+      "pick_2_or_3": 26
+    },
+    "review": {
+      "n": 100,
+      "valid": 99,
+      "invalid_json_or_range": 1,
+      "agree_with_embed_top1": 42,
+      "agree_rate": 0.4242,
+      "mean_margin": 0.0099,
+      "pick_2_or_3": 57
+    }
+  },
+  "B_answer_augment": {
+    "n": 64,
+    "top1_changed": 7,
+    "top1_changed_rate": 0.1094,
+    "margin_up": 10,
+    "margin_down": 11,
+    "mean_margin_delta": 0.0001
+  }
+}

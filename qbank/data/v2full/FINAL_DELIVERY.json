@@ -1,0 +1,25 @@
+{
+  "language_scope": "en-only (es/fr/de translations kept in bank, excluded from local VLM work queue)",
+  "converged": true,
+  "coverage": 1.0,
+  "scope": "goal",
+  "target": 3748,
+  "covered": 3748,
+  "remaining": 0,
+  "goal_stage": "needs_vlm crops complete",
+  "all_real_questions": 11410,
+  "stage2_pending": 2312,
+  "transcripts_good": 4689,
+  "review_queue": 520,
+  "bank_questions": 11410,
+  "with_answer": 4780,
+  "stem_source": {
+    "native_fallback": 6813,
+    "vlm": 4597
+  },
+  "languages": {
+    "en": 6061,
+    "non-en": 5349
+  },
+  "all_gates_green": true
+}

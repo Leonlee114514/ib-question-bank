@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IB Biology · V2 刷题题库</title>
+<style>
+:root{
+  --bg:#F1F3F1; --surface:#FFFFFF; --surface2:#F7F9F7; --ink:#1B2733;
+  --muted:#5A6672; --faint:#5C6A74; --border:#D4DAD6; --border2:#E5EAE6;
+  --accent:#1E6257; --on-accent:#FFFFFF; --accent-soft:#E3EFEB;
+  --ok:#1E6257; --ok-bg:#E3EFEB; --bad:#A3341F; --bad-bg:#F7E7E2;
+  --warn:#8A6212; --warn-bg:#F5EEDD; --focus:#1E6257;
+  --scroll:#C4CDC7; --row-h:66px;
+}
+:root[data-theme="bench"]{
+  --bg:#141C22; --surface:#1D2830; --surface2:#22303A; --ink:#EAF0EC;
+  --muted:#A6B2AC; --faint:#8A9891; --border:#33424A; --border2:#2A3840;
+  --accent:#6FC2AE; --on-accent:#102018; --accent-soft:#243B36;
+  --ok:#6FC2AE; --ok-bg:#243B36; --bad:#E8917C; --bad-bg:#3B2826;
+  --warn:#E0BC6A; --warn-bg:#3A3222; --focus:#6FC2AE;
+  --scroll:#41525A; --row-h:66px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%}
+body{
+  background:var(--bg); color:var(--ink);
+  font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--accent-soft);color:var(--ink)}
+input,button,select{font:inherit;color:var(--ink);caret-color:var(--focus)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+*{scrollbar-color:var(--scroll) transparent;scrollbar-width:thin}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:var(--scroll);border-radius:6px}
+::-webkit-scrollbar-track{background:transparent}
+
+.topbar{
+  height:56px; display:flex; align-items:center; gap:14px; padding:0 18px;
+  background:var(--surface); border-bottom:1px solid var(--border);
+  position:sticky; top:0; z-index:20;
+}
+.brand{font-weight:650; font-size:15px; white-space:nowrap; letter-spacing:.01em}
+.brand small{font-weight:400; color:var(--muted); margin-left:8px; font-size:13px}
+.search{flex:1; max-width:520px; position:relative}
+.search input{
+  width:100%; height:36px; padding:0 12px 0 34px; border:1px solid var(--border);
+  border-radius:7px; background:var(--surface2); font-size:14px;
+}
+.search input::placeholder{color:var(--faint)}
+.search .mag{position:absolute;left:10px;top:9px;width:16px;height:16px;color:var(--faint);pointer-events:none}
+.search .mag svg{display:block;width:16px;height:16px}
+.topstats{color:var(--muted); font-size:13px; white-space:nowrap}
+.btn{
+  border:1px solid var(--border); background:var(--surface2); color:var(--ink);
+  border-radius:7px; padding:7px 13px; cursor:pointer; font-size:14px;
+  transition:background .14s ease,border-color .14s ease;
+}
+.btn:hover:not(:disabled){background:var(--accent-soft);border-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+.btn.primary:hover:not(:disabled){filter:brightness(1.08)}
+.menuBtn{display:none}
+
+.app{
+  height:calc(100dvh - 56px); display:grid;
+  grid-template-columns:344px minmax(0,1fr);
+}
+.rail{
+  border-right:1px solid var(--border); background:var(--surface);
+  overflow-y:auto; display:flex; flex-direction:column;
+}
+.rail section{padding:14px 16px; border-bottom:1px solid var(--border2)}
+.sec-h{font-size:12px; font-weight:650; color:var(--muted); letter-spacing:.06em; margin:0 0 10px}
+.fgroup{margin-bottom:11px}
+.fgroup label{display:block; font-size:12px; color:var(--muted); margin-bottom:5px}
+select{
+  width:100%; height:32px; padding:0 8px; border:1px solid var(--border);
+  border-radius:6px; background:var(--surface2); font-size:13px;
+}
+.chips{display:flex; flex-wrap:wrap; gap:6px}
+.chip{
+  border:1px solid var(--border); background:var(--surface2); border-radius:6px;
+  padding:4px 9px; font-size:12.5px; cursor:pointer; color:var(--muted);
+  transition:background .14s ease,color .14s ease,border-color .14s ease;
+}
+.chip:hover{background:var(--accent-soft);color:var(--ink)}
+.chip.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+.cardbar{height:9px;background:var(--border2);border-radius:5px;overflow:hidden;display:flex}
+.cardbar i{display:block;height:100%}
+.cardbar .g{background:var(--ok)} .cardbar .b{background:var(--bad)}
+.cardnums{display:flex;gap:12px;margin-top:9px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.cardnums b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+.listwrap{flex:1;min-height:220px;display:flex;flex-direction:column}
+.listmeta{font-size:12px;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between}
+#list{overflow-y:auto;flex:1;border:1px solid var(--border2);border-radius:7px;background:var(--surface2)}
+.qrow{
+  display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--border2);
+  background:transparent;padding:8px 10px;cursor:pointer;color:var(--ink);
+  transition:background .12s ease;
+}
+.qrow:last-child{border-bottom:0}
+.qrow:hover{background:var(--accent-soft)}
+.qrow.sel{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.qrow .l1{display:flex;gap:8px;align-items:baseline;font-size:12px;color:var(--muted)}
+.qrow .l1 .qn{font-weight:650;color:var(--ink);font-size:13px}
+.qrow .l1 .tag{background:var(--border2);border-radius:4px;padding:0 5px}
+.qrow .l2{display:block;min-width:0;font-size:12.5px;color:var(--ink);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qrow .l1 .st{margin-left:auto;font-weight:650;font-size:12px}
+.qrow .l1 .st.ok{color:var(--ok)} .qrow .l1 .st.bad{color:var(--bad)}
+.pager{display:flex;gap:8px;align-items:center;margin-top:9px;font-size:12.5px;color:var(--muted)}
+.pager .sp{flex:1}
+
+.stage{overflow-y:auto;padding:24px 28px 60px}
+.stage-inner{max-width:820px;margin:0 auto}
+.qcard{animation:qIn .22s ease both}
+@keyframes qIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.qcard{animation:none}}
+.qhead{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:14px}
+.badge{
+  font-size:12px;padding:3px 8px;border-radius:5px;border:1px solid var(--border);
+  background:var(--surface2);color:var(--muted);
+}
+.badge.strong{background:var(--accent-soft);border-color:var(--accent);color:var(--ink);font-weight:600}
+.badge.warn{background:var(--warn-bg);border-color:var(--warn);color:var(--warn)}
+.qhead .qid{margin-left:auto;font-size:12px;color:var(--faint);font-variant-numeric:tabular-nums}
+.stem{
+  max-width:72ch;font-size:16px;line-height:1.68;white-space:pre-wrap;word-break:break-word;
+  background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:16px 18px;
+}
+.bitmap{
+  margin-top:14px;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);
+}
+.bitmap .bh{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--border2);font-size:12.5px;color:var(--muted)}
+.bitmap .bh .sp{flex:1}
+.bitmap .bhstate{color:var(--faint);font-size:12px;white-space:nowrap}
+.bitmap img{display:block;width:100%;height:auto;background:#fff}
+.bitmap .err{padding:14px;color:var(--bad);font-size:13px}
+.details{margin-top:12px}
+details{border:1px solid var(--border);border-radius:8px;background:var(--surface);margin-bottom:8px}
+summary{cursor:pointer;padding:9px 13px;font-size:13px;color:var(--muted);font-weight:600}
+details[open] summary{border-bottom:1px solid var(--border2)}
+.dbody{padding:11px 13px;font-size:14px;white-space:pre-wrap;word-break:break-word;max-width:72ch}
+.dbody ul{margin:0;padding-left:20px}
+
+.opts{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;
+  border:1px solid var(--border);border-radius:8px;background:var(--surface);
+  padding:11px 13px;cursor:pointer;color:var(--ink);transition:background .13s ease,border-color .13s ease;
+}
+.opt:hover{background:var(--accent-soft)}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.right{border-color:var(--ok);background:var(--ok-bg)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.opt .lt{
+  flex:0 0 26px;height:26px;border-radius:6px;border:1px solid var(--border);
+  display:grid;place-items:center;font-weight:650;font-size:13px;background:var(--surface2);
+}
+.opt.sel .lt{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.opt.right .lt{background:var(--ok);color:var(--on-accent);border-color:var(--ok)}
+.opt.wrong .lt{background:var(--bad);color:var(--on-accent);border-color:var(--bad)}
+.opt .tx{flex:1;font-size:14.5px;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+.actbar{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.actbar .sp{flex:1}
+.feedback{margin-top:15px;border-radius:9px;padding:13px 15px;font-size:14px;border:1px solid}
+.feedback.ok{background:var(--ok-bg);border-color:var(--ok);color:var(--ink)}
+.feedback.bad{background:var(--bad-bg);border-color:var(--bad);color:var(--ink)}
+.feedback.info{background:var(--surface2);border-color:var(--border);color:var(--muted)}
+.feedback b{font-weight:700}
+.feedback .ansline{margin-top:6px;font-size:13px;color:var(--muted)}
+.prov{margin-top:20px;border-top:1px solid var(--border);padding-top:14px;font-size:12.5px;color:var(--muted)}
+.prov a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.prov .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px 16px;margin-top:7px}
+.navbar{display:flex;gap:9px;margin-top:20px;align-items:center}
+.navbar .sp{flex:1}
+.empty{
+  border:1px dashed var(--border);border-radius:10px;padding:34px 18px;text-align:center;
+  color:var(--muted);background:var(--surface);
+}
+.empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:6px}
+.about{max-width:820px;margin:0 auto;font-size:14px;line-height:1.75}
+.about h2{font-size:17px;margin:22px 0 8px}
+.about table{border-collapse:collapse;width:100%;font-size:13.5px}
+.about th,.about td{border:1px solid var(--border);padding:7px 10px;text-align:left}
+.about th{background:var(--surface2)}
+.about code{background:var(--surface2);padding:1px 5px;border-radius:4px;font-size:12.5px}
+code,kbd{font-family:ui-monospace,"Cascadia Code",Consolas,monospace}
+/* ── lightbox: click bitmap to zoom ─────────────────────────────────── */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,14,18,.9);display:none;align-items:center;justify-content:center;cursor:zoom-out;overflow:hidden}
+.lightbox.open{display:flex}
+.lightbox img{max-width:94vw;max-height:88vh;object-fit:contain;background:#fff;border-radius:3px;box-shadow:0 24px 70px -14px rgba(0,0,0,.75);cursor:grab;transform-origin:center center;user-select:none;-webkit-user-drag:none}
+.lightbox img.dragging{cursor:grabbing}
+.lightbox-bar{position:absolute;top:12px;left:16px;right:16px;display:flex;align-items:center;gap:8px;color:#EAF0EC;font-size:13px;pointer-events:none}
+.lightbox-bar .lb-t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lightbox-bar button{pointer-events:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:7px;padding:5px 11px;cursor:pointer;font-size:13px}
+.lightbox-bar button:hover{background:rgba(255,255,255,.24)}
+.lightbox-hint{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:rgba(234,240,236,.7);font-size:12px;pointer-events:none}
+
+@media (max-width:960px){
+  .menuBtn{display:inline-block}
+  .topstats{display:none}
+  .app{grid-template-columns:minmax(0,1fr)}
+  .rail{
+    position:fixed;left:0;top:56px;bottom:0;width:min(88vw,344px);z-index:30;
+    transform:translateX(-102%);transition:transform .2s ease;box-shadow:0 0 0 1px var(--border);
+  }
+  .rail.open{transform:none}
+  .stage{padding:16px 14px 50px;min-width:0}
+  .stage-inner{min-width:0}
+  .topbar{padding:0 10px;gap:8px}
+  .brand{font-size:13px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .brand small{display:none}
+  .search{flex:1 1 90px;min-width:0;max-width:none}
+  .btn{padding:6px 9px;font-size:13px}
+  .prov .grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  .brand{display:none}
+  .topbar{gap:6px}
+  .search input{padding-left:30px}
+  .search .mag{left:8px}
+  .stem{font-size:15px;padding:13px 14px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <button class="btn menuBtn" id="menuBtn" aria-label="打开筛选">筛选</button>
+  <div class="brand">IB Biology · V2 刷题题库<small>英语题 · 位图真相</small></div>
+  <div class="search">
+    <span class="mag" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4 L14 14"/></svg></span>
+    <input id="q" type="search" placeholder="搜索题干、选项、公式、知识点、卷名…" autocomplete="off">
+  </div>
+  <div class="topstats" id="topstats"></div>
+  <button class="btn" id="themeBtn">切换主题</button>
+  <button class="btn" id="aboutBtn">关于</button>
+</header>
+
+<div class="app">
+  <aside class="rail" id="rail">
+    <section>
+      <div class="sec-h">做题范围</div>
+      <div class="chips" id="stypeChips"></div>
+      <div class="fgroup" style="margin-top:12px">
+        <label>错题本 / 答案可靠性 / 题干质量</label>
+        <div class="chips" id="toggles"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-h">筛选</div>
+      <div class="fgroup"><label for="fForm">题型</label><select id="fForm"></select></div>
+      <div class="fgroup"><label for="fCog">认知层次</label><select id="fCog"></select></div>
+      <div class="fgroup"><label for="fStrand">知识领域</label><select id="fStrand"></select></div>
+      <div class="fgroup"><label for="fTopic2">知识主题（2025 考纲）</label><select id="fTopic2"></select></div>
+      <div class="fgroup"><label for="fLevel">层级</label><select id="fLevel"></select></div>
+      <div class="fgroup"><label for="fPaper">试卷</label><select id="fPaper"></select></div>
+      <div class="fgroup"><label for="fSession">考季</label><select id="fSession"></select></div>
+      <div style="margin-top:12px"><button class="btn" id="resetBtn" style="width:100%">重置全部筛选</button></div>
+    </section>
+
+    <section>
+      <div class="sec-h">答题卡（当前筛选集）</div>
+      <div class="cardbar" id="cardbar"></div>
+      <div class="cardnums" id="cardnums"></div>
+    </section>
+
+    <section class="listwrap">
+      <div class="sec-h">题目列表</div>
+      <div class="listmeta"><span id="listCount"></span><span id="listPage"></span></div>
+      <div id="list"></div>
+      <div class="pager">
+        <button class="btn" id="prevPage">上一页</button>
+        <span class="sp"></span>
+        <button class="btn" id="nextPage">下一页</button>
+      </div>
+    </section>
+
+    <section>
+      <details id="taxBox">
+        <summary>考纲词表（153 个知识点，点击筛题）</summary>
+        <div class="dbody" id="taxBody" style="max-height:280px;overflow:auto"></div>
+      </details>
+    </section>
+  </aside>
+
+  <main class="stage" id="stage"><div class="stage-inner" id="stageInner"></div></main>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大" hidden>
+  <div class="lightbox-bar"><span class="lb-t" id="lbTitle"></span><span id="lbZoom">100%</span><button id="lbOut" type="button">−</button><button id="lbIn" type="button">＋</button><button id="lbReset" type="button">复位</button><button id="lbClose" type="button">关闭 ✕</button></div>
+  <img id="lbImg" alt="放大预览">
+  <div class="lightbox-hint">滚轮缩放 · 拖动平移 · Esc / 点空白处关闭</div>
+</div>
+
+<script id="qdata" type="application/json">__QBANK_DATA__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("qdata").textContent);
+const R = D.rows, META = D.meta, TAX = D.tax;
+const LS_ANS = "qbank_study_v2_answers_v1";
+const LS_THEME = "qbank-study-v2-theme";
+
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(LS_ANS) || "{}") || {}; } catch (e) { answers = {}; }
+
+const state = {
+  q: "", stype: "all", form: "all", cog: "all", strand: "all", topic2: "all",
+  level: "all", paper: "all", session: "all", code: "",
+  visual: false, wrongOnly: false, exactOnly: false, highQual: false,
+  page: 0, cur: null, pick: "", pageSize: 20, view: "study"
+};
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s)
+  .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const fmt = (n) => Number(n).toLocaleString("en-US");
+const uniq = (arr) => [...new Set(arr.filter((x) => x !== "" && x != null))].sort();
+
+const hayCache = new Map();
+function hay(r) {
+  if (hayCache.has(r.qid)) return hayCache.get(r.qid);
+  const s = [r.stem, r.f, r.ses, r.top1, r.top1t, r.top2, r.top3, r.strand, r.topic2,
+    (r.ch || []).map((c) => c[1]).join(" "), (r.fml || []).join(" "),
+    (r.caps || []).join(" "), r.chart, r.ans, r.qid].join(" ").toLowerCase();
+  hayCache.set(r.qid, s);
+  return s;
+}
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  return R.filter((r) => {
+    if (q && hay(r).indexOf(q) < 0) return false;
+    if (state.stype !== "all" && r.stype !== state.stype) return false;
+    if (state.form !== "all" && r.form !== state.form) return false;
+    if (state.cog !== "all" && r.cog !== state.cog) return false;
+    if (state.strand !== "all" && r.strand !== state.strand) return false;
+    if (state.topic2 !== "all" && r.topic2 !== state.topic2) return false;
+    if (state.level !== "all" && r.lvl !== state.level) return false;
+    if (state.paper !== "all" && r.paper !== state.paper) return false;
+    if (state.session !== "all" && r.ses !== state.session) return false;
+    if (state.code && r.top1 !== state.code) return false;
+    if (state.visual && !r.avis) return false;
+    if (state.exactOnly && r.asrc !== "pairs_exact") return false;
+    if (state.highQual && r.qual !== "high") return false;
+    if (state.wrongOnly && !(answers[r.qid] && answers[r.qid].correct === false)) return false;
+    return true;
+  });
+}
+
+function save() {
+  try { localStorage.setItem(LS_ANS, JSON.stringify(answers)); } catch (e) { /* storage full or blocked */ }
+}
+
+/* ---------- controls ---------- */
+const STYPES = [["all", "全部"], ["graded", "可判分"], ["self_mark", "自评"], ["reference", "研读"]];
+function buildChips() {
+  $("stypeChips").innerHTML = STYPES.map(([v, l]) =>
+    `<button class="chip${state.stype === v ? " on" : ""}" data-stype="${v}">${l}</button>`).join("");
+  const T = [
+    ["wrongOnly", "只看错题"], ["visual", "含图题"],
+    ["exactOnly", "答案逐题配对"], ["highQual", "VLM 高质量"]
+  ];
+  $("toggles").innerHTML = T.map(([k, l]) =>
+    `<button class="chip${state[k] ? " on" : ""}" data-toggle="${k}">${l}</button>`).join("");
+}
+function fillSelect(id, key, labelFn) {
+  const vals = uniq(R.map((r) => r[key]));
+  $(id).innerHTML = `<option value="all">全部（${vals.length}）</option>` +
+    vals.map((v) => `<option value="${esc(v)}">${esc(labelFn ? labelFn(v) : v)}</option>`).join("");
+}
+
+function bind() {
+  $("stypeChips").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-stype]"); if (!b) return;
+    state.stype = b.dataset.stype; state.page = 0; buildChips(); render();
+  });
+  $("toggles").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-toggle]"); if (!b) return;
+    const k = b.dataset.toggle; state[k] = !state[k]; state.page = 0; buildChips(); render();
+  });
+  let t = null;
+  $("q").addEventListener("input", (e) => {
+    clearTimeout(t);
+    t = setTimeout(() => { state.q = e.target.value; state.page = 0; render(); }, 110);
+  });
+  const map = { fForm: "form", fCog: "cog", fStrand: "strand", fTopic2: "topic2",
+    fLevel: "level", fPaper: "paper", fSession: "session" };
+  Object.entries(map).forEach(([id, k]) => $(id).addEventListener("change", (e) => {
+    state[k] = e.target.value; state.page = 0; render();
+  }));
+  $("resetBtn").addEventListener("click", () => {
+    Object.assign(state, { q: "", stype: "all", form: "all", cog: "all", strand: "all",
+      topic2: "all", level: "all", paper: "all", session: "all", code: "",
+      visual: false, wrongOnly: false, exactOnly: false, highQual: false, page: 0 });
+    $("q").value = "";
+    $("fForm").value = "all"; $("fCog").value = "all"; $("fStrand").value = "all";
+    $("fTopic2").value = "all"; $("fLevel").value = "all"; $("fPaper").value = "all";
+    $("fSession").value = "all";
+    buildChips(); renderTax(); render();
+  });
+  $("prevPage").addEventListener("click", () => { if (state.page > 0) { state.page--; render(); } });
+  $("nextPage").addEventListener("click", () => { state.page++; render(); });
+  $("list").addEventListener("click", (e) => {
+    const row = e.target.closest("[data-qid]"); if (!row) return;
+    openQ(row.dataset.qid);
+    if (window.innerWidth <= 960) $("rail").classList.remove("open");
+  });
+  $("stageInner").addEventListener("click", onStageClick);
+  $("themeBtn").addEventListener("click", toggleTheme);
+  $("aboutBtn").addEventListener("click", () => {
+    state.view = state.view === "about" ? "study" : "about"; render();
+  });
+  $("menuBtn").addEventListener("click", () => $("rail").classList.toggle("open"));
+  $("taxBody").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-code]"); if (!b) return;
+    state.code = state.code === b.dataset.code ? "" : b.dataset.code;
+    state.page = 0; renderTax(); render();
+  });
+  document.addEventListener("keydown", onKey);
+}
+
+function toggleTheme() {
+  const root = document.documentElement;
+  const next = root.getAttribute("data-theme") === "bench" ? "paper" : "bench";
+  root.setAttribute("data-theme", next);
+  try { localStorage.setItem(LS_THEME, next); } catch (e) { /* ignore */ }
+}
+(function initTheme() {
+  let v = "paper";
+  try { v = localStorage.getItem(LS_THEME) || "paper"; } catch (e) { /* ignore */ }
+  document.documentElement.setAttribute("data-theme", v);
+})();
+
+/* ---------- render ---------- */
+function render() {
+  const fs = filtered();
+  $("topstats").textContent = `命中 ${fmt(fs.length)} / ${fmt(META.total)} 题 · 可判分 ${fmt(META.graded)}`;
+  renderCard(fs);
+  renderList(fs);
+  if (state.view === "about") renderAbout();
+  else renderStage(fs);
+}
+
+function renderCard(fs) {
+  let done = 0, right = 0, bad = 0;
+  fs.forEach((r) => {
+    const a = answers[r.qid];
+    if (a && a.correct !== null && a.correct !== undefined) {
+      done++; if (a.correct) right++; else bad++;
+    }
+  });
+  const n = fs.length || 1;
+  $("cardbar").innerHTML =
+    `<i class="g" style="width:${(right / n * 100).toFixed(2)}%"></i>` +
+    `<i class="b" style="width:${(bad / n * 100).toFixed(2)}%"></i>`;
+  $("cardnums").innerHTML =
+    `已做 <b>${fmt(done)}</b> · 正确 <b>${fmt(right)}</b> · 错误 <b>${fmt(bad)}</b> · 未做 <b>${fmt(fs.length - done)}</b>`;
+}
+
+function renderList(fs) {
+  const pages = Math.max(1, Math.ceil(fs.length / state.pageSize));
+  if (state.page >= pages) state.page = pages - 1;
+  const slice = fs.slice(state.page * state.pageSize, (state.page + 1) * state.pageSize);
+  $("listCount").textContent = `共 ${fmt(fs.length)} 题`;
+  $("listPage").textContent = `第 ${state.page + 1} / ${pages} 页`;
+  $("prevPage").disabled = state.page <= 0;
+  $("nextPage").disabled = state.page >= pages - 1;
+  if (!slice.length) {
+    $("list").innerHTML = `<div class="empty" style="border:0;padding:26px 12px">当前筛选没有题目</div>`;
+    return;
+  }
+  $("list").innerHTML = slice.map((r) => {
+    const a = answers[r.qid];
+    let st = "", cls = "";
+    if (a && a.correct === true) { st = "对"; cls = "ok"; }
+    else if (a && a.correct === false) { st = "错"; cls = "bad"; }
+    else if (a) { st = "看"; }
+    const txt = (r.stem || "").replace(/\s+/g, " ").slice(0, 78);
+    return `<button class="qrow${state.cur === r.qid ? " sel" : ""}" data-qid="${esc(r.qid)}">
+      <span class="l1"><span class="qn">#${esc(r.qn || "?")}</span>
+        <span class="tag">${esc(r.formL)}</span>
+        <span class="tag">${esc(r.top1)}</span>
+        <span class="st ${cls}">${st}</span></span>
+      <span class="l2">${esc(txt)}</span></button>`;
+  }).join("");
+}
+
+function openQ(qid) {
+  state.cur = qid; state.pick = ""; state.view = "study";
+  render();
+  const el = $("stage"); if (el) el.scrollTop = 0;
+}
+
+function renderStage(fs) {
+  const box = $("stageInner");
+  if (!state.cur || !fs.some((r) => r.qid === state.cur)) {
+    state.cur = fs.length ? fs[0].qid : null;
+    state.pick = "";
+  }
+  if (!state.cur) {
+    box.innerHTML = `<div class="empty"><b>没有匹配的题目</b>
+      放宽筛选条件，或点「重置全部筛选」。<br>当前题库共 ${fmt(META.total)} 道英语题。</div>`;
+    return;
+  }
+  const r = R.find((x) => x.qid === state.cur);
+  const a = answers[r.qid];
+  const idx = fs.findIndex((x) => x.qid === r.qid);
+
+  const head = `<div class="qhead">
+    <span class="badge strong">#${esc(r.qn || "?")}</span>
+    <span class="badge">${esc(r.formL)}</span>
+    <span class="badge">${esc(r.cogL)}</span>
+    <span class="badge strong" title="知识点 top1">${esc(r.top1)} ${esc(r.top1t)}</span>
+    <span class="badge">${esc(r.lvl)}</span>
+    ${r.paper ? `<span class="badge">${esc(r.paper)}</span>` : ""}
+    ${r.ses ? `<span class="badge">${esc(r.ses)}</span>` : ""}
+    ${r.avis ? `<span class="badge strong">含图</span>` : ""}
+    ${r.qual !== "high" ? `<span class="badge warn">文字索引待转录</span>` : ""}
+    <span class="qid">${esc(r.qid)}</span></div>`;
+
+  const bitmap = `<div class="bitmap">
+    <div class="bh"><span>位图真相层 · 逐题裁图（结构式 / 谱图 / 表格以此为准）</span>
+      <span id="imgState" class="bhstate">加载位图中…</span>
+      <span class="sp"></span><a href="${esc(r.crop)}" target="_blank" rel="noopener">打开原图</a></div>
+    <img id="cropImg" src="${esc(r.crop)}" alt="题目 ${esc(r.qid)} 的原始位图裁图" loading="lazy">
+  </div>`;
+
+  let extra = "";
+  if ((r.fml || []).length) extra += `<details><summary>公式 / 图表标注（${r.fml.length}）</summary><div class="dbody"><ul>${r.fml.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div></details>`;
+  if ((r.caps || []).length) extra += `<details><summary>结构描述（${r.caps.length}）</summary><div class="dbody"><ul>${r.caps.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div></details>`;
+  if (r.chart) extra += `<details><summary>图表说明</summary><div class="dbody">${esc(r.chart)}</div></details>`;
+  if (r.top2 || r.top3) extra += `<details><summary>知识点候选（语义检索 top3）</summary><div class="dbody">
+    <div>1. <b>${esc(r.top1)}</b> — ${esc(r.top1t)}（${esc(r.margin)} margin，${esc(r.dec)}）</div>
+    <div>2. ${esc(r.top2)}</div><div>3. ${esc(r.top3)}</div>
+    <div style="margin-top:8px;color:var(--muted);font-size:12.5px">零样本 nomic-embed-text 余弦召回，2025 考纲受控词表；老卷存在考纲域差，知识点仅供检索，不作为判分依据。</div></div></details>`;
+
+  let body = "";
+  if (r.stype === "graded") body = gradedBody(r, a);
+  else if (r.stype === "self_mark") body = selfBody(r, a);
+  else body = refBody(r, a);
+
+  const prov = `<div class="prov"><div>溯源（每道题都可回溯到 PDF 原文档与页码）</div>
+    <div class="grid">
+      <div>来源：${esc(r.src)}</div><div>卷文件：${esc(r.f)}</div>
+      <div>页 / y：${esc(r.ps)}–${esc(r.pe)} / ${esc(r.ys)}–${esc(r.ye)}</div>
+      <div>矢量对象：${esc(r.ng)}</div>
+      <div>答案来源：${esc(r.asrc || "无")}（${esc(atLabel(r.at))}）</div>
+      <div>题干来源：${esc(r.ssrc)} · ${esc(r.qual)}</div>
+      <div><a href="${esc(r.pdf)}" target="_blank" rel="noopener">打开 PDF 原件</a></div>
+      <div><a href="${esc(r.crop)}" target="_blank" rel="noopener">打开位图裁图</a></div>
+      ${r.url ? `<div style="grid-column:1/-1">原始下载：<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></div>` : ""}
+    </div></div>`;
+
+  const nav = `<div class="navbar">
+    <button class="btn" data-act="prev" ${idx <= 0 ? "disabled" : ""}>上一题</button>
+    <span class="sp"></span><span style="font-size:12.5px;color:var(--muted)">${fmt(idx + 1)} / ${fmt(fs.length)}</span>
+    <span class="sp"></span>
+    <button class="btn" data-act="next" ${idx >= fs.length - 1 ? "disabled" : ""}>下一题</button></div>`;
+
+  box.innerHTML = `<div class="qcard">${head}<div class="stem">${esc(r.stem)}</div>
+    ${bitmap}<div class="details">${extra}</div>${body}${prov}${nav}</div>`;
+
+  const img = $("cropImg");
+  if (img) {
+    const st = $("imgState");
+    const finish = (ok) => { if (st) st.textContent = ok ? "位图已加载" : "位图不可用"; };
+    if (img.complete) finish(img.naturalWidth > 0);
+    else {
+      img.addEventListener("load", () => finish(true), { once: true });
+      img.addEventListener("error", () => finish(false), { once: true });
+    }
+    img.addEventListener("error", () => {
+      const p = img.parentNode;
+      if (p) { img.remove(); const d = document.createElement("div");
+        d.className = "err"; d.textContent = "位图加载失败；文字索引与 PDF 原件仍可用。"; p.appendChild(d); }
+    });
+  }
+}
+
+/* m04050: answer-form vocabulary shared with the explorer facet. */
+const AT_LABEL = {mcq_letter:"选择题字母答案", markscheme_text:"markscheme 文本",
+  iblaurel_key:"iBLaurel 练习答案键", exact_block:"逐题答案块",
+  glued_bitmap:"答案位图（题答连体切分）", answer_text:"答案文本", none:"无"};
+function atLabel(v) { return AT_LABEL[v] || v || "无"; }
+
+function reliability(r) {
+  if (r.asrc === "pairs_exact") return "答案来自卷级目录树精确配对的逐题答案键，可靠性高。";
+  if (r.asrc === "volume_letter") return "答案是从答案卷的字母表按题号重新解析出来的，已与答案表逐条核对一致。";
+  if (r.asrc === "volume_fallback") return "答案是卷级 markscheme 兜底提取的单字母，可能对应题号漂移，请对照位图/PDF 复核。";
+  if (r.at === "iblaurel_key") return "答案来自 iBLaurel 练习答案键。";
+  if (r.at === "exact_block") return "本题有按题号精裁的逐题答案块位图，见下方答案区块。";
+  if (r.at === "glued_bitmap") return "本题题干与答案连在同一张原图里，答案部分已单独裁成位图。";
+  return "该题未提供答案。";
+}
+
+function optHtml(r, a) {
+  const ch = (r.ch || []).length ? r.ch : [["A", ""], ["B", ""], ["C", ""], ["D", ""]];
+  const revealed = !!(a && a.correct !== null && a.correct !== undefined);
+  return `<div class="opts">${ch.map(([lt, tx]) => {
+    let cls = "";
+    if (state.pick === lt) cls = " sel";
+    if (revealed) {
+      if (lt === r.ansL) cls = " right";
+      else if (state.pick === lt || (a && a.pick === lt)) cls = " wrong";
+    }
+    return `<button class="opt${cls}" data-pick="${esc(lt)}" ${revealed ? "disabled" : ""}>
+      <span class="lt">${esc(lt)}</span><span class="tx">${esc(tx || "（选项文字缺失，请对照上方位图作答）")}</span></button>`;
+  }).join("")}</div>`;
+}
+
+function gradedBody(r, a) {
+  const revealed = !!(a && a.correct !== null && a.correct !== undefined);
+  let fb = "";
+  if (revealed) {
+    const ok = a.correct;
+    fb = `<div class="feedback ${ok ? "ok" : "bad"}">
+      <b>${ok ? "正确" : "错误"}</b> · 你的作答 ${esc(a.pick || "—")}，标准答案 <b>${esc(r.ansL)}</b>
+      <div class="ansline">${esc(reliability(r))}　答案形态 ${esc(atLabel(r.at))} ｜ 选项来源 ${esc(r.chs)} ｜ 规则置信 ${esc(r.rconf)}</div>
+      ${r.ans && r.ans.length > 2 ? `<div class="ansline">答案原文：${esc(r.ans.slice(0, 600))}</div>` : ""}
+      <div style="margin-top:9px"><button class="btn" data-act="retry">重做本题</button></div></div>`;
+  } else {
+    fb = `<div class="feedback info">选择 A–D 后提交。答案来源：${esc(r.asrc || "无")} ｜ ${esc(reliability(r))}</div>`;
+  }
+  return optHtml(r, a) + `<div class="actbar">
+    <button class="btn primary" data-act="submit" ${revealed || !state.pick ? "disabled" : ""}>提交答案</button>
+    <span class="sp"></span>
+    <button class="btn" data-act="reveal">直接看答案</button></div>${fb}`;
+}
+
+function selfBody(r, a) {
+  const revealed = !!(a && a.correct !== null && a.correct !== undefined);
+  const ansText = (r.ans || "").slice(0, 3000);
+  let fb = `<div class="feedback info">这是结构化大题 / markscheme 文本，无法自动判分。先自己写，再展开参考答案自评。</div>`;
+  if (revealed) fb += `<div class="feedback ${a.correct ? "ok" : "bad"}"><b>已自评：${a.correct ? "掌握" : "需复习"}</b>
+    <div class="ansline">${esc(reliability(r))}</div></div>`;
+  return `<details ${revealed ? "open" : ""}><summary>展开参考答案 / markscheme（${ansText.length} 字）</summary>
+    <div class="dbody">${esc(ansText || "（无参考答案文本）")}</div></details>` + fb +
+    `<div class="actbar">
+      <button class="btn" data-act="self-ok" ${revealed ? "disabled" : ""}>我答对了</button>
+      <button class="btn" data-act="self-bad" ${revealed ? "disabled" : ""}>需要复习</button>
+      ${revealed ? `<span class="sp"></span><button class="btn" data-act="retry">重新自评</button>` : ""}</div>`;
+}
+
+function refBody(r, a) {
+  const read = !!(a && a.correct === null);
+  const ansText = (r.ans || "").slice(0, 3000);
+  return `<div class="feedback info">该题未提供可判分答案，作为研读材料使用。位图与 PDF 原件是完整内容来源。</div>
+    ${ansText ? `<details><summary>展开已有答案文本（${ansText.length} 字）</summary><div class="dbody">${esc(ansText)}</div></details>` : ""}
+    <div class="actbar"><button class="btn" data-act="read" ${read ? "disabled" : ""}>${read ? "已研读" : "标记已研读"}</button></div>`;
+}
+
+function onStageClick(e) {
+  const b = e.target.closest("[data-act],[data-pick]"); if (!b) return;
+  const r = R.find((x) => x.qid === state.cur); if (!r) return;
+  if (b.dataset.pick) { state.pick = b.dataset.pick; renderStage(filtered()); return; }
+  const fs = filtered();
+  const idx = fs.findIndex((x) => x.qid === state.cur);
+  switch (b.dataset.act) {
+    case "submit": {
+      if (!state.pick) return;
+      answers[r.qid] = { pick: state.pick, correct: state.pick === r.ansL, ts: Date.now() };
+      save(); render(); break;
+    }
+    case "reveal": {
+      answers[r.qid] = { pick: state.pick || "", correct: false, ts: Date.now() };
+      save(); render(); break;
+    }
+    case "retry": {
+      delete answers[r.qid]; state.pick = ""; save(); render(); break;
+    }
+    case "self-ok": case "self-bad": {
+      answers[r.qid] = { pick: "self", correct: b.dataset.act === "self-ok", ts: Date.now() };
+      save(); render(); break;
+    }
+    case "read": {
+      answers[r.qid] = { pick: "read", correct: null, ts: Date.now() };
+      save(); render(); break;
+    }
+    case "prev": if (idx > 0) openQ(fs[idx - 1].qid); break;
+    case "next": if (idx < fs.length - 1) openQ(fs[idx + 1].qid); break;
+  }
+}
+
+/* ── lightbox: click bitmap to zoom ─────────────────────────────────── */
+(function(){
+  const lb=$("lightbox"), img=$("lbImg"), title=$("lbTitle"), zlabel=$("lbZoom");
+  let scale=1, tx=0, ty=0, drag=null;
+  function apply(){img.style.transform="translate("+tx+"px,"+ty+"px) scale("+scale+")";zlabel.textContent=Math.round(scale*100)+"%";}
+  function open(src,label){
+    img.src=src; title.textContent=label||"位图放大"; scale=1;tx=0;ty=0;apply();
+    lb.hidden=false;lb.classList.add("open");document.body.style.overflow="hidden";
+  }
+  function close(){lb.classList.remove("open");lb.hidden=true;img.removeAttribute("src");document.body.style.overflow="";}
+  window.lbOpen=open;window.lbClose=close;
+  $("lbClose").addEventListener("click",close);
+  $("lbOut").addEventListener("click",()=>{scale=Math.max(.25,scale/1.25);apply();});
+  $("lbIn").addEventListener("click",()=>{scale=Math.min(8,scale*1.25);apply();});
+  $("lbReset").addEventListener("click",()=>{scale=1;tx=0;ty=0;apply();});
+  lb.addEventListener("click",e=>{if(e.target===lb)close();});
+  lb.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.15:1/1.15;scale=Math.min(8,Math.max(.25,scale*f));apply();},{passive:false});
+  img.addEventListener("mousedown",e=>{e.preventDefault();drag={x:e.clientX-tx,y:e.clientY-ty};img.classList.add("dragging");});
+  window.addEventListener("mousemove",e=>{if(drag){tx=e.clientX-drag.x;ty=e.clientY-drag.y;apply();}});
+  window.addEventListener("mouseup",()=>{if(drag){drag=null;img.classList.remove("dragging");}});
+  document.addEventListener("click",e=>{
+    const t=e.target.closest("#cropImg");if(!t)return;
+    e.preventDefault();e.stopPropagation();
+    window.lbOpen(t.src,"题目位图 · "+(t.naturalWidth||"?")+"×"+(t.naturalHeight||"?")+"px");
+  });
+})();
+
+function onKey(e) {
+  if($("lightbox").classList.contains("open")){
+    if(e.key==="Escape"){e.preventDefault();window.lbClose();}
+    return;
+  }
+  if (state.view !== "study") return;
+  const tag = (e.target.tagName || "").toLowerCase();
+  if (tag === "input" || tag === "select" || tag === "textarea") return;
+  const fs = filtered();
+  const idx = fs.findIndex((x) => x.qid === state.cur);
+  if (e.key === "ArrowLeft" && idx > 0) { openQ(fs[idx - 1].qid); e.preventDefault(); }
+  else if (e.key === "ArrowRight" && idx < fs.length - 1) { openQ(fs[idx + 1].qid); e.preventDefault(); }
+  else if (/^[a-dA-D]$/.test(e.key) && state.cur) {
+    const r = R.find((x) => x.qid === state.cur);
+    if (r && r.stype === "graded" && !(answers[r.qid] && answers[r.qid].correct !== null)) {
+      state.pick = e.key.toUpperCase(); renderStage(fs); e.preventDefault();
+    }
+  } else if (e.key === "Enter" && state.pick && state.cur) {
+    const r = R.find((x) => x.qid === state.cur);
+    if (r && r.stype === "graded") {
+      answers[r.qid] = { pick: state.pick, correct: state.pick === r.ansL, ts: Date.now() };
+      save(); render(); e.preventDefault();
+    }
+  }
+}
+
+function renderTax() {
+  $("taxBody").innerHTML = TAX.map((t) =>
+    `<div style="padding:3px 0"><button class="chip${state.code === t.code ? " on" : ""}"
+      data-code="${esc(t.code)}" title="${esc(t.desc)}">${esc(t.code)} · ${esc(t.title)}</button></div>`).join("");
+}
+
+function renderAbout() {
+  const s = D.stats || {};
+  const st = s.study_type || {};
+  $("stageInner").innerHTML = `<div class="about"><div class="qcard">
+    <h2>这个页面是什么</h2>
+    <p>单文件离线刷题应用。<b>唯一数据源</b>是 <code>data/v2full/QBANK_V2.csv</code> 里 <code>language=='en'</code> 的
+    ${fmt(META.total)} 道题，题型 / 认知层次 / 知识点 / 可判分状态全部由 <code>scripts/classify_v2.py</code>
+    在这批 V2 数据上重新归纳计算，不再读旧的 <code>QUESTIONS.csv</code> / <code>PAIRS.csv</code> 管线。</p>
+
+    <h2>数据口径</h2>
+    <table><tr><th>指标</th><th>数值</th><th>说明</th></tr>
+      <tr><td>英语题目</td><td>${fmt(META.total)}</td><td>剔除非英语官方译本与非真题文档后</td></tr>
+      <tr><td>可自动判分</td><td>${fmt(META.graded)}</td><td>答案为单字母 A–D，做题时直接判对错</td></tr>
+      <tr><td>自评题</td><td>${fmt(META.self_mark)}</td><td>结构化大题，展开 markscheme 自评</td></tr>
+      <tr><td>研读题</td><td>${fmt(META.reference)}</td><td>无答案，只读 + 标记已研读</td></tr>
+      <tr><td>VLM 转录题干</td><td>${fmt(META.vlm)}</td><td>文字索引质量高</td></tr>
+      <tr><td>native_fallback 题干</td><td>${fmt(META.native)}</td><td>文字可能带导航头/破碎公式，位图为准</td></tr>
+      <tr><td>位图裁图覆盖</td><td>${fmt(META.crop_ok)} / ${fmt(META.total)}</td><td>逐题 PNG 一一对应</td></tr>
+      <tr><td>知识点词表</td><td>${fmt(META.taxonomy)}</td><td>官方 2025 考纲四主题 A/B/C/D 编码</td></tr>
+    </table>
+
+    <h2>分类怎么算出来的</h2>
+    <p>L0 用题干与元数据的结构信号（试卷类型、A–D 选项、指令动词、单位、图表、分值）判题型、认知层次与做题三态；
+    L2 用本机 <code>nomic-embed-text</code> 把题干与 153 个考纲标签分别编码，取余弦 top-3 与 margin。
+    query 前缀 <code>search_query: </code>、document 前缀 <code>search_document: </code>，嵌入维度 768。
+    知识点是<b>检索用</b>标签，不参与判分；约八成题目来自 2010–2024 老考纲卷，套 2025 标签存在域差。</p>
+
+    <h2>判分与可靠性</h2>
+    <p>只有 <code>answer</code> 是单字母 A–D 才自动判分。选项优先用 VLM 结构化 JSON，退路从题干内联
+    <code>A. / B. / C. / D.</code> 切片。答案来源会在做题区与溯源区显示：
+    <code>pairs_exact</code> 是卷级目录树精确配对的逐题答案键（可靠）；<code>volume_letter</code> 是从答案卷
+    字母表按题号重新解析出的单字母，已与答案表逐条核对一致。<b>结构式、谱图、表格永远以位图为唯一真相</b>，
+    VLM 只产纯文字索引，不生成 SMILES。</p>
+
+    <h2>答案形态</h2>
+    <p>「答案形态」表示这一页实际能给你看到什么，而不是题库里哪一列有值：
+    <code>选择题字母答案</code> 直接判对错；<code>逐题答案块</code> 是按题号从答案卷精裁的位图；
+    <code>答案位图（题答连体切分）</code> 是题干与答案原本连在同一张原图、已单独裁出答案部分；
+    <code>iBLaurel 练习答案键</code> 来自讲义自带的答案键；<code>无</code> 表示这题在所收文档里确实没有答案侧
+    （主要是 Smashing Science 复习合订本），以研读方式使用。</p>
+    ${(META.aform && Object.keys(META.aform).length) ? `<table><tr><th>答案形态</th><th>题数</th></tr>
+      ${Object.entries(META.aform).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<tr><td>${esc(atLabel(k))}</td><td>${fmt(v)}</td></tr>`).join("")}
+    </table>` : ""}
+
+    <h2>作答记录</h2>
+    <p>答题卡、错题本、自评结果存在浏览器 <code>localStorage</code>（键 <code>${LS_ANS}</code>），
+    不写回题库文件；换浏览器或清缓存会重置。快捷键：← / → 切题，A–D 选项，Enter 提交。</p>
+
+    <h2>重建方式</h2>
+    <p><code>.venv/Scripts/python.exe -B scripts/classify_v2.py</code> 重算分类，
+    <code>.venv/Scripts/python.exe -B scripts/build_study_v2.py</code> 重建本页。</p>
+  </div></div>`;
+}
+
+/* ---------- boot ---------- */
+fillSelect("fForm", "form");
+fillSelect("fCog", "cog");
+fillSelect("fStrand", "strand");
+fillSelect("fTopic2", "topic2");
+fillSelect("fLevel", "lvl");
+fillSelect("fPaper", "paper", (v) => v.replace("paper_", "Paper "));
+fillSelect("fSession", "ses");
+buildChips();
+renderTax();
+bind();
+render();
+</script>
+</body>
+</html>

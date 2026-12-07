@@ -1,0 +1,331 @@
+SKIP answer-side crops: 16480 -> 11508 paths
+SKIP non-English official translations: 11508 -> 6159 paths
+SKIP non-question docs: 6159 -> 6061 paths
+RESUME: 5209 already transcribed/reviewed, skipping
+TRANSCRIBE: 6061 total / 2319 todo / workers=4 / model=qwen2.5vl:7b / dry=False
+[1/2319] OK     q001.png                                   Which compound's molecular formula is the same as its empiri
+[2/2319] OK     q004.png                                   Which stage of operation immediately follows ionization in t
+[3/2319] OK     q006.png                                   Which element has the greatest first ionization energy?
+[4/2319] OK     q002.png                                   The equation for the complete combustion of propene, C₃H₆, i
+[5/2319] OK     q007.png                                   Which elements are in the same group of the periodic table?
+[6/2319] OK     q008.png                                   Which property of transition metals enables them to behave a
+[7/2319] OK     q009.png                                   Which statement best describes the lattice structure of soli
+[8/2319] OK     q010.png                                   Which compound is most likely to contain ionic bonding?
+[9/2319] OK     q011.png                                   11. Which molecule is polar?
+[10/2319] OK     q012.png                                   What is the shape of the hexacyanoferrate(III) ion, [Fe(CN)_
+[11/2319] OK     q013.png                                   Which set contains two or more species with delocalized π el
+[12/2319] OK     q014.png                                   14. Which of the following changes are exothermic?
+
+I. H₂SO₄
+[13/2319] OK     q015.png                                   Which change represents the standard enthalpy change of form
+[14/2319] OK     q018.png                                   18. Under which conditions does a sample of the same mass of
+[15/2319] OK     q021.png                                   21. Which factors affect the rate constant, k, of a reaction
+[16/2319] OK     q022.png                                   22. Which best describes a reaction in a state of equilibriu
+[17/2319] OK     q023.png                                   23. The equilibrium concentrations of X, Y, Z and W are 1, 2
+[18/2319] OK     q024.png                                   Which of the following molecules can act as a Lewis acid but
+[19/2319] OK     q027.png                                   Which solutions, mixed in equal concentrations and volumes, 
+[20/2319] OK     q030.png                                   Which element undergoes reduction in the following reaction?
+[21/2319] OK     q031.png                                   Which best describes reduction?
+[22/2319] OK     q033.png                                   What product is formed at the positive electrode (anode) whe
+[23/2319] OK     q034.png                                   Which pair of compounds can be distinguished by reacting the
+[24/2319] OK     q035.png                                   Which compound is most soluble in water?
+[25/2319] OK     q036.png                                   36. Which are features of successive members of a homologous
+[26/2319] OK     q037.png                                   37. Which formula represents propanenitrile?
+[27/2319] OK     q038.png                                   Which halogenoalkane reacts fastest with warm NaOH(aq)?
+[28/2319] OK     q001.png                                   What is the number of carbon atoms in 12g of ethanoic acid C
+[29/2319] OK     q002.png                                   Which of these molecular formulae are also empirical formula
+[30/2319] OK     q003.png                                   Which volume of ethane gas, in cm³, will produce 40 cm³ of c
+[31/2319] OK     q006.png                                   What is the correct trend going down groups 1 and 17?
+[32/2319] OK     q007.png                                   Which oxide will dissolve in water to give the solution with
+[33/2319] OK     q008.png                                   Which of these statements are correct?
+
+I. Zinc is not a tra
+[34/2319] OK     q009.png                                   Which of these species contains the shortest carbon to oxyge
+[35/2319] OK     q010.png                                   Which molecule is most polar?
+[36/2319] OK     q012.png                                   Which series shows the correct order of metallic bond streng
+[37/2319] OK     q013.png                                   Which statement is correct?
+[38/2319] OK     q017.png                                   17. Which reaction becomes more spontaneous as temperature i
+[39/2319] OK     q018.png                                   18. Which apparatus can be used to monitor the rate of this 
+[40/2319] OK     q019.png                                   Which change does not increase the rate of this reaction?
+
+C
+[41/2319] OK     q020.png                                   What are the units of the rate constant, k, if the rate equa
+[42/2319] OK     q024.png                                   24. Which of these oxides contribute to acid deposition?
+
+I.
+[43/2319] OK     q025.png                                   Which of these acids has the weakest conjugate base?
+[44/2319] OK     q026.png                                   Which species is a Lewis acid but not a Brønsted–Lowry acid?
+[45/2319] OK     q027.png                                   What is the pH of an ammonia solution that has [OH⁻] = 1 × 1
+[46/2319] OK     q031.png                                   31. Which statement is correct when a zinc spoon is electrop
+[47/2319] OK     q033.png                                   Which molecule will decolorize bromine water in the dark?
+[48/2319] OK     q034.png                                   Which molecule can be oxidized to a carboxylic acid by acidi
+[49/2319] OK     q035.png                                   Which is the electrophile in the nitration of benzene?
+[50/2319] OK     q036.png                                   What will be the major product in the reaction between but-1
+[51/2319] OK     q037.png                                   37. Which molecule has an enantiomer?
+[52/2319] OK     q038.png                                   A student obtained the following data to calculate q, using 
+[53/2319] OK     q001.png                                   Which volume, in cm³, of 0.20mol dm⁻³ NaOH(aq) is needed to 
+[54/2319] OK     q002.png                                   The complete combustion of 15.0 cm³ of a gaseous hydrocarbon
+[55/2319] OK     q005.png                                   Which representation would be correct for a species, Z, whic
+[56/2319] OK     q007.png                                   Which property increases down group 17, the halogens?
+[57/2319] OK     q008.png                                   Which correctly describes the reaction between potassium and
+[58/2319] OK     q009.png                                   The oxidation state of cobalt in the complex ion [Co(NH₃)₅Br
+[59/2319] OK     q010.png                                   What is the correct explanation for the colour of [Cu(H2O)6]
+[60/2319] OK     q011.png                                   How many electrons form the carbon–oxygen bond in methanal, 
+[61/2319] OK     q012.png                                   12. Between which pair of molecules can hydrogen bonding occ
+[62/2319] OK     q014.png                                   14. Which species has bond angles of 90°?
+[63/2319] OK     q016.png                                   16. Hydrazine reacts with oxygen.
+
+N₂H₄(l) + O₂(g) → N₂(g) +
+[64/2319] OK     q019.png                                   19. Which ionic compound has the largest value of lattice en
+[65/2319] OK     q020.png                                   20. Which experimental methods could be used to observe the 
+[66/2319] OK     q021.png                                   21. Which statement describes the characteristics of a trans
+[67/2319] OK     q026.png                                   Which species behave as Brønsted–Lowry bases in the followin
+[68/2319] OK     q027.png                                   27. What occurs when solid sodium hydrogen carbonate reacts 
+[69/2319] OK     q028.png                                   Which mixture is a buffer solution?
+[70/2319] OK     q029.png                                   Which salt solution has the highest pH?
+[71/2319] OK     q030.png                                   Which is a correct statement for the reaction below?
+
+2MnO_4
+[72/2319] OK     q033.png                                   33. An iron rod is electroplated with silver. Which is a cor
+[73/2319] OK     q037.png                                   37. Which statement is correct for a pair of enantiomers und
+[74/2319] OK     q038.png                                   38. A student carried out a titration to determine the conce
+[75/2319] OK     q039.png                                   What is always correct about the molecular ion, M⁺, in a mas
+[76/2319] OK     q001.png                                   How many oxygen atoms are present in 0.0500mol Ba(OH)_2•8H_2
+[77/2319] OK     q002.png                                   What is the change of state for a gas to a solid?
+[78/2319] OK     q003.png                                   How many moles of carbon dioxide are produced by the complet
+[79/2319] OK     q005.png                                   Which quantities are different between two species represent
+[80/2319] OK     q006.png                                   Which best explains why complexes of d-block elements are co
+[81/2319] OK     q007.png                                   Which elements are considered to be metalloids?
+
+I. Gallium
+
+[82/2319] OK     q008.png                                   Which property of elements increases down a group but decrea
+[83/2319] OK     q009.png                                   Which molecule can be represented by resonance structures?
+[84/2319] OK     q010.png                                   10. Which elements are capable of forming expanded octets?
+
+
+[85/2319] OK     q011.png                                   11. Which molecule has a tetrahedral molecular geometry?
+[86/2319] OK     q012.png                                   12. Alloying a metal with a metal of smaller atomic radius c
+[87/2319] OK     q013.png                                   13. Chlorofluorocarbons (CFCs) contain bonds of the followin
+[88/2319] OK     q016.png                                   16. Which alkane has the lowest standard entropy, S°?
+[89/2319] OK     q017.png                                   17. At which temperature could ΔH, ΔS, and ΔG all be positiv
+[90/2319] OK     q022.png                                   22. For the reaction I₂(g) + 3Cl₂(g) ⇌ 2ICl₃(g) at a certain
+[91/2319] OK     q023.png                                   23. Which of these changes would shift the equilibrium to th
+[92/2319] OK     q024.png                                   24. Equal volumes of 0.10mol dm⁻³ weak acid and strong acid 
+[93/2319] OK     q025.png                                   25. Which species has the weakest conjugate base?
+[94/2319] OK     q026.png                                   Which solutions will form a buffer when mixed?
+[95/2319] OK     q027.png                                   27. Which species can act both as a Lewis acid and a Lewis b
+[96/2319] OK     q029.png                                   What is the coefficient for H⁺ when the equation below is ba
+[97/2319] OK     q030.png                                   The standard electrode potentials for three half-cells invol
+[98/2319] OK     q031.png                                   31. Which factors affect the amount, in mol, of product form
+[99/2319] OK     q033.png                                   Which compound has a chiral carbon?
+[100/2319] OK     q034.png                                   Which conditions best favour oxidation of primary alcohols d
+[101/2319] OK     q035.png                                   Which statement best describes retrosynthesis?
+[102/2319] OK     q037.png                                   37. A well tested scientific idea which has been used to mak
+[103/2319] OK     q039.png                                   What information can be deduced about a compound through X-r
+[104/2319] OK     q001.png                                   How many moles of phosphate ions, PO₄³⁻, are there in 103.39
+[105/2319] OK     q002.png                                   What is the sum of the coefficients for the balanced equatio
+[106/2319] OK     q003.png                                   What is the yield of sodium chloride, in grams, when 4.60g o
+[107/2319] OK     q008.png                                   [Co(H2O)6]3+ is blue while [Co(CN)6]3- is pale yellow. Which
+[108/2319] OK     q009.png                                   Which of these period 3 oxides forms a solution with pH<7 wh
+[109/2319] OK     q010.png                                   Which configuration is that of a transition metal atom in it
+[110/2319] OK     q014.png                                   14. Which statements are correct for alloys?
+
+I. They are ho
+[111/2319] OK     q016.png                                   Consider the following equations:
+
+H₂(g) + F₂(g) → 2HF(g) 
+Δ
+[112/2319] OK     q021.png                                   The reaction between carbon monoxide and nitrogen dioxide fo
+[113/2319] OK     q022.png                                   22. Carbon dioxide dissolves in water as shown in the equati
+[114/2319] OK     q023.png                                   23. Which of the following statements is correct for the pos
+[115/2319] OK     q024.png                                   The pH of an aqueous solution Z is 5 and the pH of an aqueou
+[116/2319] OK     q026.png                                   26. Consider the phosphate buffer system, Na₂HPO₄ / NaH₂PO₄.
+[117/2319] OK     q028.png                                   In which reaction does H₂ act as an oxidizing agent?
+[118/2319] OK     q030.png                                   Which statement is correct for a reaction in a voltaic cell,
+[119/2319] OK     q031.png                                   31. Which statement is correct for the value of \(E^{\ominus
+[120/2319] OK     q034.png                                   Which of the following compounds can react with acidified po
+[121/2319] OK     q037.png                                   Which of the following compounds would give an optically act
+[122/2319] OK     q038.png                                   Which statements are correct about the molecular ion, M<sup>
+[123/2319] OK     q001.png                                   On analysis, a compound with molar mass 60 g mol⁻¹ was found
+[124/2319] OK     q002.png                                   300 cm³ of water is added to a solution of 200 cm³ of 0.5 mo
+[125/2319] OK     q004.png                                   Which statement about the species \(^{63}\text{Cu}^{2+}\) an
+[126/2319] OK     q006.png                                   Which statements about the periodic table are correct?
+
+I. T
+[127/2319] OK     q008.png                                   8. In which complexes does iron have an oxidation number of 
+[128/2319] OK     q010.png                                   10. Which species contain a dative covalent bond?
+
+I. HCHO
+I
+[129/2319] OK     q011.png                                   11. Which substance is made up of a lattice of positive ions
+[130/2319] OK     q012.png                                   Which molecule has an octahedral shape?
+[131/2319] OK     q016.png                                   16. Given the enthalpy change for the reaction below:
+
+2H₂(g
+[132/2319] OK     q017.png                                   17. Which is a correct definition of lattice enthalpy?
+[133/2319] OK     q018.png                                   Which reaction has the largest increase in entropy?
+[134/2319] OK     q019.png                                   19. Which changes increase the rate of the reaction below?
+
+
+[135/2319] OK     q020.png                                   20. Consider the following reaction.
+
+2P + Q → R + S
+
+This r
+[136/2319] OK     q021.png                                   21. What happens when the temperature of a reaction increase
+[137/2319] OK     q023.png                                   23. Which statements about a liquid are correct?
+
+I. When th
+[138/2319] OK     q024.png                                   24. What is the conjugate base of H₂CO₃ according to the Brø
+[139/2319] OK     q025.png                                   A solution of acid A has a pH of 1 and a solution of acid B 
+[140/2319] OK     q026.png                                   26. Which mixtures act as buffer solutions?
+
+I. 100 cm³ 0.1 
+[141/2319] OK     q027.png                                   27. Which solutions have a pH less than 7?
+
+I. Na₂CO₃(aq)
+II
+[142/2319] OK     q028.png                                   28. Equal volumes and concentrations of hydrochloric acid an
+[143/2319] OK     q029.png                                   29. Bromophenol blue changes from yellow to blue over the pH
+[144/2319] OK     q030.png                                   Consider the following reaction.
+
+MnO_4^-(aq) + 8H^+(aq) + 5
+[145/2319] OK     q031.png                                   The following equations indicate reactions that occur sponta
+[146/2319] OK     q032.png                                   32. A voltaic cell is made by connecting two half-cells repr
+[147/2319] OK     q033.png                                   33. For the electrolysis of aqueous copper(II) sulfate, whic
+[148/2319] OK     q034.png                                   34. Which of the following substances are structural isomers
+[149/2319] OK     q035.png                                   Which reaction pathway describes how ethanol can be formed?
+[150/2319] OK     q037.png                                   37. Which compound is an amide?
+[151/2319] OK     q038.png                                   Which process can produce a polyester?
+[152/2319] OK     q039.png                                   Which statement about stereoisomers is correct?
+A. 1,2-dichl
+[153/2319] OK     q001.png                                   0.040mol of (NH₄)₂Ni(SO₄)₂•6H₂O is dissolved in water to giv
+[154/2319] OK     q002.png                                   When sodium bromate(V), NaBrO₃, is heated, it reacts accordi
+[155/2319] OK     q003.png                                   At which temperature, in K, assuming constant pressure, is t
+[156/2319] OK     q006.png                                   Which statements are correct for the oxides of period 3 goin
+[157/2319] OK     q007.png                                   The elements argon, potassium, and calcium are consecutive i
+[158/2319] OK     q008.png                                   8. Cobalt forms the complex [Co(NH3)5Cl]2+. Which statements
+[159/2319] OK     q009.png                                   Which species contains a dative covalent (coordinate) bond?
+[160/2319] OK     q010.png                                   Which sequence has the molecules in order of increasing nitr
+[161/2319] OK     q011.png                                   Which process involves the breaking of hydrogen bonds?
+[162/2319] OK     q013.png                                   Which group of ions and molecules has delocalized electrons 
+[163/2319] OK     q016.png                                   16. Which processes have a negative value for \(\Delta S^{\o
+[164/2319] OK     q018.png                                   18. Consider the values of \(\Delta H^{\ominus}\) and \(\Del
+[165/2319] OK     q019.png                                   Consider the following reaction between hydrogen peroxide, h
+[166/2319] OK     q020.png                                   20. Consider the following reaction between nitrogen monoxid
+[167/2319] OK     q022.png                                   Which equilibrium reaction shifts to the product side when t
+[168/2319] OK     q024.png                                   24. Which definition of a base is correct?
+A. A Lewis base a
+[169/2319] OK     q025.png                                   25. A student adds 0.3 g of magnesium metal to equal volumes
+[170/2319] OK     q026.png                                   Which compound will produce an aqueous solution which has a 
+[171/2319] OK     q028.png                                   A buffer solution is formed by mixing equal volumes of 1.00m
+[172/2319] OK     q029.png                                   The acid–base indicator phenol red, HIn, changes colour from
+[173/2319] OK     q030.png                                   Which statement is correct for the following reaction?
+
+2ClO
+[174/2319] OK     q033.png                                   A number of molten metal chlorides are electrolysed, using t
+[175/2319] OK     q034.png                                   34. Which product is formed when bromine water is added to p
+[176/2319] OK     q035.png                                   Which equation represents a propagation step in the reaction
+[177/2319] OK     q037.png                                   37. Chloroethane, C₂H₅Cl, reacts with concentrated ammonia, 
+[178/2319] OK     q039.png                                   39. Which type(s) of stereoisomerism, if any, is/are present
+[179/2319] OK     q001.png                                   How many moles of FeS₂ are required to produce 32g of SO₂? (
+[180/2319] OK     q002.png                                   The volume of a sample of gas measured at 27°C is 10.0 dm³. 
+[181/2319] OK     q004.png                                   Which statements are correct for the emission spectrum of hy
+[182/2319] OK     q006.png                                   Which oxides produce an acidic solution when added to water?
+[183/2319] OK     q007.png                                   Which species will require the least energy for the removal 
+[184/2319] OK     q009.png                                   Which species has the same molecular geometry as SO3^2−?
+[185/2319] OK     q011.png                                   11. Which compound has the highest boiling point?
+[186/2319] OK     q014.png                                   Consider the following reactions:
+
+Fe₂O₃(s) + CO(g) → 2FeO(s
+[187/2319] OK     q018.png                                   Samples of sodium carbonate powder were reacted with separat
+[188/2319] OK     q019.png                                   What decreases the activation energy of a reaction?
+[189/2319] OK     q024.png                                   Which two species act as Brønsted–Lowry acids in the reactio
+[190/2319] OK     q025.png                                   What is the order of increasing pH for the following solutio
+[191/2319] OK     q026.png                                   Which species is not a Lewis base?
+[192/2319] OK     q027.png                                   27. An indicator, HIn, has a pKa of 5.1.
+
+HIn(aq) ⇌ H⁺(aq) +
+[193/2319] OK     q029.png                                   Which describes the flow of electrons in a voltaic cell?
+[194/2319] OK     q030.png                                   30. Which is correct for a redox reaction where the standard
+[195/2319] OK     q031.png                                   31. Consider the standard electrode potentials:
+
+Cr<sup>3+</
+[196/2319] OK     q032.png                                   Which compounds cause the colour of acidified potassium mang
+[197/2319] OK     q033.png                                   Which is correct for benzene?
+[198/2319] OK     q034.png                                   34. Which compounds react to form CH₃CH₂CH₂COOCH(CH₃)₂?
+[199/2319] OK     q035.png                                   Which statement about the reaction of a hydroxide ion with t
+[200/2319] OK     q036.png                                   What is the major product of the reaction of HBr with but-1-
+[201/2319] OK     q037.png                                   How many chiral carbon atoms are present in one molecule of 
+[202/2319] OK     q038.png                                   What is the ratio of areas under each signal in the \({}^{1}
+[203/2319] OK     q001.png                                   What is the number of ions in 0.20 mol of (NH4)3PO4?
+[204/2319] OK     q002.png                                   The equation for the reduction of iron(III) oxide is:
+
+Fe₂O₃
+[205/2319] OK     q003.png                                   3.0 dm³ of ethyne, C₂H₂, is mixed with 3.0 dm³ of hydrogen a
+[206/2319] OK     q004.png                                   Which ion would be deflected the most in a mass spectrometer
+[207/2319] OK     q007.png                                   Which equation represents a reaction that occurs under norma
+[208/2319] OK     q009.png                                   Which is an ionic compound?
+[209/2319] OK     q011.png                                   11. Which intermolecular forces are present in HI(l)?
+
+I. Hy
+[210/2319] OK     q013.png                                   13. Which substances have delocalized electrons in their str
+[211/2319] OK     q014.png                                   A 5.00 g sample of a substance was heated from 25.0°C to 35.
+[212/2319] OK     q016.png                                   16. Which is the best definition of electron affinity?
+[213/2319] OK     q017.png                                   17. Which is the best definition of the standard state?
+[214/2319] OK     q018.png                                   18. Consider the following information:
+
+CaCO₃(s)→CaO(s)+CO₂
+[215/2319] OK     q019.png                                   Which piece of equipment could not be used in an experiment 
+[216/2319] OK     q021.png                                   21. Which step in a multi-step reaction mechanism will be ra
+[217/2319] OK     q022.png                                   22. Iron(III) ions, Fe<sup>3+</sup>, react with thiocyanate 
+[218/2319] OK     q023.png                                   Consider the following reversible reaction:
+
+2NO₂(g)⇌N₂O₄(g)
+[219/2319] OK     q024.png                                   24. Which substance can act as a Lewis acid but not as a Brø
+[220/2319] OK     q026.png                                   For pure water at 50°C, K<sub>w</sub> = 5.48×10<sup>-14</sup
+[221/2319] OK     q028.png                                   28. Which salts will dissolve in water to give solutions wit
+[222/2319] OK     q030.png                                   What is the correct systematic name of MnO₂?
+[223/2319] OK     q031.png                                   31. A voltaic cell is made by connecting zinc and lead half-
+[224/2319] OK     q032.png                                   Consider the following standard electrode potential values:
+
+[225/2319] OK     q033.png                                   Consider the following standard electrode potential values:
+
+[226/2319] OK     q034.png                                   Which compound has the lowest boiling point?
+[227/2319] OK     q035.png                                   Which compound would decolourize bromine water in the dark?
+[228/2319] OK     q036.png                                   Which statement about the oxidation of alcohols is correct?
+[229/2319] OK     q037.png                                   Which halogenoalkane will react most quickly with sodium hyd
+[230/2319] OK     q038.png                                   Which would be the main product of the reaction between 1-br
+[231/2319] OK     q039.png                                   39. Which molecules can react to form a condensation polymer
+[232/2319] OK     q002.png                                   What is the sum of the coefficients when the equation is bal
+[233/2319] OK     q003.png                                   Which contains the greatest number of moles of oxygen atoms?
+[234/2319] OK     q006.png                                   Which property shows a general increase from left to right a
+[235/2319] OK     q007.png                                   Which is an f-block element?
+[236/2319] OK     q009.png                                   Which compound has the shortest C to O bond?
+[237/2319] OK     q010.png                                   10. Which describes a resonance structure?
+A. Double bond ca
+[238/2319] OK     q012.png                                   Which atom is sp<sup>2</sup> hybridized?
+[239/2319] OK     q015.png                                   Which quantity is likely to be the most inaccurate due to th
+[240/2319] OK     q017.png                                   Which reaction has the greatest increase in entropy of the s
+[241/2319] OK     q018.png                                   What is the order of increasing (more exothermic) enthalpy o
+[242/2319] OK     q023.png                                   What effect does increasing both pressure and temperature ha
+[243/2319] OK     q025.png                                   What is the difference between a conjugate Brønsted–Lowry ac
+[244/2319] OK     q026.png                                   Which is an example of an amphiprotic species?
+[245/2319] OK     q027.png                                   Which can act as a Lewis acid but not a Brønsted–Lowry acid?
+[246/2319] OK     q029.png                                   29. In which species does sulfur have the same oxidation sta
+[247/2319] OK     q030.png                                   The following occurs when metal X is added to Y sulfate solu
+[248/2319] OK     q033.png                                   Which compound is not in the same homologous series as the o
+[249/2319] OK     q036.png                                   In which compound is the halogen substituted the most rapidl
+[250/2319] OK     q037.png                                   37. Which can be reduced to an aldehyde?
+[251/2319] OK     q038.png                                   Which can show optical activity?
+[252/2319] OK     q039.png                                   What is the value of the temperature change?
+
+Initial temper
+[253/2319] OK     q001.png                                   How many atoms of nitrogen are there in 0.50 mol of (NH₄)₂CO
+[254/2319] OK     q002.png                                   Which solution neutralizes 50.0 cm³ of 0.120 mol dm⁻³ NaOH (
+[255/2319] OK     q004.png                                   4. A compound with Mr = 102 contains 58.8 % carbon, 9.80 % h
+[256/2319] OK     q007.png                                   Which electron configuration is that of a transition metal a
+[257/2319] OK     q008.png                                   Which trends are correct across period 3 (from Na to Cl)?
+
+I

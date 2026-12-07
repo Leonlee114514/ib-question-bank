@@ -1,0 +1,142 @@
+{
+  "question": "Are es/fr/de papers translations of English papers or new items?",
+  "verdict": "official translations of the SAME exam papers, not new questions",
+  "1_marker_integrity": {
+    "foreign_files": 314,
+    "by_lang": {
+      "de": 46,
+      "es": 184,
+      "fr": 84
+    },
+    "filename_vs_url_disagreements": 0
+  },
+  "2_exam_co_residence": {
+    "folders_with_foreign": 30,
+    "folders_with_english_and_foreign": 30,
+    "rate": 1.0
+  },
+  "3_strict_twin": {
+    "exact_same_folder_and_basename": 166,
+    "fuzzy_same_folder": 147,
+    "no_twin": 1,
+    "no_twin_files": [
+      "Chemistry SL (Spanish) Paper 2_1a852efa.pdf"
+    ]
+  },
+  "4_per_question": {
+    "groups_with_both_languages": 35,
+    "foreign_question_rows": 1698,
+    "english_twin_has_same_qnum": 1665,
+    "qnum_coverage": 0.9806,
+    "shared_2plus_numeric_tokens": 1307,
+    "numeric_rate_of_covered": 0.785,
+    "shared_3plus_numeric_tokens": 1034,
+    "per_lang_total": {
+      "de": 337,
+      "es": 972,
+      "fr": 389
+    },
+    "per_lang_same_qnum": {
+      "de": 334,
+      "es": 949,
+      "fr": 382
+    },
+    "per_lang_shared_2plus": {
+      "de": 249,
+      "es": 758,
+      "fr": 300
+    },
+    "note": "residual rows are figure/graph-based items whose numbers sit in images, plus pdftotext decimal-comma artifacts"
+  },
+  "5_answer_side": {
+    "pairs_total": 3584,
+    "pairs_on_foreign_files": 43,
+    "pairs_on_english_files": 3541
+  },
+  "gold_side_by_side": [
+    {
+      "lang": "de",
+      "qnum": "31",
+      "shared_numbers": 9,
+      "twin_key": [
+        "?",
+        "hl",
+        "3"
+      ],
+      "foreign_file": "Chemistry paper 1A TZ3 [German] HL_fd44d65f.pdf",
+      "english_file": "Chemistry paper 1A TZ3 HL_47223afa.pdf",
+      "foreign": "31. Was ist die Konzentration von OH- (aq) in mol dm-3 in einer Lösung mit einem pH-Wert von 4,50 bei 298,15 K? + + −pH - - −pOH + − pH = -log10 [H ] [H ] = 10 pOH = -log10 [OH ] [OH ] = 10 Kw = [H ] [OH ] A. 3,16 × 10-10 B. 3,16 × 10-9 C. ",
+      "english": "31. What is the concentration of − in mol dm−3, in a solution at 298.15 K with a pH of 4.50? OH (aq), pH = −log10 [H+] [H+] = 10−pH - - −pOH + − A. 3.16 × 10−10 [OH ] = 10 Kw = [H ] [OH ] B. 3.16 × 10−9 pOH = −log10 [OH ] C. 3.16 × 10−5 D. "
+    },
+    {
+      "lang": "de",
+      "qnum": "3",
+      "shared_numbers": 8,
+      "twin_key": [
+        "?",
+        "hl",
+        "3"
+      ],
+      "foreign_file": "Chemistry paper 1A TZ3 [German] HL_fd44d65f.pdf",
+      "english_file": "Chemistry paper 1A TZ3 HL_47223afa.pdf",
+      "foreign": "3. Wie viele Ionen sind in 0,20 mol (NH4)2SO4 enthalten? A. 0,20 × 1 × 6 × 1023 B. 0,20 × 2 × 6 × 1023 C. 0,20 × 3 × 6 × 1023 D. 0,20 × 7 × 6 × 1023",
+      "english": "3. How many ions are present in 0.20 mol of (NH4)2SO4? A. 0.20 × 1 × 6 × 1023 B. 0.20 × 2 × 6 × 1023 C. 0.20 × 3 × 6 × 1023 D. 0.20 × 7 × 6 × 1023"
+    },
+    {
+      "lang": "es",
+      "qnum": "5",
+      "shared_numbers": 3,
+      "twin_key": [
+        "?",
+        "hl",
+        "3"
+      ],
+      "foreign_file": "Chemistry paper 1A TZ3 HL Spanish_dcc2efd7.pdf",
+      "english_file": "Chemistry paper 1A TZ3 HL_47223afa.pdf",
+      "foreign": "5. Un volumen fijo de un gas ideal, inicialmente a 30 °C y con una presión de P Pa, se calentó a 60 °C. ¿Cuál es la presión resultante en Pa? A. La mitad de P B. Un poco menos que P C. Un poco más que P D. Dos veces P 6. ¿Cuáles son las geo",
+      "english": "5. A fixed volume of an ideal gas, initially at 30 °C and with a pressure of P Pa, was heated to 60 °C. What is the resulting pressure in Pa? A. Half of P B. A little less than P C. A little more than P D. Two times P"
+    },
+    {
+      "lang": "es",
+      "qnum": "20",
+      "shared_numbers": 4,
+      "twin_key": [
+        "?",
+        "hl",
+        "3"
+      ],
+      "foreign_file": "Chemistry paper 1A TZ3 HL Spanish_dcc2efd7.pdf",
+      "english_file": "Chemistry paper 1A TZ3 HL_47223afa.pdf",
+      "foreign": "20. Considere estas ecuaciones: S (s) + O2 (g) → SO2 (g) ∆HÀ = x kJ mol-1 2SO2 (g) + O2 (g) → 2SO3 (g) ∆HÀ = y kJ mol-1 ¿Cuál es el valor de ∆HÀ, en kJ mol-1, para esta reacción? S (s) + 3 O2 (g) → SO3 (g) 2 A. x + y B. x + 1 y 2 C. x − 1 y",
+      "english": "20. Consider these equations: S (s) + O2 (g) → SO2 (g) ∆HÀ = x kJ mol-1 2SO2 (g) + O2 (g) → 2SO3 (g) ∆HÀ = y kJ mol-1 What is the value of ∆HÀ, in kJ mol-1, for this reaction? S (s) + 3 O2 (g) → SO3 (g) 2 A. x + y B. x + 1 y 2 C. x − 1 y 2 "
+    },
+    {
+      "lang": "fr",
+      "qnum": "1",
+      "shared_numbers": 10,
+      "twin_key": [
+        "?",
+        "hl",
+        "3"
+      ],
+      "foreign_file": "Chemistry paper 1A TZ3 HL French_3e3c1e33.pdf",
+      "english_file": "Chemistry paper 1A TZ3 HL_9fe967f5.pdf",
+      "foreign": "1. Combien d’atomes d’oxygène sont présents dans 0,0200 mol de CuSO4• 5H2O ? A. 1,20 × 1022 B. 1,08 × 1022 C. 6,02 × 1023 D. 1,08 × 1023",
+      "english": "1. How many oxygen atoms are present in 0.0200 mol CuSO4• 5H2O? A. 1.20 × 1022 B. 1.08 × 1022 C. 6.02 × 1023 D. 1.08 × 1023"
+    },
+    {
+      "lang": "fr",
+      "qnum": "2",
+      "shared_numbers": 7,
+      "twin_key": [
+        "?",
+        "hl",
+        "3"
+      ],
+      "foreign_file": "Chemistry paper 1A TZ3 HL French_3e3c1e33.pdf",
+      "english_file": "Chemistry paper 1A TZ3 HL_9fe967f5.pdf",
+      "foreign": "2. Quelle est une formule empirique possible pour une substance de Mr = 58 ? I. C2H5 II. C4H10 III. C3H6O A. I et II uniquement B. I et III uniquement C. II et III uniquement D. I, II et III",
+      "english": "2. What is a possible empirical formula for a substance with Mr = 58? I. C2H5 II. C4H10 III. C3H6O A. I and II only B. I and III only C. II and III only D. I, II and III"
+    }
+  ]
+}

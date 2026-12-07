@@ -1,0 +1,17 @@
+answer-block qids=0 glued answer qids=0
+V2 EN rows=5599 non-EN rows=0
+L0 form={'mcq_single': 3355, 'data_based': 40, 'structured_extended': 713, 'old_syllabus_option': 1491}
+L0 study_type={'graded': 3355, 'reference': 2244}
+L1 taxonomy=589
+L2 embedding 589 docs via nomic-embed-text
+  embedded 589/589
+L2 dim=768
+L2 embedding 5599 queries via nomic-embed-text
+  embedded 768/5599
+  embedded 1536/5599
+  embedded 2304/5599
+  embedded 3072/5599
+  embedded 3840/5599
+  embedded 4608/5599
+  embedded 5376/5599
+  embedded 5599/5599

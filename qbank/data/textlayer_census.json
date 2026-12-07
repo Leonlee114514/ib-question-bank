@@ -1,0 +1,362 @@
+{
+  "total": 969,
+  "per_source": {
+    "crushchemistry": {
+      "n": 2,
+      "text_gt_200": 2,
+      "text_lt_50": 0,
+      "median_chars_5p": 7251,
+      "min_chars": 6917,
+      "with_marks": 0,
+      "with_qnum": 1,
+      "with_sub": 0,
+      "median_marks": 0
+    },
+    "ibdocs": {
+      "n": 899,
+      "text_gt_200": 861,
+      "text_lt_50": 38,
+      "median_chars_5p": 9023,
+      "min_chars": 0,
+      "with_marks": 506,
+      "with_qnum": 831,
+      "with_sub": 593,
+      "median_marks": 2
+    },
+    "iblaurel": {
+      "n": 17,
+      "text_gt_200": 17,
+      "text_lt_50": 0,
+      "median_chars_5p": 12431,
+      "min_chars": 4078,
+      "with_marks": 3,
+      "with_qnum": 11,
+      "with_sub": 1,
+      "median_marks": 0
+    },
+    "smashing_science": {
+      "n": 51,
+      "text_gt_200": 51,
+      "text_lt_50": 0,
+      "median_chars_5p": 1769,
+      "min_chars": 567,
+      "with_marks": 0,
+      "with_qnum": 12,
+      "with_sub": 1,
+      "median_marks": 0
+    }
+  },
+  "low_text": [
+    {
+      "file": "data/pdfs/ibdocs/Chem Paper 1A HL TZA_307a828f.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chem Paper 1A SL TZA_558161bf.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chem Paper 1B HL TZA_7f804cff.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chem Paper 1B SL TZA_7f268b36.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chem Paper 2 HL TZA_322d818a.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chem Paper 2 SL TZA_4787ec4d.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry HL - Paper 1_613da7dd.pdf",
+      "chars": 7,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry HL - Paper 2_abe31cea.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry HL - Paper 3_ab5f7b9d.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry HL Paper 1A TZA_616ae5e2.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry HL Paper 1B TZA_74fe430d.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 1 HL_cb2d5853.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 1 SL_92ab06b0.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 1 TZ0 HL_03d8ef58.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 1 TZ0 SL_0e85e6af.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 1 TZ2 HL Spanish_a7ee4b79.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 1 TZ2 HL Spanish_d0ec82e4.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 1 TZ2 HL Spanish_fe752af2.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry Paper 1A HL TZA_8f34b129.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry Paper 1A SL TZA_d2906cdc.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry Paper 1B HL TZA_ef17b576.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry Paper 1B SL TZA_0d48fef4.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry Paper 2 HL TZA_21d88ea6.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 2 HL_4821b222.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry Paper 2 SL TZA_1306d6ea.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 2 SL_33d10883.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 2 TZ0 HL_baba7258.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 2 TZ0 SL_820af42f.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 2 TZ2 HL Spanish_7b64f648.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 2 TZ2 HL Spanish_a9731894.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 2 TZ2 HL Spanish_b24df9fb.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 3 TZ2 HL Spanish_6d662ce1.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 3 TZ2 HL Spanish_83d1130e.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry paper 3 TZ2 HL Spanish_f8fd3692.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry SL (Spanish) Paper 2_1a852efa.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry SL Paper 1A TZA_4e026527.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry SL Paper 1B TZA_9d5cbde3.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    },
+    {
+      "file": "data/pdfs/ibdocs/Chemistry SL Paper 2 M25_a47cd4fa.pdf",
+      "chars": 0,
+      "marks": 0,
+      "qnum": 0,
+      "sub": 0,
+      "turnover": 0
+    }
+  ],
+  "markers": {
+    "files_with_marks": 509,
+    "total_mark_tokens": 3880,
+    "total_qnum_tokens": 7398,
+    "total_sub_tokens": 3991
+  },
+  "errors": []
+}

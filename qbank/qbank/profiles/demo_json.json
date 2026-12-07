@@ -1,0 +1,45 @@
+{
+  "name": "demo_json",
+  "source": "demo_json",
+  "mode": "json",
+  "description": "离线 JSON API fixture：列表接口 -> detail_url 模板 -> 详情接口，dotted path 抽字段。演示接口直取优先。",
+  "start_urls": ["http://127.0.0.1:8123/api/questions?page=1"],
+  "allowed_domains": [],
+  "subject": "",
+  "store_raw": true,
+  "playwright": false,
+  "headers": {},
+  "cookies": {},
+  "list": {
+    "items_path": "data.items",
+    "detail_url": "/api/q/{id}?v={pg}",
+    "fields": {
+      "source_id": "id"
+    }
+  },
+  "detail": {
+    "stem":        "data.q.stem",
+    "options":     "data.q.options",
+    "answer":      "data.q.answer",
+    "explanation": "data.q.explanation",
+    "subject":     "data.q.subject",
+    "images":      "data.q.images"
+  },
+  "paging": {
+    "param": "page",
+    "start": 1,
+    "max": 3,
+    "step": 1,
+    "lazy": true,
+    "has_more_path": "data.has_more"
+  },
+  "settings": {
+    "DOWNLOAD_DELAY": 0,
+    "CONCURRENT_REQUESTS_PER_DOMAIN": 8,
+    "AUTOTHROTTLE_ENABLED": false,
+    "ROBOTSTXT_OBEY": false,
+    "DEFAULT_REQUEST_HEADERS": {
+      "Accept": "application/json"
+    }
+  }
+}

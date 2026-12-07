@@ -1,0 +1,34 @@
+{
+  "name": "ib_ibdocs",
+  "source": "ibdocs",
+  "mode": "html",
+  "description": "IB Documents (ibdocs.re) 化学真题目录 899 份 2010-2026，含2025新考纲 Paper1A/1B/2。清单模式：每行=一个文档详情页 URL，tags=文件名+考季。PDF 直链由 ib_ibdocs_detail profile 或 fetch_pdfs.py 解析 ld+json contentUrl 取得。inline-only。",
+  "start_urls": ["https://ibdocs.re/past-papers-by-subject/chemistry"],
+  "allowed_domains": ["ibdocs.re"],
+  "subject": "IB Chemistry",
+  "store_raw": false,
+  "playwright": false,
+  "headers": {},
+  "cookies": {},
+  "list": {
+    "links": { "sel": "a[data-qbank-detail]" },
+    "inline": true,
+    "item_sel": "a.file-row",
+    "fields": {
+      "stem":   { "sel": ":scope", "extract": "attr", "attr": "href" },
+      "images": { "sel": ":scope", "extract": "attr", "attr": "href", "multi": true },
+      "tags":   { "sel": ":scope", "extract": "text", "multi": true }
+    }
+  },
+  "detail": {},
+  "paging": {},
+  "settings": {
+    "USER_AGENT": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "ROBOTSTXT_OBEY": true,
+    "DOWNLOAD_DELAY": 0.5,
+    "AUTOTHROTTLE_ENABLED": true,
+    "CONCURRENT_REQUESTS_PER_DOMAIN": 2,
+    "QBANK_STORE_RAW": false,
+    "LOG_LEVEL": "INFO"
+  }
+}

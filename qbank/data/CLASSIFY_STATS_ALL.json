@@ -1,0 +1,70 @@
+{
+  "mode": "all",
+  "pairs": 9949,
+  "taxonomy_labels": 153,
+  "taxonomy_by_strand": {
+    "Reactivity": 80,
+    "Structure": 73
+  },
+  "form": {
+    "practice": 67,
+    "compiled_book": 754,
+    "mcq_single": 5263,
+    "data_based": 74,
+    "structured_extended": 1323,
+    "old_syllabus_option": 2468
+  },
+  "cognitive": {
+    "other": 2206,
+    "calculation": 1417,
+    "comparison": 142,
+    "data_interpretation": 924,
+    "recall_definition": 678,
+    "conceptual_mcq": 4110,
+    "explanation_evaluation": 299,
+    "drawing_representation": 173
+  },
+  "level": {
+    "unknown": 337,
+    "SL": 4228,
+    "HL": 5384
+  },
+  "rule_confidence": {
+    "medium": 818,
+    "high": 9131
+  },
+  "topic_decision": {
+    "review": 7681,
+    "auto": 2268
+  },
+  "margin_min": 0.0,
+  "margin_median": 0.0105,
+  "top1_distribution": {
+    "Reactivity 1.2.3": 472,
+    "Reactivity 3.1.5": 359,
+    "Structure 1.3.5": 310,
+    "Reactivity 3.1.9": 265,
+    "Structure 3.1.2": 256,
+    "Reactivity 1.3.2": 255,
+    "Structure 3.2.5": 234,
+    "Reactivity 3.3.2": 231,
+    "Reactivity 3.1.7": 221,
+    "Structure 2.1": 216,
+    "Structure 1.4.5": 209,
+    "Reactivity 3.2.5": 197,
+    "Structure 3.2.1": 197,
+    "Structure 1.5.3": 192,
+    "Reactivity 1.4": 182,
+    "Reactivity 1.1.4": 176,
+    "Structure 3.2.7": 162,
+    "Structure 2.1.2": 146,
+    "Reactivity 1.3.3": 140,
+    "Reactivity 3.2.3": 129
+  },
+  "embed_model": "nomic-embed-text",
+  "embed_dim": 768,
+  "prefixes": {
+    "query": "search_query: ",
+    "document": "search_document: "
+  }
+}

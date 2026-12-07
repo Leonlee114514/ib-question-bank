@@ -1,0 +1,16 @@
+en 5599 tax 589
+  embedded 589/589
+doc emb 25.6
+  embedded 768/5599
+  embedded 1536/5599
+  embedded 2304/5599
+  embedded 3072/5599
+  embedded 3840/5599
+  embedded 4608/5599
+  embedded 5376/5599
+  embedded 5599/5599
+q emb 166.9
+Traceback (most recent call last):
+  File "<string>", line 12, in <module>
+  File "<string>", line 12, in <genexpr>
+KeyboardInterrupt

@@ -1,0 +1,23 @@
+[manifest] list rows: 970
+  [50/970] ok=50 bad=0
+  [100/970] ok=100 bad=0
+  [150/970] ok=150 bad=0
+  [200/970] ok=200 bad=0
+  [250/970] ok=250 bad=0
+  [300/970] ok=300 bad=0
+  [350/970] ok=350 bad=0
+  [400/970] ok=400 bad=0
+  [450/970] ok=450 bad=0
+  [500/970] ok=500 bad=0
+  [550/970] ok=550 bad=0
+  [600/970] ok=600 bad=0
+  [650/970] ok=650 bad=0
+  [700/970] ok=700 bad=0
+  [750/970] ok=750 bad=0
+  [800/970] ok=800 bad=0
+  [850/970] ok=850 bad=0
+  [900/970] ok=900 bad=0
+  [950/970] ok=950 bad=0
+  [970/970] ok=970 bad=0
+[manifest] parsed=970 bad=0 new=970 (existing=0)
+WROTE PDF_MANIFEST.csv (+970 rows, total 970)

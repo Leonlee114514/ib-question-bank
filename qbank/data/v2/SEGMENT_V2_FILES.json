@@ -1,0 +1,26 @@
+[
+ {
+  "file": "Chemistry paper 1 TZ1 HL_d55b1957.pdf",
+  "found": true,
+  "pages": 21,
+  "anchor_family": "ib_num",
+  "chain_len": 40,
+  "perfect_1_to_N": true,
+  "old_rows": 41,
+  "n_needs_vlm": 22,
+  "n_gfx_questions": 22,
+  "secs": 1.4
+ },
+ {
+  "file": "IB-Chemistry-Uncertainties-Questions_75f673f8.pdf",
+  "found": true,
+  "pages": 3,
+  "anchor_family": "ib_q",
+  "chain_len": 30,
+  "perfect_1_to_N": true,
+  "old_rows": 30,
+  "n_needs_vlm": 5,
+  "n_gfx_questions": 4,
+  "secs": 0.46
+ }
+]

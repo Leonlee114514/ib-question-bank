@@ -1,0 +1,130 @@
+{
+  "source": "data/v2full/QBANK_V2.csv (language=='en')",
+  "questions": 5599,
+  "taxonomy_labels": 589,
+  "study_type": {
+    "graded": 3355,
+    "reference": 2244
+  },
+  "form": {
+    "mcq_single": 3355,
+    "data_based": 40,
+    "structured_extended": 713,
+    "old_syllabus_option": 1491
+  },
+  "cognitive": {
+    "conceptual_mcq": 2225,
+    "explanation_evaluation": 718,
+    "data_interpretation": 995,
+    "calculation": 617,
+    "drawing_representation": 553,
+    "comparison": 161,
+    "recall_definition": 243,
+    "other": 87
+  },
+  "level": {
+    "HL": 3006,
+    "SL": 2593
+  },
+  "paper": {
+    "paper_1": 3005,
+    "paper_1a": 350,
+    "paper_1b": 40,
+    "paper_2": 713,
+    "paper_3": 1491
+  },
+  "quality": {
+    "low": 5599
+  },
+  "choices_src": {
+    "vlm": 2793,
+    "none": 2765,
+    "inline": 41
+  },
+  "rule_confidence": {
+    "high": 5599
+  },
+  "topic_decision": {
+    "auto": 1925,
+    "review": 3674
+  },
+  "strand": {
+    "Form and function": 1290,
+    "Unity and diversity": 917,
+    "Continuity and change": 1813,
+    "Interaction and interdependence": 1579
+  },
+  "topic2": {
+    "B2.3": 113,
+    "B2.1": 150,
+    "B1.2": 104,
+    "A1.1": 66,
+    "B1.1": 160,
+    "D3.3": 172,
+    "C1.1": 176,
+    "D2.1": 186,
+    "D3.1": 234,
+    "A3.1": 106,
+    "C4.2": 206,
+    "D4.3": 214,
+    "A4.1": 153,
+    "C3.2": 205,
+    "D4.1": 98,
+    "B3.2": 313,
+    "B3.3": 103,
+    "C2.2": 175,
+    "C3.1": 228,
+    "D1.2": 129,
+    "C1.2": 186,
+    "A2.2": 234,
+    "D2.3": 87,
+    "B4.2": 143,
+    "D3.2": 346,
+    "A1.2": 132,
+    "C1.3": 197,
+    "D4.2": 165,
+    "A2.1": 54,
+    "A3.2": 94,
+    "D1.1": 112,
+    "C4.1": 174,
+    "A4.2": 65,
+    "B2.2": 48,
+    "C2.1": 32,
+    "D1.3": 42,
+    "B3.1": 112,
+    "D2.2": 28,
+    "B4.1": 44,
+    "A2.3": 13
+  },
+  "margin_median": 0.0158,
+  "top1_distribution": {
+    "C1.1.8": 83,
+    "A4.1.11": 57,
+    "B3.2.16": 52,
+    "D4.2.9": 52,
+    "C2.2.12": 48,
+    "D4.3.10": 48,
+    "A2.2.10": 47,
+    "B3.2.9": 46,
+    "D3.2.2": 45,
+    "D2.3.4": 44,
+    "C3.1.6": 43,
+    "A1.2.6": 42,
+    "C3.2.14": 40,
+    "B3.2.10": 40,
+    "D3.3.3": 40,
+    "C4.1.18": 39,
+    "D1.1.4": 38,
+    "B1.1.5": 38,
+    "D3.2.17": 37,
+    "D4.3.1": 36
+  },
+  "embed_model": "nomic-embed-text",
+  "embed_dim": 768,
+  "prefixes": {
+    "query": "search_query: ",
+    "document": "search_document: "
+  },
+  "margin_threshold": 0.025,
+  "non_en": {}
+}

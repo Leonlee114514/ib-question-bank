@@ -1,0 +1,37 @@
+{
+  "name": "ib_revisionprep",
+  "source": "revisionprep",
+  "mode": "html",
+  "description": "RevisionPrep 免费层 IB DP Chemistry SL/HL 的 subtopic 与练习入口清单。题目本体靠客户端交互(SSR 不出题干/选项/答案)，故只采集公开的导航/入口元数据。inline-only。",
+  "start_urls": [
+    "https://revisionprep.com/dp-questions/chemistry-sl",
+    "https://revisionprep.com/dp-questions/chemistry-hl"
+  ],
+  "allowed_domains": ["revisionprep.com"],
+  "subject": "IB Chemistry",
+  "store_raw": false,
+  "playwright": false,
+  "headers": {},
+  "cookies": {},
+  "list": {
+    "links": { "sel": "a[data-qbank-detail]" },
+    "inline": true,
+    "item_sel": "a[href^='/dp-questions/chemistry']",
+    "fields": {
+      "stem":   { "sel": ":scope", "extract": "attr", "attr": "href" },
+      "images": { "sel": ":scope", "extract": "attr", "attr": "href", "multi": true },
+      "tags":   { "sel": ":scope", "extract": "text", "multi": true }
+    }
+  },
+  "detail": {},
+  "paging": {},
+  "settings": {
+    "USER_AGENT": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "ROBOTSTXT_OBEY": true,
+    "DOWNLOAD_DELAY": 0.8,
+    "AUTOTHROTTLE_ENABLED": true,
+    "CONCURRENT_REQUESTS_PER_DOMAIN": 2,
+    "QBANK_STORE_RAW": false,
+    "LOG_LEVEL": "INFO"
+  }
+}

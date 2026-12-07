@@ -1,0 +1,35 @@
+{
+  "name": "demo_html",
+  "source": "demo_html",
+  "mode": "html",
+  "description": "离线 HTML 题库 fixture：列表页翻页 -> 详情页 CSS 抽字段。真实站点照此改选择器即可。",
+  "start_urls": ["http://127.0.0.1:8123/list?page=1"],
+  "allowed_domains": [],
+  "subject": "",
+  "store_raw": true,
+  "playwright": false,
+  "headers": {},
+  "cookies": {},
+  "list": {
+    "links": { "sel": ".question-list a.q-link", "detail_sel": ".question-list a.q-link::attr(href)" },
+    "next":   { "sel": "a.next::attr(href)" }
+  },
+  "detail": {
+    "source_id":  { "sel": ".q-stem", "extract": "attr", "attr": "data-qid" },
+    "stem":       { "sel": ".q-stem", "extract": "text" },
+    "stem_html":  { "sel": ".q-stem", "extract": "html" },
+    "options":    { "sel": ".q-options li", "extract": "text", "multi": true },
+    "answer":     { "sel": ".q-answer", "extract": "text" },
+    "explanation":{ "sel": ".q-analysis", "extract": "text" },
+    "subject":    { "sel": ".breadcrumb .current", "extract": "text" },
+    "images":     { "sel": ".q-pic", "extract": "attr", "attr": "src", "multi": true }
+  },
+  "paging": {},
+  "settings": {
+    "DOWNLOAD_DELAY": 0,
+    "CONCURRENT_REQUESTS_PER_DOMAIN": 8,
+    "AUTOTHROTTLE_ENABLED": false,
+    "ROBOTSTXT_OBEY": false,
+    "LOG_LEVEL": "INFO"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "taxonomy_n": 153,
+  "pairs_n": 3444,
+  "loo": {
+    "n": 153,
+    "top1_self": 148,
+    "top1_acc": 0.9673,
+    "top3_acc": 1.0,
+    "miss_examples": []
+  },
+  "loo_long": {
+    "top1_acc": 0.9804,
+    "top3_acc": 0.9935
+  },
+  "teacher_samples": [
+    {
+      "pair_id": "P000001",
+      "decision": "auto",
+      "embed_top1": "Structure 1.4.3",
+      "margin": "0.0259",
+      "candidates": [
+        "Structure 1.4.3",
+        "Structure 1.4.1",
+        "Structure 1.5.3"
+      ],
+      "llm_choice": 1,
+      "llm_code": "Structure 1.4.3",
+      "agrees_with_embed": true,
+      "seconds": 8.4,
+      "raw": "{\"choice\": 1, \"reason\": \"The question asks for the molar mass of a compound, which is covered under Structure 1.4.3.\"}",
+      "question": "1. What is the approximate molar mass, in g mol–1, of MgSO4 7H2O ? A. 120 B. 130 C. 138 D. 246"
+    },
+    {
+      "pair_id": "P000002",
+      "decision": "auto",
+      "embed_top1": "Structure 1.4.4",
+      "margin": "0.0688",
+      "candidates": [
+        "Structure 1.4.4",
+        "Reactivity 1.3.2",
+        "Reactivity 1.2.3"
+      ],
+      "llm_choice": 1,
+      "llm_code": "Structure 1.4.4",
+      "agrees_with_embed": true,
+      "seconds": 0.9,
+      "raw": "{\"choice\": 1, \"reason\": \"The question asks about empirical and molecular formulas, which relates to the concept of empirical formula as the simplest ratio of atoms.\"}",
+      "question": "2. Which is both an empirical and a molecular formula? A. C5H12 B. C5H10 C. C4H8 D. C4H10 3. 12 molecules of hydrogen gas, H2 (g), and 5 molecules of oxygen gas"
+    },
+    {
+      "pair_id": "P000003",
+      "decision": "auto",
+      "embed_top1": "Structure 1.3.2",
+      "margin": "0.0537",
+      "candidates": [
+        "Structure 1.3.2",
+        "Structure 1.3.1",
+        "Structure 1.3.6"
+      ],
+      "llm_choice": 3,
+      "llm_code": "Structure 1.3.6",
+      "agrees_with_embed": false,
+      "seconds": 0.9,
+      "raw": "{\"choice\": 3, \"reason\": \"The question refers to the convergence of lines at higher frequency, which is directly related to the limit of convergence in the emission spectrum of hydrogen.\"}",
+      "question": "4. Which describes the visible emission spectrum of hydrogen? A. A series of lines converging at longer wavelength B. A series of regularly spaced lines C. A se"
+    },
+    {
+      "pair_id": "P000005",
+      "decision": "review",
+      "embed_top1": "Structure 2.1.1",
+      "margin": "0.0142",
+      "candidates": [
+        "Structure 2.1.1",
+        "Structure 1.3.5",
+        "Structure 2.2.1"
+      ],
+      "llm_choice": 1,
+      "llm_code": "Structure 2.1.1",
+      "agrees_with_embed": true,
+      "seconds": 0.9,
+      "raw": "{\"choice\": 1, \"reason\": \"The question relates to identifying an ion based on its electron configuration, which is covered under the formation of cations when metal atoms lose electrons.\"}",
+      "question": "6. An ion has the electron configuration 1s2 2s2 2p6 3s2 3p6 3d10. Which ion could it be? A. Ni2+ B. Cu+ C. Cu2+ D. Co3+"
+    },
+    {
+      "pair_id": "P000007",
+      "decision": "review",
+      "embed_top1": "Structure 1.3.6",
+      "margin": "0.008",
+      "candidates": [
+        "Structure 1.3.6",
+        "Structure 3.1.5",
+        "Structure 3.1.2"
+      ],
+      "llm_choice": 2,
+      "llm_code": "Structure 3.1.5",
+      "agrees_with_embed": false,
+      "seconds": 1.2,
+      "raw": "{\"choice\": 2, \"reason\": \"The question relates to trends in metallic and non-metallic properties across period 3, including the nature of oxides and ionization energy, which is covered in Structure 3.1.5.\"}",
+      "question": "8. Which statements about period 3 are correct? I. The oxides of the elements change from ionic to covalent across period 3. II. The oxides of the elements chan"
+    },
+    {
+      "pair_id": "P000009",
+      "decision": "review",
+      "embed_top1": "Reactivity 1.3.2",
+      "margin": "0.0105",
+      "candidates": [
+        "Reactivity 1.3.2",
+        "Structure 2.2.1",
+        "Structure 1.3.5"
+      ],
+      "llm_choice": 4,
+      "llm_code": null,
+      "agrees_with_embed": false,
+      "seconds": 0.7,
+      "raw": "{\"choice\": 4, \"reason\": \"CO has a triple bond between C and O, resulting in the shortest bond length.\"}",
+      "question": "10. Which molecule has the shortest carbon-oxygen bond length? A. CH3COOH B. CH3CH2OH C. CO2 D. CO"
+    }
+  ],
+  "teacher_agreement": 3,
+  "teacher_n": 6,
+  "teacher_avg_seconds": 2.2,
+  "teacher_eta_full_minutes": 15.8
+}

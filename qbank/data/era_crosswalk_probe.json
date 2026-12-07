@@ -1,0 +1,80 @@
+{
+  "review_by_era": {
+    "pre2025_old_syllabus": {
+      "n": 3057,
+      "review": 2034,
+      "review_rate": 0.6654,
+      "median_margin": 0.0152,
+      "mean_top1_score": 0.7319
+    },
+    "s2025_new": {
+      "n": 360,
+      "review": 195,
+      "review_rate": 0.5417,
+      "median_margin": 0.022,
+      "mean_top1_score": 0.7357
+    },
+    "unknown": {
+      "n": 27,
+      "review": 17,
+      "review_rate": 0.6296,
+      "median_margin": 0.0138,
+      "mean_top1_score": 0.6906
+    }
+  },
+  "smashing_pdfs_checked": 51,
+  "old_topic_titles": {},
+  "old_topic_n": 0,
+  "old_options": [
+    {
+      "code": "C",
+      "name": "Energy",
+      "n": 37
+    },
+    {
+      "code": "B",
+      "name": "Biochemistry",
+      "n": 34
+    },
+    {
+      "code": "D",
+      "name": "Medicinal chemistry",
+      "n": 32
+    },
+    {
+      "code": "A",
+      "name": "Materials",
+      "n": 20
+    },
+    {
+      "code": "B",
+      "name": "Human biochemistry",
+      "n": 14
+    },
+    {
+      "code": "C",
+      "name": "Chemistry in industry and techn",
+      "n": 14
+    },
+    {
+      "code": "D",
+      "name": "Medicines and drugs",
+      "n": 13
+    },
+    {
+      "code": "B",
+      "name": "La biochimie",
+      "n": 10
+    },
+    {
+      "code": "D",
+      "name": "La chimie m",
+      "n": 9
+    },
+    {
+      "code": "A",
+      "name": "Les mat",
+      "n": 8
+    }
+  ]
+}
