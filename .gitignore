@@ -10,6 +10,7 @@
 !.gitignore
 !.gitattributes
 !README.md
+!README_ZH.md
 !LICENSE
 
 # 3. 放行入口文件

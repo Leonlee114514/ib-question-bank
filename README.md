@@ -1,98 +1,106 @@
 # IB Question Bank · Chemistry + Biology
 
-An **offline question browser** for IB students: 5,689 Chemistry + 5,599 Biology = **11,288 questions**. Filter by topic, question type, cognitive level; question and answer crops side by side. No internet, no install.
+**English** · [中文](README_ZH.md)
 
-Ready-to-use student package: **[GitHub Releases](https://github.com/Leonlee114514/ib-question-bank/releases)** → download `IB-Qbank-Student-v1.0.0.zip`, unzip, double-click the launcher. The rest of this README is for developers.
+An **offline question browser** for IB students: 5,689 Chemistry + 5,599 Biology = **11,288 questions**. Filter by topic, question type and cognitive level; question and answer crops side by side. No internet, no install.
+
+## Which version do you need?
+
+This repository is the **developer source**. There is a separate, ready-to-use package for students.
+
+| If you want to… | Then… |
+|---|---|
+| **Use the question bank** (student) | Download `IB-Qbank-Student-v1.0.0.zip` from [GitHub Releases](https://github.com/Leonlee114514/ib-question-bank/releases), unzip it, double-click the launcher. **You can stop reading here.** |
+| **Modify or rebuild the bank** (developer) | Clone this repository and keep reading — everything below is for you. |
 
 ---
 
-## Install guide (students)
+# For students
 
-No Python, Git, internet, or system changes. "Install" = unzip → double-click the launcher → wait for the first extraction (~5–10 min), then it opens instantly.
+The student package needs **no Python, no Git, no internet and no system changes**. "Install" just means: unzip → double-click the launcher → wait for a one-time extraction (~5–10 min). After that it opens instantly.
 
-| Item | Requirement |
+| Requirement | Detail |
 |---|---|
 | OS | Windows 7+ (10/11), macOS, or Linux |
 | Disk | **≥7 GB free** (1.7 GB package + 4.9 GB extracted) |
-| Extras | none (Windows: built-in PowerShell; mac/Linux: built-in `unzip`) |
+| Extras | None (Windows: built-in PowerShell; macOS/Linux: built-in `unzip`) |
 
-Download `IB-Qbank-Student-v1.0.0.zip` from Releases, extract it **as a whole**, then:
+1. Download `IB-Qbank-Student-v1.0.0.zip` from [Releases](https://github.com/Leonlee114514/ib-question-bank/releases) and unzip the **whole** folder.
+2. **Windows**: double-click `launch-windows.bat`. **macOS / Linux**: `chmod +x launch-mac.command`, then double-click it (or run `./launch-mac.command`).
+3. First run shows a progress bar while it extracts 1.7 GB into 4.9 GB; at 100% the full entry page opens. Later runs open immediately.
 
-- **Windows**: double-click `launch-windows.bat`
-- **macOS / Linux**: `chmod +x launch-mac.command` then double-click (or run `./launch-mac.command`)
+The entry page has three cards: Chemistry browse / Biology browse / Biology study. If Windows SmartScreen warns, click **More info → Run anyway**.
 
-First run shows a progress bar (`解压中 [████░░] 50% ...`) while extracting 1.7 GB into 4.9 GB; when it reaches 100% the full entry page opens. Subsequent runs say "题库已就绪，直接启动" and open immediately. Three cards appear: Chemistry browse / Biology browse / Biology study. If a Windows SmartScreen warning appears, click **More info → Run anyway**.
-
-Keep the whole folder together — HTML uses relative `data/` paths. To reset: delete extracted `qbank/` and `Qbankbio/`, rerun the launcher. To uninstall: delete the folder; nothing is written to the registry. The short student guide is `tools/STUDENT-GUIDE.md`.
+Keep the whole folder together — the HTML uses relative `data/` paths. To reset: delete the extracted `qbank/` and `Qbankbio/` folders, then rerun the launcher. To uninstall: delete the folder (nothing is written to the registry). The short in-package guide is `STUDENT-GUIDE.md`.
 
 ---
 
-## Developer: repository layout
+# For developers
+
+## Repository layout
 
 ```
 .
 ├─ index.html                      ← full entry page (Chemistry + Biology + study)
-├─ 启动IB题库.bat / .command        ← dev launcher (opens entry page only)
-├─ README.md / LICENSE
+├─ 启动IB题库.bat / .command        ← dev launcher (opens the entry page only)
+├─ README.md / README_ZH.md / LICENSE
 ├─ tools/                          ← student-edition build & launcher sources
-│  ├─ build_student_edition.py     ← PNG→lossless WebP converter (build data)
-│  ├─ package_student.py           ← packs chem/bio zips + single-subject entries
-│  ├─ unzip-qbank.ps1             ← extraction with progress bar
+│  ├─ build_student_edition.py     ← PNG → lossless WebP converter (build data)
+│  ├─ package_student.py           ← packs the chem/bio zips and single-subject entries
+│  ├─ unzip-qbank.ps1              ← extraction with a progress bar
 │  ├─ launch-windows.bat / launch-mac.command
-│  ├─ full-entry.html             ← full entry page
-│  └─ STUDENT-GUIDE.md
+│  ├─ full-entry.html              ← full entry page template
+│  └─ STUDENT-GUIDE.md             ← student guide shipped in the package
 ├─ qbank/                          ← Chemistry (browser + data + scripts)
 │  ├─ IB_CHEM_EXPLORER_V2.html
 │  ├─ data/
 │  └─ scripts/
 └─ Qbankbio/                       ← Biology
    ├─ IB_BIO_EXPLORER_V2.html
-   ├─ IB_BIO_STUDY_V2.html
+   ├─ IB_BIO_STUDY_V2.html         ← practice mode
    ├─ data/
    └─ scripts/
 ```
 
-**Local browsing (dev)**: double-click `index.html` — works offline via `file://`, no Python/server needed (the old "must run an HTTP server" note was wrong). One-line launchers: `启动IB题库.bat` / `.command`.
+**Local browsing (dev)**: double-click `index.html` — works offline via `file://`, no Python or server needed. The one-line launchers `启动IB题库.bat` / `.command` do the same.
 
 **Rebuild the student package** (requires Python 3.11+ and Pillow):
 
 ```bash
-python tools/build_student_edition.py    # convert & copy data into ../ib-qbank-student
+python tools/build_student_edition.py    # convert & copy data into ../IB题库-发行版
 python tools/package_student.py          # pack ib-chem-student.zip / ib-bio-student.zip
 ```
 
-Rename the zips to `IB题库-化学-学生版.zip` / `IB题库-生物-学生版.zip` if using the Chinese-named legacy launchers; the `tools/` English-named launchers already use the new names.
+The `tools/` launchers and the shipped package use English file names throughout; no renaming is needed.
+
+**Data pipeline**: only needed to extend the bank — Python 3.11+, crawler/PDF deps per subdir scripts. Images live in Git LFS, so after cloning run `git lfs pull` or you get pointer files and no images. Browsing needs none of this.
 
 ---
 
-## Usage (in the browser)
+# Using the browser
 
-- Search: question text, topic, paper name; `/` focuses search.
+- Search: question text, topic, paper name; `/` focuses the search box.
 - Left filters: source, session, paper, HL/SL, question type, cognitive level, topic verdict, answer form, strand.
 - Theme: top-right button or `T` toggles light/dark.
-- Progress: "done / not done" uses browser localStorage, never uploaded.
+- Progress: "done / not done" uses browser localStorage and is never uploaded.
 
 ---
 
-## FAQ
+# FAQ
 
-**Internet / Python / Git needed?** No, for browsing or the student edition. Only data regeneration needs Python.
+**Do I need internet / Python / Git?** No — not for browsing or the student package. Only regenerating data needs Python.
 
-**Why 1.7 GB?** 38,875 question/answer PNG crops (~4.9 GB raw) packed to ~1.7 GB. Extract once.
+**Why is the package 1.7 GB?** 38,875 question/answer PNG crops (~4.9 GB raw) packed to ~1.7 GB; extracted once.
 
-**Missing image?** A few questions have no answer crop (labeled "无答案图"). If all images break, you likely copied HTML without its `data/` folder.
+**An image is missing?** A few questions have no answer crop (labeled "无答案图"). If all images break, you probably copied the HTML without its `data/` folder.
 
-**Progress sync?** No — stored per browser, lost on cache clear.
+**Does progress sync?** No — it stays in the local browser and is lost when the cache is cleared.
 
-**Phone / iPad?** Opens, but designed for desktop; filters are cramped on small screens.
+**Phone / iPad?** It opens, but the interface is designed for desktop; filters are cramped on small screens.
 
 **Chinese questions?** Original IB English wording; topic tags are Chinese.
 
 ---
-
-## Data pipeline (maintainers)
-
-Only needed to extend the bank: Python 3.11+; crawler/PDF deps per subdir scripts. Images are in Git LFS — after clone run `git lfs pull` or you get pointer files and no images. Browsing needs none of this.
 
 ## Sources
 
@@ -100,6 +108,4 @@ Questions and papers come from public IB study sites, collected and organized by
 
 ## License
 
-MIT (see [LICENSE](LICENSE); the student package includes a copy). Bank content copyright belongs to original authors; this project only indexes it, no commercial use.
-
----
+MIT (see [LICENSE](LICENSE); the student package includes a copy). Bank content copyright belongs to the original authors; this project only indexes it and makes no commercial use.
