@@ -1,168 +1,105 @@
-# IB 题库 · 化学 + 生物
+# IB Question Bank · Chemistry + Biology
 
-面向 IB 学生的**离线题库浏览器**：化学 5,689 题 + 生物 5,599 题，共 **11,288 题**。按章节、题型、认知维度筛选，题目与答案裁图对照，无需联网、无需安装任何软件。
+An **offline question browser** for IB students: 5,689 Chemistry + 5,599 Biology = **11,288 questions**. Filter by topic, question type, cognitive level; question and answer crops side by side. No internet, no install.
 
-本项目分两层，**学生和开发者看不同的目录**：
-
-| 目录 | 给谁 | 用途 |
-|---|---|---|
-| `IB题库-发行版/`（桌面同级） | 学生 | 拿到即可用，只有一个启动器，首次自动解压 |
-| `IB题库/`（本目录） | 开发者 | 源码 + 数据 + 打包脚本 + 学生版数据包 `dist/` |
+Ready-to-use student package: **[GitHub Releases](https://github.com/Leonlee114514/ib-question-bank/releases)** → download `IB-Qbank-Student-v1.0.0.zip`, unzip, double-click the launcher. The rest of this README is for developers.
 
 ---
 
-## 一、安装指南（学生 / 使用者）
+## Install guide (students)
 
-题库**免安装**：不装 Python、不装 Git、不联网、不改系统设置。"安装"就是**把文件夹拷到电脑上 → 双击启动器 → 等第一次解压完**，约 5–10 分钟，之后秒开。
+No Python, Git, internet, or system changes. "Install" = unzip → double-click the launcher → wait for the first extraction (~5–10 min), then it opens instantly.
 
-### 安装前确认
-
-| 项目 | 要求 |
+| Item | Requirement |
 |---|---|
-| 操作系统 | Windows 7 及以上（10 / 11），或 macOS / Linux |
-| 磁盘空间 | **至少 7 GB 可用**（数据包 1.7 GB + 解压后约 4.9 GB） |
-| 网络 / 额外软件 | 都不需要（Windows 用系统自带 PowerShell，mac/Linux 用自带 `unzip`） |
+| OS | Windows 7+ (10/11), macOS, or Linux |
+| Disk | **≥7 GB free** (1.7 GB package + 4.9 GB extracted) |
+| Extras | none (Windows: built-in PowerShell; mac/Linux: built-in `unzip`) |
 
-建议放硬盘空间充足的盘（如 D 盘），别放快满的盘。
+Download `IB-Qbank-Student-v1.0.0.zip` from Releases, extract it **as a whole**, then:
 
-### 第 1 步：拿到完整文件夹
+- **Windows**: double-click `launch-windows.bat`
+- **macOS / Linux**: `chmod +x launch-mac.command` then double-click (or run `./launch-mac.command`)
 
-学生拿到的是桌面上的 **`IB题库-发行版/`** 文件夹：
+First run shows a progress bar (`解压中 [████░░] 50% ...`) while extracting 1.7 GB into 4.9 GB; when it reaches 100% the full entry page opens. Subsequent runs say "题库已就绪，直接启动" and open immediately. Three cards appear: Chemistry browse / Biology browse / Biology study. If a Windows SmartScreen warning appears, click **More info → Run anyway**.
 
-```
-IB题库-发行版/
-├─ 启动题库.bat          ← Windows 双击这个
-├─ 启动题库.command      ← macOS / Linux 双击这个
-├─ 安装指南.md / 使用说明.md
-├─ _入口.html            ← 全科入口页（解压后覆盖单科入口）
-├─ dist/                 ← 两个数据包（化学 717 MB + 生物 1,012 MB）
-└─ _dev/
-   └─ 解压题库.ps1       ← 带进度条的解压引擎
-```
-
-**整个文件夹一起复制或移动，不要拆开、不要只拷 HTML 或 zip**——图片在 `dist/` 的 zip 里，解压靠 `_dev/`。若收到的是压缩包，先右键"解压到当前文件夹"再操作。路径可含中文，但别放在需要管理员权限的目录（如 `C:\Program Files\`），放桌面或 D 盘最省事。
-
-### 第 2 步：双击启动器
-
-- **Windows**：双击 `启动题库.bat`。黑窗口显示进度条即正常：
-
-  ```
-  首次启动，正在解压题库（约 1.7GB），会显示进度，请稍候...
-    解压中 [████████░░░░░░░░]  30%  1200/4000 文件  510/1700 MB  85 文件/秒  00:12
-  ```
-
-  跑到 `100%`、显示"解压完成"后，浏览器自动打开题库入口。弹出"Windows 已保护你的电脑"时，点**"更多信息" → "仍要运行"**。
-- **macOS / Linux**：双击 `启动题库.command`（首次被拦截时，终端执行 `chmod +x 启动题库.command` 再双击，或直接 `./启动题库.command`）。窗口每 500 个文件报一次进度，跑完自动开入口。
-
-### 第 3 步：确认装好了
-
-浏览器入口页出现**三张卡片**（化学浏览 5,689 题 / 生物浏览 5,599 题 / 生物刷题 5,599 题）。点进任意一张，能看到左侧筛选栏和题目，点开能看到**题目和答案裁图**——图片正常显示即安装成功。
-
-### 以后打开 / 重装 / 重置
-
-- **以后**：再双击启动器，显示"题库已就绪，直接启动"，秒开不再解压。
-- **卸载**：直接删掉整个 `IB题库-发行版/` 文件夹，不写注册表、不留残留。
-- **重置**：删掉解压出的 `qbank/` 和 `Qbankbio/`，再双击启动器，会重新从 `dist/` 解压。
-
-### 安装故障排查
-
-- **进度条久不动**：1.7 GB 解压到 4.9 GB，机械盘可能要 10 分钟，只要百分比在涨就正常；卡死先查磁盘空间（≥7 GB）。
-- **PowerShell 被禁止**：启动器已带 `-ExecutionPolicy Bypass`，正常不会遇到；若遇到，手动运行 `powershell -NoProfile -ExecutionPolicy Bypass -File "_dev\解压题库.ps1完整路径" -ZipPath "zip完整路径" -DestDir "文件夹路径"`。
-- **杀毒软件报毒**：启动器/解压脚本是纯文本本地脚本，无联网安装行为，把整个文件夹加白名单即可。
-- **双击 .bat 闪退**：在文件夹地址栏输入 `cmd` 回车，手动运行 `启动题库.bat` 看完整错误（通常是 zip 缺失或路径不对）。
-- **图片裂开**：确认整个文件夹一起复制、HTML 与 `data/` 相对位置没变；少数题本身无答案裁图（标"无答案图"），属正常。
-
-**发给学生时**：把整个 `IB题库-发行版/` 文件夹压成一个 zip 发送，学生解压后双击启动器即可；不要只发 HTML 或只发 `dist/`。更简短的学生版说明见 `IB题库-发行版/使用说明.md`。
+Keep the whole folder together — HTML uses relative `data/` paths. To reset: delete extracted `qbank/` and `Qbankbio/`, rerun the launcher. To uninstall: delete the folder; nothing is written to the registry. The short student guide is `tools/STUDENT-GUIDE.md`.
 
 ---
 
-## 二、开发者：本目录结构
+## Developer: repository layout
 
 ```
-IB题库/
-├─ index.html                    ← 全科入口页（化学 + 生物 + 刷题）
-├─ 启动IB题库.bat / .command     ← 开发时一键打开入口页
-├─ 学生版使用说明.md             ← 给学生的图文说明（开发版留档）
-├─ build_student_edition.py      ← 生成发行版数据包与入口
-├─ package_student.py            ← 旧打包脚本
-├─ README.md                     ← 本文件
-├─ LICENSE                       ← MIT 许可证
-├─ dist/                         ← 学生版数据包（zip，供发行版用）
-│  ├─ IB题库-化学-学生版.zip
-│  └─ IB题库-生物-学生版.zip
-├─ qbank/                        ← 化学题库（浏览器 + 数据 + 处理脚本）
-│  ├─ IB_CHEM_EXPLORER_V2.html   ← 化学题库浏览器
-│  ├─ data/                      ← 题目裁图 / 答案块 / 结构化数据
-│  └─ scripts/                   ← 数据处理与校验脚本
-└─ Qbankbio/                     ← 生物题库
-   ├─ IB_BIO_EXPLORER_V2.html    ← 生物题库浏览器
-   ├─ IB_BIO_STUDY_V2.html       ← 生物刷题模式
+.
+├─ index.html                      ← full entry page (Chemistry + Biology + study)
+├─ 启动IB题库.bat / .command        ← dev launcher (opens entry page only)
+├─ README.md / LICENSE
+├─ tools/                          ← student-edition build & launcher sources
+│  ├─ build_student_edition.py     ← PNG→lossless WebP converter (build data)
+│  ├─ package_student.py           ← packs chem/bio zips + single-subject entries
+│  ├─ unzip-qbank.ps1             ← extraction with progress bar
+│  ├─ launch-windows.bat / launch-mac.command
+│  ├─ full-entry.html             ← full entry page
+│  └─ STUDENT-GUIDE.md
+├─ qbank/                          ← Chemistry (browser + data + scripts)
+│  ├─ IB_CHEM_EXPLORER_V2.html
+│  ├─ data/
+│  └─ scripts/
+└─ Qbankbio/                       ← Biology
+   ├─ IB_BIO_EXPLORER_V2.html
+   ├─ IB_BIO_STUDY_V2.html
    ├─ data/
    └─ scripts/
 ```
 
-### 本地浏览（开发版）
+**Local browsing (dev)**: double-click `index.html` — works offline via `file://`, no Python/server needed (the old "must run an HTTP server" note was wrong). One-line launchers: `启动IB题库.bat` / `.command`.
 
-开发目录里**直接双击 `index.html`** 就能进全科入口，点化学/生物卡片进入对应题库，全部在本地运行，不需要网络、不需要 Python、不需要本地服务器。也可用 `启动IB题库.bat` / `.command` 打开。
-
-> 注意：早期 README 说"必须起本地 HTTP 服务"是过时结论——实测三个浏览器在 `file://` 下图片和数据都能正常加载。
-
-### 题库里怎么用
-
-- 搜索框：按题干、知识点、试卷名搜索；按 `/` 快速聚焦搜索框。
-- 左侧筛选栏：来源站点、考季、试卷、HL/SL、题型、认知层、知识点判定、答案形态、strand 等维度任意组合。
-- 主题切换：右上角按钮或按 `T` 在浅色/深色主题间切换。
-- 做题进度：「只看已做 / 只看未做」依赖浏览器 localStorage，存在当前浏览器，不上传。
-
-### 重新生成学生版
-
-改了题库数据后，用打包脚本重建 `dist/` 数据包：
+**Rebuild the student package** (requires Python 3.11+ and Pillow):
 
 ```bash
-python build_student_edition.py
+python tools/build_student_edition.py    # convert & copy data into ../ib-qbank-student
+python tools/package_student.py          # pack ib-chem-student.zip / ib-bio-student.zip
 ```
 
-生成后把桌面 `IB题库-发行版/dist/` 里的 zip 同步替换即可。脚本会打包 `qbank/`、`Qbankbio/` 的图片与数据，并用 `index.html` 作为入口。
+Rename the zips to `IB题库-化学-学生版.zip` / `IB题库-生物-学生版.zip` if using the Chinese-named legacy launchers; the `tools/` English-named launchers already use the new names.
 
 ---
 
-## 三、常见问题
+## Usage (in the browser)
 
-**Q：学生端需要联网 / 装 Python / Git 吗？**
-A：都不需要。发行版是纯离线网页 + 自带启动器 + 自带数据包，双击即用。开发版浏览也不需要；只有重新生成数据包时才需要 Python。
-
-**Q：为什么要解压 1.7 GB？**
-A：题库共 38,875 张题目/答案 PNG 裁图（化学 2.1 GB + 生物 2.8 GB 原图，压成 zip 约 1.7 GB）。首次解压一次，之后秒开。
-
-**Q：为什么个别题目图片显示不出来？**
-A：少数题目本来就没有答案裁图（题库会标"无答案图"），显示空白是数据本身如此。如果整页图片都裂开，检查是不是把 HTML 单独拷走了、没带 `data/` 目录。
-
-**Q：做题进度会同步吗？**
-A：不会。进度存在各自浏览器本地，换浏览器或清缓存会丢失。
-
-**Q：能在手机 / iPad 上用吗？**
-A：能打开，但界面为桌面宽屏设计，手机上筛选栏较挤，建议用电脑。
-
-**Q：中文题干 / 翻译？**
-A：题库保留 IB 原版英文题干，知识点标签有中文。
+- Search: question text, topic, paper name; `/` focuses search.
+- Left filters: source, session, paper, HL/SL, question type, cognitive level, topic verdict, answer form, strand.
+- Theme: top-right button or `T` toggles light/dark.
+- Progress: "done / not done" uses browser localStorage, never uploaded.
 
 ---
 
-## 四、数据管线（维护者）
+## FAQ
 
-扩充题库时才需要：
+**Internet / Python / Git needed?** No, for browsing or the student edition. Only data regeneration needs Python.
 
-- 环境：Python 3.11+；爬虫与 PDF 解析依赖见各子目录脚本。
-- 化学处理脚本在 `qbank/scripts/`，生物在 `Qbankbio/scripts/`。
-- 图片资源（PNG / PDF）通过 Git LFS 存储。克隆后先 `git lfs install`，clone 完 `git lfs pull`，否则只有指针文件、题库无图。
-- 纯浏览 / 使用题库完全不需要 LFS / Python / 命令行。
+**Why 1.7 GB?** 38,875 question/answer PNG crops (~4.9 GB raw) packed to ~1.7 GB. Extract once.
 
-## 数据来源
+**Missing image?** A few questions have no answer crop (labeled "无答案图"). If all images break, you likely copied HTML without its `data/` folder.
 
-题目与试卷来自公开的 IB 学习资源网站，经自动化管线采集、解析与整理，仅供个人学习与研究使用。
+**Progress sync?** No — stored per browser, lost on cache clear.
 
-## 许可证
+**Phone / iPad?** Opens, but designed for desktop; filters are cramped on small screens.
 
-本项目代码采用 **MIT License**，详见 [`LICENSE`](LICENSE) 文件（发行版同样附带一份）。
+**Chinese questions?** Original IB English wording; topic tags are Chinese.
 
-题库内的题目、试卷与图片来自公开 IB 学习资源，其版权归原作者所有；本项目对其仅作整理与索引，不主张版权、不用于商业用途。下载/使用题库请遵守相应来源站点条款。
+---
+
+## Data pipeline (maintainers)
+
+Only needed to extend the bank: Python 3.11+; crawler/PDF deps per subdir scripts. Images are in Git LFS — after clone run `git lfs pull` or you get pointer files and no images. Browsing needs none of this.
+
+## Sources
+
+Questions and papers come from public IB study sites, collected and organized by an automated pipeline, for personal study and research only.
+
+## License
+
+MIT (see [LICENSE](LICENSE); the student package includes a copy). Bank content copyright belongs to original authors; this project only indexes it, no commercial use.
+
+---
