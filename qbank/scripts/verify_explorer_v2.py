@@ -474,6 +474,20 @@ ck(any(isinstance(r[C["dopt"]], list) and r[C["dopt"]] for r in rows),
 ck("所有题目统一" not in h and "转录文字只进搜索索引" not in h,
    "About/notes must NOT carry all-bitmap / index-only meta wording")
 
+# 6b. lightbox: click any bitmap to zoom (parity with the biology explorer).
+# Regression for the chemistry explorer missing image zoom entirely.
+for good in ('id="lightbox"', 'id="lbImg"', 'id="lbTitle"', 'id="lbZoom"',
+             'id="lbOut"', 'id="lbIn"', 'id="lbReset"', 'id="lbClose"',
+             "window.lbOpen=open", "window.lbClose=close",
+             'img.style.cursor="zoom-in"', "window.lbOpen(img.src,label)",
+             'lb.addEventListener("wheel"', 'img.addEventListener("mousedown"',
+             '$("#lightbox").classList.contains("open")'):
+    ck(good in h, "lightbox missing in HTML: %s" % good)
+for good in ('id="lightbox"', 'id="lbImg"', "window.lbOpen=open",
+             'img.style.cursor="zoom-in"', 'lb.addEventListener("wheel"'):
+    ck(good in tpl, "lightbox missing in template (rebuild would lose it): %s" % good)
+ck("window.lbDragMoved=false" in h, "lightbox drag/click guard missing")
+
 # 7. inline JS parses
 check_js = DATA / "_explorer_v2_check.js"
 compile_js_ok = True

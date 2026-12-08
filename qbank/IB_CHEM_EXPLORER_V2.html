@@ -257,6 +257,16 @@ details.vol pre{white-space:pre-wrap;word-break:break-word;max-height:300px;over
 .qrow-q.meta{font-family:var(--sans);font-size:13px;line-height:1.35;max-height:20px;-webkit-line-clamp:1;white-space:nowrap;text-overflow:ellipsis}
 /* m05768: no option list — the question crop already contains A/B/C/D */
 .mcq-letter{font-family:var(--read);font-size:44px;font-weight:600;color:var(--accent);line-height:1;padding:4px 2px}
+/* ── lightbox: click any bitmap to zoom ─────────────────────────────── */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,14,18,.9);display:none;align-items:center;justify-content:center;cursor:zoom-out;overflow:hidden}
+.lightbox.open{display:flex}
+.lightbox img{max-width:94vw;max-height:88vh;object-fit:contain;background:#fff;border-radius:3px;box-shadow:0 24px 70px -14px rgba(0,0,0,.75);cursor:grab;transform-origin:center center;user-select:none;-webkit-user-drag:none}
+.lightbox img.dragging{cursor:grabbing}
+.lightbox-bar{position:absolute;top:12px;left:16px;right:16px;display:flex;align-items:center;gap:8px;color:#E8E4D9;font-size:13px;pointer-events:none}
+.lightbox-bar .lb-t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lightbox-bar button{pointer-events:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:7px;padding:5px 11px;cursor:pointer;font-size:13px}
+.lightbox-bar button:hover{background:rgba(255,255,255,.24)}
+.lightbox-hint{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:rgba(232,228,217,.7);font-size:12px;pointer-events:none}
 @media (max-width:520px){
   .brand{display:none}
   .top{gap:6px;padding:0 10px}
@@ -352,6 +362,12 @@ details.vol pre{white-space:pre-wrap;word-break:break-word;max-height:300px;over
     <input class="taxfilter" id="taxFilter" type="search" placeholder="筛选编码或标题…" autocomplete="off" aria-label="筛选考纲词表">
     <table class="taxtable"><thead><tr><th style="width:132px">编码</th><th>标题 / 界定</th><th style="width:80px;text-align:right">题目数</th></tr></thead><tbody id="taxBody"></tbody></table>
   </section>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大" hidden>
+  <div class="lightbox-bar"><span class="lb-t" id="lbTitle"></span><span id="lbZoom">100%</span><button id="lbOut" type="button">−</button><button id="lbIn" type="button">＋</button><button id="lbReset" type="button">复位</button><button id="lbClose" type="button">关闭 ✕</button></div>
+  <img id="lbImg" alt="放大预览">
+  <div class="lightbox-hint">滚轮缩放 · 拖动平移 · Esc / 点空白处关闭</div>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -639,6 +655,14 @@ function bindImages(){
     const bad=()=>{if(st){st.className="imgstate err";st.innerHTML=ico("alert")+" 位图不可用，请点答案卷 PDF 原件查看";}};
     if(img.complete){img.naturalWidth>0?ok():bad();}
     else{img.addEventListener("load",ok,{once:true});img.addEventListener("error",bad,{once:true});}
+    img.style.cursor="zoom-in";
+    img.title="点击放大（滚轮缩放 / 拖动平移）";
+    img.addEventListener("click",e=>{
+      if(window.lbDragMoved)return;
+      e.preventDefault();e.stopPropagation();
+      const label=(img.dataset.img==="q"?"题目":img.dataset.img==="a"?"答案":"答案续页")+"裁图 · "+(img.naturalWidth||"?")+"×"+(img.naturalHeight||"?")+"px";
+      window.lbOpen(img.src,label);
+    });
   });
 }
 function filterByCode(code){
@@ -724,7 +748,33 @@ function setTheme(dark){
 }
 $("#themeBtn").addEventListener("click",()=>setTheme(document.documentElement.dataset.theme!=="bench"));
 $("#menuBtn").addEventListener("click",()=>$("#rail").classList.toggle("open"));
+/* ── lightbox: click any bitmap to zoom ─────────────────────────────── */
+(function(){
+  const lb=$("#lightbox"), img=$("#lbImg"), title=$("#lbTitle"), zlabel=$("#lbZoom");
+  let scale=1, tx=0, ty=0, drag=null;
+  function apply(){img.style.transform="translate("+tx+"px,"+ty+"px) scale("+scale+")";zlabel.textContent=Math.round(scale*100)+"%";}
+  function open(src,label){
+    window.lbDragMoved=false;   // 清掉上次拖动残留，否则点击处理会误判为拖动而吞掉本次点击
+    img.src=src; title.textContent=label||"位图放大"; scale=1;tx=0;ty=0;apply();
+    lb.hidden=false;lb.classList.add("open");document.body.style.overflow="hidden";
+  }
+  function close(){lb.classList.remove("open");lb.hidden=true;img.removeAttribute("src");document.body.style.overflow="";window.lbDragMoved=false;}
+  window.lbOpen=open;window.lbClose=close;
+  $("#lbClose").addEventListener("click",close);
+  $("#lbOut").addEventListener("click",()=>{scale=Math.max(.25,scale/1.25);apply();});
+  $("#lbIn").addEventListener("click",()=>{scale=Math.min(8,scale*1.25);apply();});
+  $("#lbReset").addEventListener("click",()=>{scale=1;tx=0;ty=0;apply();});
+  lb.addEventListener("click",e=>{if(e.target===lb)close();});
+  lb.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.15:1/1.15;scale=Math.min(8,Math.max(.25,scale*f));apply();},{passive:false});
+  img.addEventListener("mousedown",e=>{e.preventDefault();drag={x:e.clientX-tx,y:e.clientY-ty,moved:false};img.classList.add("dragging");});
+  window.addEventListener("mousemove",e=>{if(drag){if(Math.abs(e.clientX-drag.x-tx)+Math.abs(e.clientY-drag.y-ty)>4)drag.moved=true;tx=e.clientX-drag.x;ty=e.clientY-drag.y;apply();}});
+  window.addEventListener("mouseup",()=>{if(drag){window.lbDragMoved=drag.moved;drag=null;img.classList.remove("dragging");}});
+})();
 document.addEventListener("keydown",e=>{
+  if($("#lightbox").classList.contains("open")){
+    if(e.key==="Escape"){e.preventDefault();window.lbClose();}
+    return;
+  }
   const typing=/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName);
   if(e.key==="/"&&!typing){e.preventDefault();switchView("browse");$("#q").focus();return;}
   if(e.key==="Escape"){
