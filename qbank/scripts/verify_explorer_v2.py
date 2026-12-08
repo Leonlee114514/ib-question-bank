@@ -488,6 +488,18 @@ for good in ('id="lightbox"', 'id="lbImg"', "window.lbOpen=open",
     ck(good in tpl, "lightbox missing in template (rebuild would lose it): %s" % good)
 ck("window.lbDragMoved=false" in h, "lightbox drag/click guard missing")
 
+# 6c. taxonomy click-to-jump: clicking a syllabus code must filter AND open the
+# first matching question (parity with the biology explorer). Regression for
+# the chemistry explorer only filtering without jumping.
+for good in ('tr class="taxrow" data-code=', 'querySelectorAll("tr[data-code]")',
+             '.taxtable tr.taxrow{cursor:pointer}', '已跳到 ',
+             'if(state.view.length) selectPos(0,true)',
+             'state.selectedId="";          // 清掉旧选中'):
+    ck(good in h, "taxonomy jump missing in HTML: %s" % good)
+for good in ('tr class="taxrow" data-code=', 'querySelectorAll("tr[data-code]")',
+             '.taxtable tr.taxrow{cursor:pointer}', 'if(state.view.length) selectPos(0,true)'):
+    ck(good in tpl, "taxonomy jump missing in template (rebuild would lose it): %s" % good)
+
 # 7. inline JS parses
 check_js = DATA / "_explorer_v2_check.js"
 compile_js_ok = True
