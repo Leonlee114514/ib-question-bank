@@ -10,11 +10,12 @@
 !.gitignore
 !.gitattributes
 !README.md
+!LICENSE
 
 # 3. 放行入口文件
 !index.html
-!IB_题库入口.html
 !启动IB题库.bat
+!启动IB题库.command
 
 # 4. 放行两个题库目录（先目录本身，再内部全部）
 !qbank/
