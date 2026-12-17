@@ -14,22 +14,25 @@
 日志: 控制台 + build_student_edition.log
 """
 import os, sys, io, shutil, time, threading
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from PIL import Image
 
-SRC = ROOT
-DST = os.path.join(os.path.dirname(ROOT), "ib-qbank-student")
+SRC = r"C:/Users/Lyonl/Desktop/IB题库"
+DST = r"C:/Users/Lyonl/Desktop/IB题库-学生版"
 WORKERS = 4          # 内存只剩 ~1GB，实测 4 线程已到 10.5 张/s（单线程 5 张/s）
 IMG_SUBDIRS = ("crops", "structured_answer_blocks", "glued_questions", "glued_answers")
 SUBJECTS = {
-    "chem": ["qbank"],
-    "bio":  ["Qbankbio"],
+    "chem":    ["qbank"],
+    "bio":     ["Qbankbio"],
+    "mathaa":  ["Qbankmathaa"],
+    "physics": ["Qbankphysics"],
 }
-TOP_FILES = ["index.html", "启动IB题库.bat", "启动IB题库.command", "README.md"]
+TOP_FILES = []
 HTML_FILES = {
-    "qbank":    ["IB_CHEM_EXPLORER_V2.html"],
-    "Qbankbio": ["IB_BIO_EXPLORER_V2.html", "IB_BIO_STUDY_V2.html"],
+    "qbank":        ["IB_CHEM_EXPLORER_V2.html"],
+    "Qbankbio":     ["IB_BIO_EXPLORER_V2.html"],
+    "Qbankmathaa":  ["IB_MATHAA_EXPLORER_V2.html"],
+    "Qbankphysics": ["IB_PHYSICS_EXPLORER_V2.html"],
 }
 
 _lock = threading.Lock()

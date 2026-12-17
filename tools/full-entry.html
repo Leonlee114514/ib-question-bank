@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IB 题库 · 化学 + 生物</title>
+<title>IB Question Bank · Chemistry + Biology + Math AA + Physics</title>
 <style>
 /* ── palette：与 explorer_v2 完全一致 ─────────────────────────────── */
 :root{
@@ -53,7 +53,7 @@ svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 .iconbtn:hover{background:var(--paper-3);color:var(--ink);border-color:var(--ink-3)}
 
 /* ── content ───────────────────────────────────────────────────────── */
-.wrap{max-width:900px;margin:0 auto;padding:40px 24px 64px}
+.wrap{max-width:960px;margin:0 auto;padding:40px 24px 64px}
 .intro{margin-bottom:28px}
 .intro h2{font-family:var(--read);font-size:23px;font-weight:600;margin:0 0 4px;letter-spacing:-.01em}
 .lead{color:var(--ink-2);font-size:13.5px;margin:0;line-height:1.7}
@@ -64,7 +64,12 @@ svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 .card:hover{border-color:var(--accent);background:var(--paper-3);transform:translateY(-2px)}
 .card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}
 .sub{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.02em}
-.card.chem .sub{color:var(--accent)} .card.bio .sub{color:var(--warn)}
+.card.chem .sub{color:var(--accent)}
+.card.bio .sub{color:var(--warn)}
+.card.math .sub{color:#5B4E9E}
+html[data-theme="bench"] .card.math .sub{color:#B9A7F0}
+.card.phys .sub{color:#2C6B8F}
+html[data-theme="bench"] .card.phys .sub{color:#8FC9E8}
 .badge{font-family:var(--mono);font-size:12px;color:var(--ink-2);border:1px solid var(--rule);background:var(--paper-3);border-radius:5px;padding:2px 8px;font-variant-numeric:tabular-nums}
 .card h3{margin:0 0 7px;font-family:var(--read);font-size:19px;font-weight:600;letter-spacing:-.01em}
 .card p{margin:0;color:var(--ink-2);font-size:13px;line-height:1.6}
@@ -78,37 +83,45 @@ footer .num{color:var(--ink-2)}
 </head>
 <body>
   <header class="top">
-    <div class="brand"><h1>IB 题库</h1><span class="sub">化学 + 生物 · 全题位图</span></div>
+    <div class="brand"><h1>IB Question Bank</h1><span class="sub">Chemistry + Biology + Math AA + Physics</span></div>
     <div class="top-spacer"></div>
-    <button id="themeBtn" class="iconbtn" title="切换主题 (T)" aria-label="切换主题"></button>
+    <button id="themeBtn" class="iconbtn" title="Toggle theme (T)" aria-label="Toggle theme"></button>
   </header>
   <div class="wrap">
     <div class="intro">
-      <h2>题库入口</h2>
-      <p class="lead">化学 + 生物两套题库，点击进入。</p>
+      <h2>Question Bank</h2>
+      <p class="lead">Four subjects, fully offline. Pick a card to open the browser.</p>
     </div>
     <main class="grid">
       <a class="card chem" href="qbank/IB_CHEM_EXPLORER_V2.html" target="_blank" rel="noopener" id="chem-e">
-        <div class="card-top"><span class="sub">化学 · CHEMISTRY</span><span class="badge num">5,689 题</span></div>
-        <h3>题库浏览 <span class="arrow">↗</span></h3>
-        <p>按章节/题型/认知维度筛选，题目与答案裁图对照</p>
-        <div class="card-foot"><span class="path">qbank/IB_CHEM_EXPLORER_V2.html</span><span class="go">打开 →</span></div>
+        <div class="card-top"><span class="sub">CHEMISTRY</span><span class="badge num">5,689</span></div>
+        <h3>Browse questions <span class="arrow">↗</span></h3>
+        <p>Filter by chapter, paper, level and cognitive dimension; question and answer images side by side.</p>
+        <div class="card-foot"><span class="path">qbank/IB_CHEM_EXPLORER_V2.html</span><span class="go">Open →</span></div>
       </a>
       <a class="card bio" href="Qbankbio/IB_BIO_EXPLORER_V2.html" target="_blank" rel="noopener" id="bio-e">
-        <div class="card-top"><span class="sub">生物 · BIOLOGY</span><span class="badge num">5,599 题</span></div>
-        <h3>题库浏览 <span class="arrow">↗</span></h3>
-        <p>按章节/题型/认知维度筛选，题目与答案裁图对照</p>
-        <div class="card-foot"><span class="path">Qbankbio/IB_BIO_EXPLORER_V2.html</span><span class="go">打开 →</span></div>
+        <div class="card-top"><span class="sub">BIOLOGY</span><span class="badge num">5,599</span></div>
+        <h3>Browse questions <span class="arrow">↗</span></h3>
+        <p>Filter by chapter, paper, level and cognitive dimension; question and answer images side by side.</p>
+        <div class="card-foot"><span class="path">Qbankbio/IB_BIO_EXPLORER_V2.html</span><span class="go">Open →</span></div>
       </a>
-      <a class="card chem" href="Qbankbio/IB_BIO_STUDY_V2.html" target="_blank" rel="noopener" id="bio-study-e">
-        <div class="card-top"><span class="sub">生物 · 刷题模式</span><span class="badge num">5,599 题</span></div>
-        <h3>刷题练习 <span class="arrow">↗</span></h3>
-        <p>生物题库刷题视图，边做边核对答案</p>
-        <div class="card-foot"><span class="path">Qbankbio/IB_BIO_STUDY_V2.html</span><span class="go">打开 →</span></div>
+      <a class="card math" href="Qbankmathaa/IB_MATHAA_EXPLORER_V2.html" target="_blank" rel="noopener" id="math-e">
+        <div class="card-top"><span class="sub">MATH AA</span><span class="badge num">1,510</span></div>
+        <h3>Browse questions <span class="arrow">↗</span></h3>
+        <p>Analysis &amp; Approaches, HL and SL. Structured questions with worked-solution answer blocks.</p>
+        <div class="card-foot"><span class="path">Qbankmathaa/IB_MATHAA_EXPLORER_V2.html</span><span class="go">Open →</span></div>
+      </a>
+      <a class="card phys" href="Qbankphysics/IB_PHYSICS_EXPLORER_V2.html" target="_blank" rel="noopener" id="phys-e">
+        <div class="card-top"><span class="sub">PHYSICS</span><span class="badge num">5,413</span></div>
+        <h3>Browse questions <span class="arrow">↗</span></h3>
+        <p>Filter by topic, paper, level and cognitive dimension; MCQ letters and worked-solution blocks.</p>
+        <div class="card-foot"><span class="path">Qbankphysics/IB_PHYSICS_EXPLORER_V2.html</span><span class="go">Open →</span></div>
       </a>
     </main>
     <footer>
-      题库数据：化学 <span class="num">5,689</span> 题 / 生物 <span class="num">5,599</span> 题，共 <span class="num">11,288</span> 题。
+      Questions: Chemistry <span class="num">5,689</span> / Biology <span class="num">5,599</span> /
+      Math AA <span class="num">1,510</span> / Physics <span class="num">5,413</span> —
+      <span class="num">18,211</span> total. Everything runs locally; no internet needed.
     </footer>
   </div>
 <script>

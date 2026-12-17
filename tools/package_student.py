@@ -1,72 +1,95 @@
 # -*- coding: utf-8 -*-
-"""打包学生版：化学 / 生物各一个 zip（均 <2GiB），且各带一个只列本科的入口页。
-转换脚本跑完后执行。"""
-import os, zipfile, time
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+"""打包学生版：四科各一个自包含 zip（均 <2GiB，满足 GitHub 单资产上限）。
+学生下载单科 zip -> 解压 -> 双击 index.html 即用，无 Python/Git/服务器/联网。
+每科 zip 顶层一个文件夹，内含单科入口页 + 该科 HTML + data（WebP 图片）+ 英文指南 + LICENSE。
+build_student_edition.py 跑完后执行。只做 explorer，不含 study。"""
+import os, re, zipfile, time
 
-DST = os.path.join(os.path.dirname(ROOT), "ib-qbank-student")
-SRC = ROOT
+DST = r"C:/Users/Lyonl/Desktop/IB题库-学生版"
+SRC = r"C:/Users/Lyonl/Desktop/IB题库"
+ENTRY_SRC = os.path.join(SRC, "tools", "full-entry.html")
+LICENSE_SRC = os.path.join(SRC, "LICENSE")
 
-# 每科需要打进 zip 的顶层/子目录文件
+# key -> (zip 文件名, 顶层文件夹, 学生版目录名, 入口卡片 id, 显示名, 题数)
 PACKAGES = {
-    "化学": {
-        "out": "ib-chem-student.zip",
-        "files": ["index.html"],          # 用改造后的化学专属入口替换
-        "dirs": ["qbank"],
-    },
-    "生物": {
-        "out": "ib-bio-student.zip",
-        "files": ["index.html"],          # 用改造后的生物专属入口替换
-        "dirs": ["Qbankbio"],
-    },
+    "chem":    ("ib-chem-student.zip",    "IB-Qbank-Chemistry", "qbank",        "chem-e", "Chemistry", "5,689"),
+    "bio":     ("ib-bio-student.zip",     "IB-Qbank-Biology",   "Qbankbio",     "bio-e",  "Biology",   "5,599"),
+    "mathaa":  ("ib-mathaa-student.zip",  "IB-Qbank-MathAA",    "Qbankmathaa",  "math-e", "Math AA",   "1,510"),
+    "physics": ("ib-physics-student.zip", "IB-Qbank-Physics",   "Qbankphysics", "phys-e", "Physics",   "5,413"),
 }
 
-# 生成单科入口页：把原 index.html 里的 grid 精简为本科卡片
-def make_entry(name, keep_ids, out_path):
-    html = open(os.path.join(SRC, "index.html"), encoding="utf-8").read()
-    # 用注释标记卡片边界，按 id 保留
-    import re
-    # 移除不需要的 <a class="card ..."> ... </a> 块
+GUIDE = """# IB Question Bank - {name}
+
+Fully offline. No Python, no Git, no internet, no installation.
+
+## How to use
+1. Unzip this file into a folder.
+2. Double-click `index.html`. That's it.
+3. Pick a card on the entry page to open the question browser.
+
+If a browser asks about local-file access, allow it. If any image looks broken,
+make sure you copied the whole folder (index.html must stay next to the subject folder).
+
+## What's inside
+- {name} explorer: {count} questions
+- Filter by chapter / paper / level / cognitive dimension
+- Question and answer images side by side
+- Light/dark theme (button top-right or press T); progress saved in your browser
+
+## License
+This tool is MIT licensed (see LICENSE). Question papers and images remain the property of their authors.
+"""
+
+
+def make_entry(name, keep_id, out_path):
+    """从全科入口页移除其它卡片，生成只列本科的入口页。"""
+    html = open(ENTRY_SRC, encoding="utf-8").read()
     cards = re.findall(r'<a class="card[^>]*id="([^"]+)"[\s\S]*?</a>', html)
     for cid in cards:
-        if cid not in keep_ids:
+        if cid != keep_id:
             html = re.sub(
                 r'<a class="card[^>]*id="%s"[\s\S]*?</a>\s*' % re.escape(cid),
                 "", html, count=1)
-    html = html.replace("<h1>IB 题库</h1><span class=\"sub\">化学 + 生物 · 全题位图</span>",
-                        f"<h1>IB 题库</h1><span class=\"sub\">{name} · 学生版</span>")
-    html = html.replace("化学 + 生物两套题库，点击进入。", f"{name}题库，点击进入。")
-    html = re.sub(r"题库数据：[\s\S]*?</footer>",
-                  f"{name}题库，双击下方卡片即可离线使用，无需安装任何软件。</footer>", html)
+    html = html.replace(
+        '<div class="brand"><h1>IB Question Bank</h1><span class="sub">Chemistry + Biology + Math AA + Physics</span></div>',
+        f'<div class="brand"><h1>IB Question Bank</h1><span class="sub">{name}</span></div>')
+    html = html.replace(
+        '<p class="lead">Four subjects, fully offline. Pick a card to open the browser.</p>',
+        f'<p class="lead">{name} question bank, fully offline. Click the card to open.</p>')
+    html = re.sub(
+        r'Questions:[\s\S]*?</footer>',
+        f'{name} question bank - double-click the card below. No install needed.</footer>', html)
     open(out_path, "w", encoding="utf-8").write(html)
     return out_path
 
 
-def zip_one(out_name, files, dirs, tmp_entry):
-    out = os.path.join(SRC, out_name)
+def zip_one(zipname, top, subj_dir, tmp_entry, guide_path):
+    out = os.path.join(DST, zipname)
     t0 = time.time()
     n = 0
-    # WebP 本身已高压缩，再 deflate 无收益且极慢 -> 图片用 STORED；HTML 文本才 deflate
+    def add(path, arc, ct):
+        z.write(path, arc, compress_type=ct)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_STORED, allowZip64=True) as z:
-        for f in files:
-            p = tmp_entry if f == "index.html" else os.path.join(DST, f)
-            if os.path.exists(p):
-                z.write(p, f, compress_type=zipfile.ZIP_DEFLATED); n += 1
-        for d in dirs:
-            base = os.path.join(DST, d)
-            for dp, _, fns in os.walk(base):
-                for fn in fns:
-                    p = os.path.join(dp, fn)
-                    ct = zipfile.ZIP_DEFLATED if fn.lower().endswith(".html") else zipfile.ZIP_STORED
-                    z.write(p, os.path.relpath(p, DST), compress_type=ct)
-                    n += 1
-                    if n % 5000 == 0:
-                        print(f"  {out_name}: {n} 文件 {time.time()-t0:.0f}s", flush=True)
-    print(f"完成 {out_name}: {n} 文件, {os.path.getsize(out)/1e9:.2f} GB, {time.time()-t0:.0f}s", flush=True)
+        add(tmp_entry, top + "/index.html", zipfile.ZIP_DEFLATED); n += 1
+        add(guide_path, top + "/STUDENT-GUIDE.md", zipfile.ZIP_DEFLATED); n += 1
+        if os.path.exists(LICENSE_SRC):
+            add(LICENSE_SRC, top + "/LICENSE", zipfile.ZIP_DEFLATED); n += 1
+        base = os.path.join(DST, subj_dir)
+        for dp, _, fns in os.walk(base):
+            for fn in fns:
+                p = os.path.join(dp, fn)
+                rel = os.path.relpath(p, DST).replace("\\", "/")   # e.g. qbank/data/...
+                ct = zipfile.ZIP_DEFLATED if fn.lower().endswith((".html", ".json", ".csv", ".md")) else zipfile.ZIP_STORED
+                add(p, top + "/" + rel, ct)
+                n += 1
+                if n % 5000 == 0:
+                    print(f"  {zipname}: {n} files {time.time()-t0:.0f}s", flush=True)
+    print(f"DONE {zipname}: {n} files, {os.path.getsize(out)/1e9:.2f} GB, {time.time()-t0:.0f}s", flush=True)
 
 
 if __name__ == "__main__":
-    c_entry = make_entry("化学", {"chem-e"}, os.path.join(DST, "_chem_index.html"))
-    b_entry = make_entry("生物", {"bio-e", "bio-study-e"}, os.path.join(DST, "_bio_index.html"))
-    zip_one(PACKAGES["化学"]["out"], PACKAGES["化学"]["files"], PACKAGES["化学"]["dirs"], c_entry)
-    zip_one(PACKAGES["生物"]["out"], PACKAGES["生物"]["files"], PACKAGES["生物"]["dirs"], b_entry)
+    for key, (zipname, top, subj_dir, card_id, name, count) in PACKAGES.items():
+        entry = make_entry(name, card_id, os.path.join(DST, f"_entry_{key}.html"))
+        guide = os.path.join(DST, f"_guide_{key}.md")
+        open(guide, "w", encoding="utf-8").write(GUIDE.format(name=name, count=count))
+        zip_one(zipname, top, subj_dir, entry, guide)
