@@ -17,8 +17,9 @@ import os, sys, io, shutil, time, threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from PIL import Image
 
-SRC = r"C:/Users/Lyonl/Desktop/IB题库"
-DST = r"C:/Users/Lyonl/Desktop/IB题库-学生版"
+_HERE = os.path.dirname(os.path.abspath(__file__))          # 工作区/IB题库（tools/ 下的副本取其上一级）
+SRC = _HERE if os.path.isdir(os.path.join(_HERE, "qbank")) else os.path.dirname(_HERE)
+DST = os.path.join(SRC, "student-edition")                    # 产物留在工作区，不落桌面
 WORKERS = 4          # 内存只剩 ~1GB，实测 4 线程已到 10.5 张/s（单线程 5 张/s）
 IMG_SUBDIRS = ("crops", "structured_answer_blocks", "glued_questions", "glued_answers")
 SUBJECTS = {

@@ -5,8 +5,9 @@
 build_student_edition.py 跑完后执行。只做 explorer，不含 study。"""
 import os, re, zipfile, time
 
-DST = r"C:/Users/Lyonl/Desktop/IB题库-学生版"
-SRC = r"C:/Users/Lyonl/Desktop/IB题库"
+_HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = _HERE if os.path.isdir(os.path.join(_HERE, "qbank")) else os.path.dirname(_HERE)
+DST = os.path.join(SRC, "student-edition")
 ENTRY_SRC = os.path.join(SRC, "tools", "full-entry.html")
 LICENSE_SRC = os.path.join(SRC, "LICENSE")
 
