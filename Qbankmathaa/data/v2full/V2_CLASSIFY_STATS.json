@@ -1,0 +1,149 @@
+{
+  "source": "data/v2full/QBANK_V2.csv (language=='en')",
+  "questions": 1510,
+  "taxonomy_labels": 83,
+  "study_type": {
+    "reference": 1094,
+    "self_mark": 416
+  },
+  "form": {
+    "unknown_form": 24,
+    "structured_extended": 1424,
+    "old_syllabus_option": 62
+  },
+  "cognitive": {
+    "data_interpretation": 327,
+    "recall_definition": 294,
+    "other": 511,
+    "drawing_representation": 147,
+    "calculation": 186,
+    "explanation_evaluation": 8,
+    "comparison": 37
+  },
+  "level": {
+    "unknown": 24,
+    "HL": 844,
+    "SL": 642
+  },
+  "paper": {
+    "unknown": 24,
+    "paper_2": 707,
+    "paper_1": 717,
+    "paper_3": 62
+  },
+  "quality": {
+    "low": 1510
+  },
+  "choices_src": {
+    "none": 1509,
+    "vlm": 1
+  },
+  "rule_confidence": {
+    "medium": 24,
+    "high": 1486
+  },
+  "topic_decision": {
+    "auto": 344,
+    "review": 1166
+  },
+  "strand": {
+    "Calculus": 445,
+    "Number and algebra": 378,
+    "Geometry and trigonometry": 321,
+    "Functions": 166,
+    "Statistics and probability": 200
+  },
+  "topic2": {
+    "SL5.8": 132,
+    "SL1.4": 10,
+    "SL3.4": 32,
+    "SL5.3": 45,
+    "AHL3.17": 70,
+    "AHL1.13": 11,
+    "SL1.7": 54,
+    "AHL5.18": 32,
+    "AHL2.13": 76,
+    "SL3.2": 31,
+    "SL5.10": 15,
+    "SL3.1": 13,
+    "SL3.7": 29,
+    "SL4.9": 43,
+    "SL5.1": 26,
+    "AHL5.13": 114,
+    "SL2.10": 9,
+    "AHL1.10": 31,
+    "AHL4.14": 36,
+    "SL4.3": 37,
+    "SL5.5": 20,
+    "AHL1.11": 35,
+    "SL1.6": 138,
+    "AHL2.12": 21,
+    "AHL1.16": 12,
+    "AHL1.15": 11,
+    "AHL3.16": 40,
+    "SL1.2": 60,
+    "SL3.8": 55,
+    "SL3.5": 27,
+    "SL4.5": 39,
+    "SL2.7": 10,
+    "SL5.9": 19,
+    "AHL1.14": 9,
+    "SL2.9": 4,
+    "SL5.7": 26,
+    "AHL3.9": 7,
+    "AHL5.15": 5,
+    "SL4.6": 6,
+    "SL2.6": 20,
+    "SL5.11": 3,
+    "SL1.9": 3,
+    "AHL3.14": 3,
+    "AHL3.12": 1,
+    "SL4.2": 19,
+    "AHL1.12": 1,
+    "SL2.5": 1,
+    "AHL2.16": 13,
+    "SL4.7": 3,
+    "AHL3.11": 12,
+    "SL2.4": 7,
+    "SL2.8": 1,
+    "SL5.2": 7,
+    "SL4.4": 13,
+    "SL1.1": 2,
+    "SL4.10": 4,
+    "AHL3.13": 1,
+    "SL1.3": 1,
+    "SL2.2": 4,
+    "AHL5.12": 1
+  },
+  "margin_median": 0.0113,
+  "top1_distribution": {
+    "SL1.6": 138,
+    "SL5.8": 132,
+    "AHL5.13": 114,
+    "AHL2.13": 76,
+    "AHL3.17": 70,
+    "SL1.2": 60,
+    "SL3.8": 55,
+    "SL1.7": 54,
+    "SL5.3": 45,
+    "SL4.9": 43,
+    "AHL3.16": 40,
+    "SL4.5": 39,
+    "SL4.3": 37,
+    "AHL4.14": 36,
+    "AHL1.11": 35,
+    "SL3.4": 32,
+    "AHL5.18": 32,
+    "SL3.2": 31,
+    "AHL1.10": 31,
+    "SL3.7": 29
+  },
+  "embed_model": "nomic-embed-text",
+  "embed_dim": 768,
+  "prefixes": {
+    "query": "search_query: ",
+    "document": "search_document: "
+  },
+  "margin_threshold": 0.025,
+  "non_en": {}
+}

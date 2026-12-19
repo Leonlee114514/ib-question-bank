@@ -1,0 +1,116 @@
+{
+  "source": "data/v2full/QBANK_V2.csv (language=='en')",
+  "questions": 5413,
+  "taxonomy_labels": 24,
+  "study_type": {
+    "graded": 3335,
+    "self_mark": 1922,
+    "reference": 156
+  },
+  "form": {
+    "mcq_single": 3335,
+    "data_based": 24,
+    "structured_extended": 621,
+    "old_syllabus_option": 1433
+  },
+  "cognitive": {
+    "conceptual_mcq": 2101,
+    "calculation": 1700,
+    "comparison": 185,
+    "data_interpretation": 751,
+    "recall_definition": 293,
+    "drawing_representation": 158,
+    "explanation_evaluation": 178,
+    "other": 47
+  },
+  "level": {
+    "HL": 3143,
+    "SL": 2270
+  },
+  "paper": {
+    "paper_1": 3010,
+    "paper_1a": 325,
+    "paper_1b": 24,
+    "paper_2": 621,
+    "paper_3": 1433
+  },
+  "quality": {
+    "low": 5413
+  },
+  "choices_src": {
+    "vlm": 2615,
+    "none": 2751,
+    "inline": 47
+  },
+  "rule_confidence": {
+    "high": 5413
+  },
+  "topic_decision": {
+    "review": 2602,
+    "auto": 2811
+  },
+  "strand": {
+    "The particulate nature of matter": 1226,
+    "Space, time and motion": 1005,
+    "Nuclear and quantum physics": 1246,
+    "Wave behaviour": 1048,
+    "Fields": 888
+  },
+  "topic2": {
+    "B.1": 236,
+    "A.1": 322,
+    "E.1": 462,
+    "A.3": 174,
+    "E.5": 292,
+    "B.3": 280,
+    "C.2": 147,
+    "C.1": 201,
+    "E.2": 146,
+    "D.2": 407,
+    "D.4": 171,
+    "A.4": 127,
+    "E.3": 250,
+    "E.4": 96,
+    "B.2": 267,
+    "C.3": 347,
+    "D.1": 262,
+    "A.2": 272,
+    "B.5": 372,
+    "C.4": 98,
+    "C.5": 255,
+    "D.3": 48,
+    "B.4": 71,
+    "A.5": 110
+  },
+  "margin_median": 0.0263,
+  "top1_distribution": {
+    "E.1": 462,
+    "D.2": 407,
+    "B.5": 372,
+    "C.3": 347,
+    "A.1": 322,
+    "E.5": 292,
+    "B.3": 280,
+    "A.2": 272,
+    "B.2": 267,
+    "D.1": 262,
+    "C.5": 255,
+    "E.3": 250,
+    "B.1": 236,
+    "C.1": 201,
+    "A.3": 174,
+    "D.4": 171,
+    "C.2": 147,
+    "E.2": 146,
+    "A.4": 127,
+    "A.5": 110
+  },
+  "embed_model": "nomic-embed-text",
+  "embed_dim": 768,
+  "prefixes": {
+    "query": "search_query: ",
+    "document": "search_document: "
+  },
+  "margin_threshold": 0.025,
+  "non_en": {}
+}

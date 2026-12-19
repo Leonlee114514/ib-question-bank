@@ -1,0 +1,50 @@
+{
+ "boundaries": 13403,
+ "transcripts": 0,
+ "questions": 9277,
+ "reference_excluded": 0,
+ "reference_files": [],
+ "answer_side_excluded": 4126,
+ "answer_side_files": 277,
+ "qid_unique": 9277,
+ "stem_source": {
+  "native_fallback": 9277
+ },
+ "quality": {
+  "low_untranscribed": 9277
+ },
+ "answer_source": {
+  "none": 5912,
+  "volume_letter": 3365
+ },
+ "with_answer": 3365,
+ "with_visual": 7501,
+ "with_crop": 9277,
+ "with_formula": 0,
+ "structure_gate": {
+  "structures_nonempty": 0,
+  "structure_mode": {
+   "unsupported_structure": 7501,
+   "none": 1776
+  },
+  "with_structure_captions": 0,
+  "policy": "no OCSR/RDKit validator -> SMILES forbidden; crop_bitmap only"
+ },
+ "empty_stem": 0,
+ "replacement_char_rows": 16,
+ "low_quality_no_answer": 5912,
+ "low_confidence_rejected": 0,
+ "review_queue_excluded": 0,
+ "validation_gate": {
+  "transcripts_accepted": 0,
+  "policy": "RESPONSE_SCHEMA guided decoding + pydantic(extra=forbid) + latex_lint + low-confidence/fragment gate; failures retried then routed to REVIEW_QUEUE.jsonl"
+ },
+ "languages": {
+  "non-en": 3864,
+  "en": 5413
+ },
+ "sources": {
+  "ibdocs": 9277
+ },
+ "sessions": 16
+}

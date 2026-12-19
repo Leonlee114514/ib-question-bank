@@ -1,0 +1,3302 @@
+{
+  "total": 366,
+  "counts": {
+    "downloaded": 366
+  },
+  "results": [
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2026%20Examination%20Session/More%20Papers%20M26/Math%20AASL%20Paper%201%20TZC.pdf",
+      "source": "ibdocs",
+      "name": "Math AASL Paper 1 TZC",
+      "dest": "data/pdfs/ibdocs/Math AASL Paper 1 TZC_9ae02bcc.pdf",
+      "status": "downloaded",
+      "bytes": 1130770,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2026%20Examination%20Session/More%20Papers%20M26/Math%20AAHL%20Paper%201%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AAHL Paper 1 TZA",
+      "dest": "data/pdfs/ibdocs/Math AAHL Paper 1 TZA_06b04744.pdf",
+      "status": "downloaded",
+      "bytes": 6500990,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2026%20Examination%20Session/More%20Papers%20M26/Math%20AASL%20Paper%202%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AASL Paper 2 TZA",
+      "dest": "data/pdfs/ibdocs/Math AASL Paper 2 TZA_895e6b7b.pdf",
+      "status": "downloaded",
+      "bytes": 4685824,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL…_4319df6b.pdf",
+      "status": "downloaded",
+      "bytes": 477161,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2026%20Examination%20Session/More%20Papers%20M26/Math%20AASL%20Paper%201%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AASL Paper 1 TZA",
+      "dest": "data/pdfs/ibdocs/Math AASL Paper 1 TZA_84016502.pdf",
+      "status": "downloaded",
+      "bytes": 3777083,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2026%20Examination%20Session/More%20Papers%20M26/Math%20AASL%20Paper%202%20TZC.pdf",
+      "source": "ibdocs",
+      "name": "Math AASL Paper 2 TZC",
+      "dest": "data/pdfs/ibdocs/Math AASL Paper 2 TZC_597d06f5.pdf",
+      "status": "downloaded",
+      "bytes": 1327727,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2026%20Examination%20Session/More%20Papers%20M26/Math%20AAHL%20Paper%202%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AAHL Paper 2 TZA",
+      "dest": "data/pdfs/ibdocs/Math AAHL Paper 2 TZA_f5d733f5.pdf",
+      "status": "downloaded",
+      "bytes": 7071551,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL_b9daad9e.pdf",
+      "status": "downloaded",
+      "bytes": 987781,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2026%20Examination%20Session/More%20Papers%20M26/Math%20AAHL%20Paper%203%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AAHL Paper 3 TZA",
+      "dest": "data/pdfs/ibdocs/Math AAHL Paper 3 TZA_a6e1763d.pdf",
+      "status": "downloaded",
+      "bytes": 1599185,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL…_a4b48535.pdf",
+      "status": "downloaded",
+      "bytes": 533360,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 [German]…_00373ab7.pdf",
+      "status": "downloaded",
+      "bytes": 762075,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 [German]…_2d0680ee.pdf",
+      "status": "downloaded",
+      "bytes": 1384733,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 HL_c59bb3fb.pdf",
+      "status": "downloaded",
+      "bytes": 1274896,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 SL_32ea3015.pdf",
+      "status": "downloaded",
+      "bytes": 733186,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 HL…_ac085c40.pdf",
+      "status": "downloaded",
+      "bytes": 548287,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 SL…_d416a6d2.pdf",
+      "status": "downloaded",
+      "bytes": 485795,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 HL Spanish_54e814bf.pdf",
+      "status": "downloaded",
+      "bytes": 1307835,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL_fff1e959.pdf",
+      "status": "downloaded",
+      "bytes": 741083,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_SL_markscheme_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 SL…_258afe5a.pdf",
+      "status": "downloaded",
+      "bytes": 512037,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL_8962ae72.pdf",
+      "status": "downloaded",
+      "bytes": 1372437,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 SL Spanish_a6053d4b.pdf",
+      "status": "downloaded",
+      "bytes": 758459,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL…_7f84df49.pdf",
+      "status": "downloaded",
+      "bytes": 555853,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL_32838693.pdf",
+      "status": "downloaded",
+      "bytes": 1245019,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 HL…_658e707f.pdf",
+      "status": "downloaded",
+      "bytes": 468028,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL…_1e3cd8e5.pdf",
+      "status": "downloaded",
+      "bytes": 468295,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 [German]…_855e7be9.pdf",
+      "status": "downloaded",
+      "bytes": 1389881,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 [German]…_50bf6f03.pdf",
+      "status": "downloaded",
+      "bytes": 1678021,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 HL_bf4be5ca.pdf",
+      "status": "downloaded",
+      "bytes": 1256618,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_SL_markscheme_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 SL…_20878665.pdf",
+      "status": "downloaded",
+      "bytes": 515669,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 SL Spanish_5bb3c704.pdf",
+      "status": "downloaded",
+      "bytes": 1425058,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL_d133821f.pdf",
+      "status": "downloaded",
+      "bytes": 498429,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 SL_000371ed.pdf",
+      "status": "downloaded",
+      "bytes": 1364718,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 SL…_60220a8a.pdf",
+      "status": "downloaded",
+      "bytes": 482925,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL…_5c67dcbc.pdf",
+      "status": "downloaded",
+      "bytes": 412130,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 HL Spanish_10b1c230.pdf",
+      "status": "downloaded",
+      "bytes": 1326414,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ3_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ3 HL_51231c11.pdf",
+      "status": "downloaded",
+      "bytes": 404793,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ3_HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ3 HL Spanish_6c62c005.pdf",
+      "status": "downloaded",
+      "bytes": 444681,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ3_%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ3 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ3 [German]…_201f7cd7.pdf",
+      "status": "downloaded",
+      "bytes": 455050,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AAHL%20P1%20Zone%20B.pdf",
+      "source": "ibdocs",
+      "name": "AAHL P1 Zone B",
+      "dest": "data/pdfs/ibdocs/AAHL P1 Zone B_911de9ae.pdf",
+      "status": "downloaded",
+      "bytes": 85475,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/November%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ3_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ3 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ3 HL…_4b8eb7ec.pdf",
+      "status": "downloaded",
+      "bytes": 525260,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20N25/Math%20AASL%20Paper%202%20(Spanish).pdf",
+      "source": "ibdocs",
+      "name": "Math AASL Paper 2 (Spanish)",
+      "dest": "data/pdfs/ibdocs/Math AASL Paper 2 (Spanish)_22dfa3ec.pdf",
+      "status": "downloaded",
+      "bytes": 3837764,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AAHL%20P2%20Zone%20B.pdf",
+      "source": "ibdocs",
+      "name": "AAHL P2 Zone B",
+      "dest": "data/pdfs/ibdocs/AAHL P2 Zone B_25bbd5e6.pdf",
+      "status": "downloaded",
+      "bytes": 93262,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AAHL%20P1%20Zone%20C.pdf",
+      "source": "ibdocs",
+      "name": "AAHL P1 Zone C",
+      "dest": "data/pdfs/ibdocs/AAHL P1 Zone C_61443475.pdf",
+      "status": "downloaded",
+      "bytes": 1892700,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AAHL%20P1%20Zone%20A.pdf",
+      "source": "ibdocs",
+      "name": "AAHL P1 Zone A",
+      "dest": "data/pdfs/ibdocs/AAHL P1 Zone A_f4f9d584.pdf",
+      "status": "downloaded",
+      "bytes": 4507853,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AASL%20P1%20Zone%20A.pdf",
+      "source": "ibdocs",
+      "name": "AASL P1 Zone A",
+      "dest": "data/pdfs/ibdocs/AASL P1 Zone A_7e6cdd1b.pdf",
+      "status": "downloaded",
+      "bytes": 1541140,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AASL%20P1%20Zone%20C.pdf",
+      "source": "ibdocs",
+      "name": "AASL P1 Zone C",
+      "dest": "data/pdfs/ibdocs/AASL P1 Zone C_e317a39c.pdf",
+      "status": "downloaded",
+      "bytes": 1416824,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AASL%20P2%20Zone%20C.pdf",
+      "source": "ibdocs",
+      "name": "AASL P2 Zone C",
+      "dest": "data/pdfs/ibdocs/AASL P2 Zone C_22087b79.pdf",
+      "status": "downloaded",
+      "bytes": 1497864,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/NEW%20Asia%20TZA%20papers/Math%20AA%20HL%20Paper%202%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AA HL Paper 2 TZA",
+      "dest": "data/pdfs/ibdocs/Math AA HL Paper 2 TZA_9e315f4b.pdf",
+      "status": "downloaded",
+      "bytes": 1958065,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20N25/Math%20AASL%20Paper%201%20(Spanish).pdf",
+      "source": "ibdocs",
+      "name": "Math AASL Paper 1 (Spanish)",
+      "dest": "data/pdfs/ibdocs/Math AASL Paper 1 (Spanish)_b151fd11.pdf",
+      "status": "downloaded",
+      "bytes": 4824669,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AAHL%20P2%20Zone%20C.pdf",
+      "source": "ibdocs",
+      "name": "AAHL P2 Zone C",
+      "dest": "data/pdfs/ibdocs/AAHL P2 Zone C_497afec9.pdf",
+      "status": "downloaded",
+      "bytes": 1780301,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/NEW%20Asia%20TZA%20papers/Math%20AA%20HL%20Paper%201%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AA HL Paper 1 TZA",
+      "dest": "data/pdfs/ibdocs/Math AA HL Paper 1 TZA_111a242b.pdf",
+      "status": "downloaded",
+      "bytes": 1468569,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL_f7cd932a.pdf",
+      "status": "downloaded",
+      "bytes": 1189109,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/NEW%20Asia%20TZA%20papers/Math%20AA%20SL%20Paper%201%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AA SL Paper 1 TZA",
+      "dest": "data/pdfs/ibdocs/Math AA SL Paper 1 TZA_c50190b4.pdf",
+      "status": "downloaded",
+      "bytes": 1064617,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL_626715ac.pdf",
+      "status": "downloaded",
+      "bytes": 678836,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL…_9dfff849.pdf",
+      "status": "downloaded",
+      "bytes": 553125,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/NEW%20Asia%20TZA%20papers/Math%20AA%20Paper%203%20HL.pdf",
+      "source": "ibdocs",
+      "name": "Math AA Paper 3 HL",
+      "dest": "data/pdfs/ibdocs/Math AA Paper 3 HL_cd5b8dff.pdf",
+      "status": "downloaded",
+      "bytes": 953580,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL…_c241180d.pdf",
+      "status": "downloaded",
+      "bytes": 490382,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/NEW%20Asia%20TZA%20papers/Math%20AA%20SL%20Paper%202%20TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AA SL Paper 2 TZA",
+      "dest": "data/pdfs/ibdocs/Math AA SL Paper 2 TZA_9212da92.pdf",
+      "status": "downloaded",
+      "bytes": 1325950,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/More%20Papers%20M25/Maths/AAHL%20P2%20Zone%20A.pdf",
+      "source": "ibdocs",
+      "name": "AAHL P2 Zone A",
+      "dest": "data/pdfs/ibdocs/AAHL P2 Zone A_056ebeaa.pdf",
+      "status": "downloaded",
+      "bytes": 5391148,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL_3c110593.pdf",
+      "status": "downloaded",
+      "bytes": 856094,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ2_%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 [German]…_eaf76ecb.pdf",
+      "status": "downloaded",
+      "bytes": 700923,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL…_c85d96e5.pdf",
+      "status": "downloaded",
+      "bytes": 686881,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ2_HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL Spanish_98a59833.pdf",
+      "status": "downloaded",
+      "bytes": 861359,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ2_SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL Spanish_10fd6204.pdf",
+      "status": "downloaded",
+      "bytes": 751247,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL_3169b12f.pdf",
+      "status": "downloaded",
+      "bytes": 696184,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 SL_5b7bd7c0.pdf",
+      "status": "downloaded",
+      "bytes": 731109,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 HL French_ea51bf87.pdf",
+      "status": "downloaded",
+      "bytes": 1304340,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 SL…_f5d6f088.pdf",
+      "status": "downloaded",
+      "bytes": 394874,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 HL…_14bb386e.pdf",
+      "status": "downloaded",
+      "bytes": 655055,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ2_%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 [German]…_0cbf040d.pdf",
+      "status": "downloaded",
+      "bytes": 866007,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 SL French_6674f211.pdf",
+      "status": "downloaded",
+      "bytes": 734212,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL_8785a951.pdf",
+      "status": "downloaded",
+      "bytes": 1341256,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL…_13512a72.pdf",
+      "status": "downloaded",
+      "bytes": 534633,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL_848155c7.pdf",
+      "status": "downloaded",
+      "bytes": 766129,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL…_e6d2b7a5.pdf",
+      "status": "downloaded",
+      "bytes": 494228,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 SL Spanish_83155b67.pdf",
+      "status": "downloaded",
+      "bytes": 1185690,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL…_a24340ea.pdf",
+      "status": "downloaded",
+      "bytes": 885286,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ2_%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 [German]…_3a55e992.pdf",
+      "status": "downloaded",
+      "bytes": 803250,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ2_%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 [German]…_1363aa08.pdf",
+      "status": "downloaded",
+      "bytes": 765359,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL_b55f478d.pdf",
+      "status": "downloaded",
+      "bytes": 786418,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL…_558eff5e.pdf",
+      "status": "downloaded",
+      "bytes": 548832,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL_2d64818b.pdf",
+      "status": "downloaded",
+      "bytes": 749317,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ2_HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL Spanish_01ac5356.pdf",
+      "status": "downloaded",
+      "bytes": 791189,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ2_SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL Spanish_7162c252.pdf",
+      "status": "downloaded",
+      "bytes": 752780,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL…_1a9a1587.pdf",
+      "status": "downloaded",
+      "bytes": 475192,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 HL…_ccd49560.pdf",
+      "status": "downloaded",
+      "bytes": 567176,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1_TZ3_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ3 HL_a6eeaf22.pdf",
+      "status": "downloaded",
+      "bytes": 1301635,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 HL_7de88663.pdf",
+      "status": "downloaded",
+      "bytes": 1351400,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 SL…_b9975ad6.pdf",
+      "status": "downloaded",
+      "bytes": 444501,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 HL French_8f460f26.pdf",
+      "status": "downloaded",
+      "bytes": 1354632,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL_41f05092.pdf",
+      "status": "downloaded",
+      "bytes": 460412,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 SL Spanish_b52cdfd2.pdf",
+      "status": "downloaded",
+      "bytes": 1228921,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 SL French_21468d54.pdf",
+      "status": "downloaded",
+      "bytes": 1228752,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2_TZ3_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ3 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ3 SL_179afdba.pdf",
+      "status": "downloaded",
+      "bytes": 1226729,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL…_1a7eb2a1.pdf",
+      "status": "downloaded",
+      "bytes": 469776,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL_eddf6071.pdf",
+      "status": "downloaded",
+      "bytes": 800212,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL…_128e06d3.pdf",
+      "status": "downloaded",
+      "bytes": 573813,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ2_HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL Spanish_77d58016.pdf",
+      "status": "downloaded",
+      "bytes": 806073,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ3_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ3 HL_47cb2147.pdf",
+      "status": "downloaded",
+      "bytes": 485837,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ2_%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 [German]…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 [German]…_fc4bba13.pdf",
+      "status": "downloaded",
+      "bytes": 818894,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ3_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ3 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ3 HL…_d2aad8ef.pdf",
+      "status": "downloaded",
+      "bytes": 467003,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] SL_fe17955b.pdf",
+      "status": "downloaded",
+      "bytes": 755174,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] HL_c801b4b5.pdf",
+      "status": "downloaded",
+      "bytes": 856487,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2025%20Examination%20Session/May%202025%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3_TZ3_HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ3 HL French_17a3acf8.pdf",
+      "status": "downloaded",
+      "bytes": 490638,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL markscheme_9958f9e7.pdf",
+      "status": "downloaded",
+      "bytes": 669386,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL_490c09b1.pdf",
+      "status": "downloaded",
+      "bytes": 777555,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL Spanish_efc89074.pdf",
+      "status": "downloaded",
+      "bytes": 852943,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_markscheme_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL…_c8c04e4e.pdf",
+      "status": "downloaded",
+      "bytes": 563361,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL_16f11159.pdf",
+      "status": "downloaded",
+      "bytes": 746819,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL_e3661578.pdf",
+      "status": "downloaded",
+      "bytes": 736922,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL…_cf24e09b.pdf",
+      "status": "downloaded",
+      "bytes": 553480,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL…_8ae28013.pdf",
+      "status": "downloaded",
+      "bytes": 496754,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL Spanish_83690805.pdf",
+      "status": "downloaded",
+      "bytes": 749125,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL markscheme_89472cab.pdf",
+      "status": "downloaded",
+      "bytes": 698854,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] HL_f094b2e5.pdf",
+      "status": "downloaded",
+      "bytes": 1348992,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_markscheme_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL…_21f68cde.pdf",
+      "status": "downloaded",
+      "bytes": 598929,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] SL_d8e39d98.pdf",
+      "status": "downloaded",
+      "bytes": 780472,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL_92b8de59.pdf",
+      "status": "downloaded",
+      "bytes": 1272431,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL Spanish_2a3c738f.pdf",
+      "status": "downloaded",
+      "bytes": 813937,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL…_c6237ab3.pdf",
+      "status": "downloaded",
+      "bytes": 683415,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 [German] HL_ac1486c3.pdf",
+      "status": "downloaded",
+      "bytes": 437666,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL_83ff8264.pdf",
+      "status": "downloaded",
+      "bytes": 824821,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL_68b13a98.pdf",
+      "status": "downloaded",
+      "bytes": 1331684,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL Spanish_910769bf.pdf",
+      "status": "downloaded",
+      "bytes": 1335496,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL…_10a4cc03.pdf",
+      "status": "downloaded",
+      "bytes": 564121,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL_294c5d87.pdf",
+      "status": "downloaded",
+      "bytes": 397564,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL Spanish_21bbb7e1.pdf",
+      "status": "downloaded",
+      "bytes": 425498,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/More%20Papers%20M24/Math%20AA%20HL%20Paper%202.pdf",
+      "source": "ibdocs",
+      "name": "Math AA HL Paper 2",
+      "dest": "data/pdfs/ibdocs/Math AA HL Paper 2_063a70f8.pdf",
+      "status": "downloaded",
+      "bytes": 117868,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/November%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL markscheme_f812b8d2.pdf",
+      "status": "downloaded",
+      "bytes": 553132,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/More%20Papers%20M24/Math%20AA%20SL%20Paper%201.pdf",
+      "source": "ibdocs",
+      "name": "Math AA SL Paper 1",
+      "dest": "data/pdfs/ibdocs/Math AA SL Paper 1_7d69bc5c.pdf",
+      "status": "downloaded",
+      "bytes": 324756,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] HL_75720c98.pdf",
+      "status": "downloaded",
+      "bytes": 1200235,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL French_61ae6873.pdf",
+      "status": "downloaded",
+      "bytes": 800703,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL Spanish_c17bb6af.pdf",
+      "status": "downloaded",
+      "bytes": 1195447,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] SL_058fbf75.pdf",
+      "status": "downloaded",
+      "bytes": 804212,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL Spanish_2c915c63.pdf",
+      "status": "downloaded",
+      "bytes": 800013,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL French_f9ab7984.pdf",
+      "status": "downloaded",
+      "bytes": 1197018,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL…_cb80b0f9.pdf",
+      "status": "downloaded",
+      "bytes": 739327,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL_8449bbe6.pdf",
+      "status": "downloaded",
+      "bytes": 846657,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL_6da9cf67.pdf",
+      "status": "downloaded",
+      "bytes": 678485,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL…_23aa643c.pdf",
+      "status": "downloaded",
+      "bytes": 618611,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL_c0c262a6.pdf",
+      "status": "downloaded",
+      "bytes": 1194125,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL…_8b57365c.pdf",
+      "status": "downloaded",
+      "bytes": 656570,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL…_b7b856d2.pdf",
+      "status": "downloaded",
+      "bytes": 694905,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] HL_8655adbb.pdf",
+      "status": "downloaded",
+      "bytes": 747837,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] SL_7e789616.pdf",
+      "status": "downloaded",
+      "bytes": 688619,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL_d4c17c1b.pdf",
+      "status": "downloaded",
+      "bytes": 797302,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL French_9aeca6d9.pdf",
+      "status": "downloaded",
+      "bytes": 733939,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL Spanish_1ee0a746.pdf",
+      "status": "downloaded",
+      "bytes": 735541,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL French_7867ac47.pdf",
+      "status": "downloaded",
+      "bytes": 675735,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL_64dc234c.pdf",
+      "status": "downloaded",
+      "bytes": 812285,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL Spanish_07e061bb.pdf",
+      "status": "downloaded",
+      "bytes": 675747,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL…_e81eeb5f.pdf",
+      "status": "downloaded",
+      "bytes": 851176,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL_27fa8156.pdf",
+      "status": "downloaded",
+      "bytes": 770613,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL…_60fbafc7.pdf",
+      "status": "downloaded",
+      "bytes": 541542,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL…_f2f8f2fb.pdf",
+      "status": "downloaded",
+      "bytes": 620127,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL…_d721c441.pdf",
+      "status": "downloaded",
+      "bytes": 586058,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL_7fab290b.pdf",
+      "status": "downloaded",
+      "bytes": 680073,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL Spanish_c56178df.pdf",
+      "status": "downloaded",
+      "bytes": 905187,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL French_d4835006.pdf",
+      "status": "downloaded",
+      "bytes": 889762,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL…_653a25f2.pdf",
+      "status": "downloaded",
+      "bytes": 500821,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 [German] HL_8ffeeb38.pdf",
+      "status": "downloaded",
+      "bytes": 917065,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL_9ef5a820.pdf",
+      "status": "downloaded",
+      "bytes": 754842,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL_e66112b7.pdf",
+      "status": "downloaded",
+      "bytes": 479226,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] HL_aaf4a0df.pdf",
+      "status": "downloaded",
+      "bytes": 669317,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL_2dae0d5a.pdf",
+      "status": "downloaded",
+      "bytes": 901830,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/May%202024%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL…_78673a8b.pdf",
+      "status": "downloaded",
+      "bytes": 572237,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL Spanish_a8bb0971.pdf",
+      "status": "downloaded",
+      "bytes": 723854,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] SL_9da2d0eb.pdf",
+      "status": "downloaded",
+      "bytes": 752453,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_markscheme_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL…_f477dbb4.pdf",
+      "status": "downloaded",
+      "bytes": 1143361,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL_0ec3342d.pdf",
+      "status": "downloaded",
+      "bytes": 721818,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL Spanish_0d1dce3d.pdf",
+      "status": "downloaded",
+      "bytes": 812445,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL…_8df2c4cb.pdf",
+      "status": "downloaded",
+      "bytes": 1425081,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL_5af90c99.pdf",
+      "status": "downloaded",
+      "bytes": 822329,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL_d7ce23a9.pdf",
+      "status": "downloaded",
+      "bytes": 722277,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL_11b497c3.pdf",
+      "status": "downloaded",
+      "bytes": 834101,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL…_ea4c3694.pdf",
+      "status": "downloaded",
+      "bytes": 1053759,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL…_1185f5e0.pdf",
+      "status": "downloaded",
+      "bytes": 1056750,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL…_23773de0.pdf",
+      "status": "downloaded",
+      "bytes": 2443970,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] SL_12e92a71.pdf",
+      "status": "downloaded",
+      "bytes": 638586,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] HL_ddb64e4d.pdf",
+      "status": "downloaded",
+      "bytes": 790663,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL_87cfb623.pdf",
+      "status": "downloaded",
+      "bytes": 773087,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL Spanish_3cf7212f.pdf",
+      "status": "downloaded",
+      "bytes": 778766,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL Spanish_ee19e2da.pdf",
+      "status": "downloaded",
+      "bytes": 674733,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL_40d10a32.pdf",
+      "status": "downloaded",
+      "bytes": 676085,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL…_26d4b66e.pdf",
+      "status": "downloaded",
+      "bytes": 904292,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_markscheme_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL…_ed4ae951.pdf",
+      "status": "downloaded",
+      "bytes": 1600419,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL…_f5831b39.pdf",
+      "status": "downloaded",
+      "bytes": 548969,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL_629ea845.pdf",
+      "status": "downloaded",
+      "bytes": 704869,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL…_4a027ef8.pdf",
+      "status": "downloaded",
+      "bytes": 1003724,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL_ff78caa0.pdf",
+      "status": "downloaded",
+      "bytes": 621248,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL markscheme_d1209646.pdf",
+      "status": "downloaded",
+      "bytes": 1200991,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL…_6002f1de.pdf",
+      "status": "downloaded",
+      "bytes": 572367,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 [German] HL_c3f9ac24.pdf",
+      "status": "downloaded",
+      "bytes": 914319,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL_f4c0ac4f.pdf",
+      "status": "downloaded",
+      "bytes": 899153,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/November%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL Spanish_baed0fc5.pdf",
+      "status": "downloaded",
+      "bytes": 903089,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20N23/Mathematics_AA_paper_1__TZ0_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics AA paper 1 TZ0 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics AA paper 1 TZ0 HL_8a15dc15.pdf",
+      "status": "downloaded",
+      "bytes": 1277123,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20M23/Math_AAHL_P3_TZA%26B.pdf",
+      "source": "ibdocs",
+      "name": "Math AAHL P3 TZA&B",
+      "dest": "data/pdfs/ibdocs/Math AAHL P3 TZA&B_77460ff6.pdf",
+      "status": "downloaded",
+      "bytes": 2131039,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20M23/Math_AAHL_P1_TZC.pdf",
+      "source": "ibdocs",
+      "name": "Math AAHL P1 TZC",
+      "dest": "data/pdfs/ibdocs/Math AAHL P1 TZC_b54db51a.pdf",
+      "status": "downloaded",
+      "bytes": 4383420,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20M23/Math_AAHL_P1_TZA%26B.pdf",
+      "source": "ibdocs",
+      "name": "Math AAHL P1 TZA&B",
+      "dest": "data/pdfs/ibdocs/Math AAHL P1 TZA&B_7e320ff0.pdf",
+      "status": "downloaded",
+      "bytes": 2980263,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20M23/Math_AAHL_P2_TZA%26B.pdf",
+      "source": "ibdocs",
+      "name": "Math AAHL P2 TZA&B",
+      "dest": "data/pdfs/ibdocs/Math AAHL P2 TZA&B_52631210.pdf",
+      "status": "downloaded",
+      "bytes": 6773854,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] HL_dff4a427.pdf",
+      "status": "downloaded",
+      "bytes": 830649,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20N23/Mathematics_AA_paper_2__TZ0_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics AA paper 2 TZ0 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics AA paper 2 TZ0 SL_279c1d22.pdf",
+      "status": "downloaded",
+      "bytes": 9955640,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20N23/Mathematics_AA_paper_1__TZ0_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics AA paper 1 TZ0 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics AA paper 1 TZ0 SL_defce28c.pdf",
+      "status": "downloaded",
+      "bytes": 11377251,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] SL_bec0c382.pdf",
+      "status": "downloaded",
+      "bytes": 820075,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL French_7aebdbfc.pdf",
+      "status": "downloaded",
+      "bytes": 880554,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL Spanish_dac2ca5f.pdf",
+      "status": "downloaded",
+      "bytes": 900031,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL French_a022147f.pdf",
+      "status": "downloaded",
+      "bytes": 869061,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL_c2c66ca7.pdf",
+      "status": "downloaded",
+      "bytes": 971338,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL Spanish_1421dce8.pdf",
+      "status": "downloaded",
+      "bytes": 888549,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL_29a2a222.pdf",
+      "status": "downloaded",
+      "bytes": 787839,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL…_05634d19.pdf",
+      "status": "downloaded",
+      "bytes": 1763061,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL…_7696d40b.pdf",
+      "status": "downloaded",
+      "bytes": 715873,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL_bb1a8b9a.pdf",
+      "status": "downloaded",
+      "bytes": 885315,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL_cf0f4a27.pdf",
+      "status": "downloaded",
+      "bytes": 873993,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL…_3b7f765c.pdf",
+      "status": "downloaded",
+      "bytes": 1252666,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL…_a2062bd0.pdf",
+      "status": "downloaded",
+      "bytes": 1612598,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] SL_c58a22e1.pdf",
+      "status": "downloaded",
+      "bytes": 719370,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] HL_924d9a4f.pdf",
+      "status": "downloaded",
+      "bytes": 1254777,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL French_d10e54ef.pdf",
+      "status": "downloaded",
+      "bytes": 1292206,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL French_f20f7177.pdf",
+      "status": "downloaded",
+      "bytes": 733790,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL Spanish_557a7e26.pdf",
+      "status": "downloaded",
+      "bytes": 1312338,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL Spanish_a8e6cc1a.pdf",
+      "status": "downloaded",
+      "bytes": 753835,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL…_660281e2.pdf",
+      "status": "downloaded",
+      "bytes": 711604,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL_380202e1.pdf",
+      "status": "downloaded",
+      "bytes": 907305,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL_63fd029a.pdf",
+      "status": "downloaded",
+      "bytes": 1433388,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL…_4e27a84f.pdf",
+      "status": "downloaded",
+      "bytes": 653071,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL_3f47dffa.pdf",
+      "status": "downloaded",
+      "bytes": 1298575,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL_db9ec320.pdf",
+      "status": "downloaded",
+      "bytes": 738230,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL…_9997196b.pdf",
+      "status": "downloaded",
+      "bytes": 1562654,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL…_82306255.pdf",
+      "status": "downloaded",
+      "bytes": 1091346,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 [German] HL_8affbd49.pdf",
+      "status": "downloaded",
+      "bytes": 910008,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20M23/Math_AASL_P2_TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AASL P2 TZA",
+      "dest": "data/pdfs/ibdocs/Math AASL P2 TZA_944d93f0.pdf",
+      "status": "downloaded",
+      "bytes": 31174742,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL French_2fd8effd.pdf",
+      "status": "downloaded",
+      "bytes": 950796,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL Spanish_5da6e700.pdf",
+      "status": "downloaded",
+      "bytes": 952674,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL…_2cacd2cc.pdf",
+      "status": "downloaded",
+      "bytes": 981269,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL_09cced1f.pdf",
+      "status": "downloaded",
+      "bytes": 956850,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL_16976231.pdf",
+      "status": "downloaded",
+      "bytes": 517025,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/May%202023%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL…_9db5741b.pdf",
+      "status": "downloaded",
+      "bytes": 1589881,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] HL_d5ca01ba.pdf",
+      "status": "downloaded",
+      "bytes": 575573,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL French_4b1e96b4.pdf",
+      "status": "downloaded",
+      "bytes": 582706,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL_3c62a641.pdf",
+      "status": "downloaded",
+      "bytes": 555169,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] SL_8d763304.pdf",
+      "status": "downloaded",
+      "bytes": 600432,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL French_204ec531.pdf",
+      "status": "downloaded",
+      "bytes": 588016,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL_359996c1.pdf",
+      "status": "downloaded",
+      "bytes": 569912,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL markscheme_b9bf332f.pdf",
+      "status": "downloaded",
+      "bytes": 1025485,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL Spanish_0f6cf4e8.pdf",
+      "status": "downloaded",
+      "bytes": 571395,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_markscheme_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL…_ece2a1bc.pdf",
+      "status": "downloaded",
+      "bytes": 1177522,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL Spanish_3f3a22ff.pdf",
+      "status": "downloaded",
+      "bytes": 547469,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] HL_a4f85530.pdf",
+      "status": "downloaded",
+      "bytes": 699260,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2023%20Examination%20Session/More%20Papers%20M23/Math_AASL_P1_TZA.pdf",
+      "source": "ibdocs",
+      "name": "Math AASL P1 TZA",
+      "dest": "data/pdfs/ibdocs/Math AASL P1 TZA_1ae9b11f.pdf",
+      "status": "downloaded",
+      "bytes": 58357545,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL_f206e659.pdf",
+      "status": "downloaded",
+      "bytes": 629545,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL markscheme_acb77d13.pdf",
+      "status": "downloaded",
+      "bytes": 1485614,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL French_3cec4333.pdf",
+      "status": "downloaded",
+      "bytes": 688270,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL Spanish_86120e17.pdf",
+      "status": "downloaded",
+      "bytes": 632985,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL_1443e76f.pdf",
+      "status": "downloaded",
+      "bytes": 673756,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL markscheme_8eaf02ca.pdf",
+      "status": "downloaded",
+      "bytes": 1239162,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL French_80b74c05.pdf",
+      "status": "downloaded",
+      "bytes": 709130,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL markscheme_bb682884.pdf",
+      "status": "downloaded",
+      "bytes": 989320,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL Spanish_7cbfc97b.pdf",
+      "status": "downloaded",
+      "bytes": 676360,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 [German] HL_c258f591.pdf",
+      "status": "downloaded",
+      "bytes": 518695,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL_4d1a1547.pdf",
+      "status": "downloaded",
+      "bytes": 466562,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_markscheme_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL…_95d94d4e.pdf",
+      "status": "downloaded",
+      "bytes": 1064120,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] SL_00506563.pdf",
+      "status": "downloaded",
+      "bytes": 737308,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/More%20Papers%20N22/Group%205%20-%20Mathematics/Mathematics%20AA/Mathematics_analysis_and_approaches_paper_1__TZ0_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ0 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ0 HL_28aafe41.pdf",
+      "status": "downloaded",
+      "bytes": 282394,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL markscheme_31c35bcb.pdf",
+      "status": "downloaded",
+      "bytes": 882044,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/More%20Papers%20N22/Group%205%20-%20Mathematics/Mathematics%20AA/Mathematics_analysis_and_approaches_paper_1__TZ0_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ0 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ0 SL_73f181f0.pdf",
+      "status": "downloaded",
+      "bytes": 410866,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL Spanish_79b9dfd2.pdf",
+      "status": "downloaded",
+      "bytes": 471567,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/November%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL French_332a283d.pdf",
+      "status": "downloaded",
+      "bytes": 507396,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/More%20Papers%20N22/Group%205%20-%20Mathematics/Mathematics%20AA/N22%20Math%20AAHL%20P3.pdf",
+      "source": "ibdocs",
+      "name": "N22 Math AAHL P3",
+      "dest": "data/pdfs/ibdocs/N22 Math AAHL P3_35803312.pdf",
+      "status": "downloaded",
+      "bytes": 89845,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/More%20Papers%20N22/Group%205%20-%20Mathematics/Mathematics%20AA/Mathematics_analysis_and_approaches_paper_2__TZ0_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ0 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ0 HL_fab4bdf7.pdf",
+      "status": "downloaded",
+      "bytes": 298971,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/More%20Papers%20N22/Group%205%20-%20Mathematics/Mathematics%20AA/Mathematics_analysis_and_approaches_paper_2__TZ0_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ0 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ0 SL_7df9905d.pdf",
+      "status": "downloaded",
+      "bytes": 366700,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL French_bf946435.pdf",
+      "status": "downloaded",
+      "bytes": 720842,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] HL_1d01b7d4.pdf",
+      "status": "downloaded",
+      "bytes": 667187,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] SL_d9bf30a3.pdf",
+      "status": "downloaded",
+      "bytes": 701736,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL French_246d903a.pdf",
+      "status": "downloaded",
+      "bytes": 699610,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL_bf94036f.pdf",
+      "status": "downloaded",
+      "bytes": 614754,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL Spanish_13eb7658.pdf",
+      "status": "downloaded",
+      "bytes": 720707,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL Spanish_0ded9253.pdf",
+      "status": "downloaded",
+      "bytes": 695719,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL…_41011150.pdf",
+      "status": "downloaded",
+      "bytes": 1594551,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL_8e52f16c.pdf",
+      "status": "downloaded",
+      "bytes": 695762,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL…_29b5f8ed.pdf",
+      "status": "downloaded",
+      "bytes": 1341202,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL_71ce21d8.pdf",
+      "status": "downloaded",
+      "bytes": 695182,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL_8723521c.pdf",
+      "status": "downloaded",
+      "bytes": 584886,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL…_1ae9d085.pdf",
+      "status": "downloaded",
+      "bytes": 1295642,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL French_f6f2045a.pdf",
+      "status": "downloaded",
+      "bytes": 683444,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] HL_134b354d.pdf",
+      "status": "downloaded",
+      "bytes": 663555,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL Spanish_a1904a03.pdf",
+      "status": "downloaded",
+      "bytes": 618252,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL Spanish_a89b391f.pdf",
+      "status": "downloaded",
+      "bytes": 683784,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL_cd650b77.pdf",
+      "status": "downloaded",
+      "bytes": 683271,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL…_f2960fd2.pdf",
+      "status": "downloaded",
+      "bytes": 1704973,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL_6a756717.pdf",
+      "status": "downloaded",
+      "bytes": 605017,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL…_534dbe8d.pdf",
+      "status": "downloaded",
+      "bytes": 1685600,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL_62308d44.pdf",
+      "status": "downloaded",
+      "bytes": 680617,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] SL_f3544319.pdf",
+      "status": "downloaded",
+      "bytes": 634376,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL…_d94431a6.pdf",
+      "status": "downloaded",
+      "bytes": 1335039,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL French_39c16083.pdf",
+      "status": "downloaded",
+      "bytes": 617472,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL_2778baf9.pdf",
+      "status": "downloaded",
+      "bytes": 615142,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 [German] HL_405ed4c6.pdf",
+      "status": "downloaded",
+      "bytes": 402017,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL French_00bce72b.pdf",
+      "status": "downloaded",
+      "bytes": 399808,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL_cfafe6b4.pdf",
+      "status": "downloaded",
+      "bytes": 465684,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL Spanish_1690b6fc.pdf",
+      "status": "downloaded",
+      "bytes": 395578,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL…_e582b240.pdf",
+      "status": "downloaded",
+      "bytes": 1311413,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL_ac12949d.pdf",
+      "status": "downloaded",
+      "bytes": 389019,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL…_c580718f.pdf",
+      "status": "downloaded",
+      "bytes": 1338165,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] HL_d1698795.pdf",
+      "status": "downloaded",
+      "bytes": 1269866,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL…_4dd103cc.pdf",
+      "status": "downloaded",
+      "bytes": 1276937,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] SL_1cdff108.pdf",
+      "status": "downloaded",
+      "bytes": 1145579,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL French_32693e33.pdf",
+      "status": "downloaded",
+      "bytes": 854662,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL_9bfa6df3.pdf",
+      "status": "downloaded",
+      "bytes": 1178306,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL Spanish_ed16f3ad.pdf",
+      "status": "downloaded",
+      "bytes": 819922,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL markscheme_d59f8782.pdf",
+      "status": "downloaded",
+      "bytes": 1542370,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2022%20Examination%20Session/May%202022%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL…_287af4e7.pdf",
+      "status": "downloaded",
+      "bytes": 1777080,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL_8890269d.pdf",
+      "status": "downloaded",
+      "bytes": 1112962,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL French_bf916bf8.pdf",
+      "status": "downloaded",
+      "bytes": 768755,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL markscheme_ef4846aa.pdf",
+      "status": "downloaded",
+      "bytes": 1027632,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL Spanish_afd004df.pdf",
+      "status": "downloaded",
+      "bytes": 723833,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL_c28ac3d3.pdf",
+      "status": "downloaded",
+      "bytes": 1171269,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] HL_3d1b797a.pdf",
+      "status": "downloaded",
+      "bytes": 1217456,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] SL_b3b8ba87.pdf",
+      "status": "downloaded",
+      "bytes": 1251000,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL French_a236bf35.pdf",
+      "status": "downloaded",
+      "bytes": 844938,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL Spanish_813a5c71.pdf",
+      "status": "downloaded",
+      "bytes": 785672,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL French_d4ee9b45.pdf",
+      "status": "downloaded",
+      "bytes": 1278484,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL markscheme_649b6a71.pdf",
+      "status": "downloaded",
+      "bytes": 1372579,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL_a38901a6.pdf",
+      "status": "downloaded",
+      "bytes": 1200126,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 [German] HL_f4806791.pdf",
+      "status": "downloaded",
+      "bytes": 464680,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL markscheme_1cfd202a.pdf",
+      "status": "downloaded",
+      "bytes": 757470,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL markscheme",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL markscheme_c5279e5e.pdf",
+      "status": "downloaded",
+      "bytes": 1014700,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL Spanish_57232ef3.pdf",
+      "status": "downloaded",
+      "bytes": 1256462,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL Spanish_f4666eb5.pdf",
+      "status": "downloaded",
+      "bytes": 429626,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL French_823cdd7f.pdf",
+      "status": "downloaded",
+      "bytes": 1328444,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] HL_14e7143f.pdf",
+      "status": "downloaded",
+      "bytes": 1327757,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 [German] SL_17503d12.pdf",
+      "status": "downloaded",
+      "bytes": 1229502,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 HL Spanish_aa733012.pdf",
+      "status": "downloaded",
+      "bytes": 1329248,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL_a4656ac4.pdf",
+      "status": "downloaded",
+      "bytes": 1144906,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL French_23f8d571.pdf",
+      "status": "downloaded",
+      "bytes": 1233526,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 SL Spanish_5304e867.pdf",
+      "status": "downloaded",
+      "bytes": 1235838,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 HL…_4a549c0f.pdf",
+      "status": "downloaded",
+      "bytes": 926652,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL_d6c26f24.pdf",
+      "status": "downloaded",
+      "bytes": 423516,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL…_768705fe.pdf",
+      "status": "downloaded",
+      "bytes": 752150,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ1 SL_21918a7b.pdf",
+      "status": "downloaded",
+      "bytes": 1149974,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL_b8234ffe.pdf",
+      "status": "downloaded",
+      "bytes": 1326339,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL…_b160bb9b.pdf",
+      "status": "downloaded",
+      "bytes": 751793,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 HL…_0a3d1c6a.pdf",
+      "status": "downloaded",
+      "bytes": 967816,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] HL_e1228028.pdf",
+      "status": "downloaded",
+      "bytes": 1189977,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/November%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL French_467559d0.pdf",
+      "status": "downloaded",
+      "bytes": 465776,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL French_6d9c8c7b.pdf",
+      "status": "downloaded",
+      "bytes": 1204552,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__%5BGerman%5D_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 [German] SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 [German] SL_b6407bf1.pdf",
+      "status": "downloaded",
+      "bytes": 1309959,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_1__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 1 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 1 TZ2 SL_8464065f.pdf",
+      "status": "downloaded",
+      "bytes": 1260298,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 HL Spanish_cca83df3.pdf",
+      "status": "downloaded",
+      "bytes": 1220616,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL French_0b7f0cec.pdf",
+      "status": "downloaded",
+      "bytes": 1227042,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__SL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 SL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 SL Spanish_60774d48.pdf",
+      "status": "downloaded",
+      "bytes": 1243743,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL…_ca7d2cae.pdf",
+      "status": "downloaded",
+      "bytes": 2421979,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL_876cb587.pdf",
+      "status": "downloaded",
+      "bytes": 1200600,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 HL…_844d65fe.pdf",
+      "status": "downloaded",
+      "bytes": 888036,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL…_e6196938.pdf",
+      "status": "downloaded",
+      "bytes": 1865089,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 HL_eb2afdc9.pdf",
+      "status": "downloaded",
+      "bytes": 1319794,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ1_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ1 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ1 SL_880c33cb.pdf",
+      "status": "downloaded",
+      "bytes": 1350775,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL_8d313b7f.pdf",
+      "status": "downloaded",
+      "bytes": 1230273,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_2__TZ2_SL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 2 TZ2 SL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 2 TZ2 SL…_0872ed10.pdf",
+      "status": "downloaded",
+      "bytes": 794630,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_French.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL French",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL French_3ec574c1.pdf",
+      "status": "downloaded",
+      "bytes": 948950,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ1_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL…_011ea75b.pdf",
+      "status": "downloaded",
+      "bytes": 1482054,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__%5BGerman%5D_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 [German] HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 [German] HL_4cb26318.pdf",
+      "status": "downloaded",
+      "bytes": 964136,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ2_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL_a5352e76.pdf",
+      "status": "downloaded",
+      "bytes": 943958,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ2_HL_markscheme.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ2 HL…",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ2 HL…_4dbb0311.pdf",
+      "status": "downloaded",
+      "bytes": 912732,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__HL_Spanish.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 HL Spanish",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 HL Spanish_fb3fe4d2.pdf",
+      "status": "downloaded",
+      "bytes": 947133,
+      "check": "pdf"
+    },
+    {
+      "url": "https://ibdocs.re/p/IB%20PAST%20PAPERS%20-%20YEAR/2021%20Examination%20Session/May%202021%20Examination%20Session/Mathematics/Mathematics_analysis_and_approaches_paper_3__TZ1_HL.pdf",
+      "source": "ibdocs",
+      "name": "Mathematics analysis and approaches paper 3 TZ1 HL",
+      "dest": "data/pdfs/ibdocs/Mathematics analysis and approaches paper 3 TZ1 HL_d8929dae.pdf",
+      "status": "downloaded",
+      "bytes": 969911,
+      "check": "pdf"
+    }
+  ]
+}

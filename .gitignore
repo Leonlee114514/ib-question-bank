@@ -18,22 +18,34 @@
 !启动IB题库.bat
 !启动IB题库.command
 
-# 4. 放行 tools/（学生版打包与启动器源码，全开源）
+# 4. 放行 tools/（学生版打包源码，全开源）
 !tools/
 !tools/**
 
-# 5. 放行两个题库目录（先目录本身，再内部全部）
+# 5. 放行四个题库目录（先目录本身，再内部全部）
 !qbank/
 !qbank/**
 !Qbankbio/
 !Qbankbio/**
+!Qbankmathaa/
+!Qbankmathaa/**
+!Qbankphysics/
+!Qbankphysics/**
 
-# 5. 在题库目录内排除非交付内容（须在第 4 步之后覆盖）
+# 6. 在题库目录内排除非交付内容（须在第 5 步之后覆盖）
 qbank/.venv/
 Qbankbio/.venv/
 qbank/data/tmp/
 Qbankbio/data/tmp/
 Qbankbio/data/v2poc/
+Qbankmathaa/data/tmp/
+Qbankmathaa/data/v2poc-math/
+Qbankphysics/data/tmp/
+Qbankmathaa/data/*.log
+Qbankmathaa/data/*.pid
+Qbankphysics/data/*.log
+Qbankphysics/data/*.pid
+Qbankmathaa/probe_coverage.py
 **/__pycache__/
 **/*.pyc
 **/.DS_Store

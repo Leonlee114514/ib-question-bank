@@ -1,0 +1,14 @@
+{
+ "files": 366,
+ "files_ok": 366,
+ "total_questions": 2896,
+ "perfect_files": 331,
+ "needs_vlm": 2847,
+ "with_graphics": 2847,
+ "by_family": {
+  "ib_maxmark": 2,
+  "ib_num": 363,
+  "null": 1
+ },
+ "crops": true
+}
