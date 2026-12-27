@@ -61,7 +61,7 @@
     cnt.textContent = String(active.size);
     if (!online) {
       add.disabled = true; add.textContent = '错题服务未连接'; add.classList.remove('on');
-      open.classList.add('offline'); open.title = '请双击 D:\\IB-Question-Bank-v1.0.0\\启动IB题库.bat 启动本地服务';
+      open.classList.add('offline'); open.title = '请双击题库根目录的 启动IB题库.bat 启动本地服务';
       return;
     }
     open.classList.remove('offline'); open.title = '打开五科统一的错题本';

@@ -62,3 +62,4 @@ Qbankmathaa/probe_coverage.py
 # 错题本运行期产物不入库
 _wrongbook/store/
 _wrongbook/exports/
+错题本导出/

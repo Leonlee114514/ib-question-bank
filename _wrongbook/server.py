@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Local-only static server + wrong-book store/exporter for the IB question bank.
 
-Run by 启动IB题库.bat. Serves only 127.0.0.1:8899. The wrong-book store is a
+Run by 启动IB题库.bat. Serves only 127.0.0.1:8931. The wrong-book store is a
 plain JSON file under _wrongbook/store, and exports are ordinary folders + ZIP
 files under 错题本导出 so a human or an external agent can inspect them.
 """
@@ -306,14 +306,21 @@ class Handler(SimpleHTTPRequestHandler):
                       ".webp":"image/webp", ".js":"application/javascript; charset=utf-8",
                       ".json":"application/json; charset=utf-8", ".md":"text/markdown; charset=utf-8", ".pdf":"application/pdf"}
     def __init__(self,*args,**kwargs): super().__init__(*args,directory=str(ROOT),**kwargs)
+    def origin_allowed(self):
+        origin = self.headers.get("Origin")
+        if origin is None: return True
+        return origin in (f"http://{HOST}:{PORT}", f"http://localhost:{PORT}")
     def end_headers(self):
-        self.send_header("Access-Control-Allow-Origin","*")
-        self.send_header("Access-Control-Allow-Headers","Content-Type")
-        self.send_header("Access-Control-Allow-Methods","GET,POST,OPTIONS")
+        self.send_header("Vary","Origin")
+        if self.origin_allowed():
+            self.send_header("Access-Control-Allow-Origin",self.headers.get("Origin") or f"http://{HOST}:{PORT}")
+            self.send_header("Access-Control-Allow-Headers","Content-Type")
+            self.send_header("Access-Control-Allow-Methods","GET,POST,OPTIONS")
         # The data is local; avoid stale HTML/JS across updates without disabling image use.
         if self.path.startswith("/api/") or self.path.endswith((".html","/")): self.send_header("Cache-Control","no-store")
         super().end_headers()
     def do_OPTIONS(self):
+        if not self.origin_allowed(): return self.send_json({"ok":False,"error":"forbidden origin"},403)
         self.send_response(204); self.end_headers()
     def send_json(self,obj,status=200):
         body=json.dumps(obj,ensure_ascii=False).encode("utf-8")
@@ -325,6 +332,9 @@ class Handler(SimpleHTTPRequestHandler):
         return json.loads(self.rfile.read(n).decode("utf-8"))
     def do_GET(self):
         path=urlparse(self.path).path
+        low=unquote(path).lower()
+        if low == "/.git" or low.startswith("/.git/") or "/.git/" in low:
+            return self.send_json({"ok":False,"error":"not found"},404)
         try:
             if path=="/api/health": return self.send_json({"ok":True,"app":"ib-wrongbook","port":PORT,"time":now_utc()})
             if path=="/api/wrongbook":
@@ -338,6 +348,7 @@ class Handler(SimpleHTTPRequestHandler):
         except Exception as exc:
             traceback.print_exc(); return self.send_json({"ok":False,"error":str(exc)},500)
     def do_POST(self):
+        if not self.origin_allowed(): return self.send_json({"ok":False,"error":"forbidden origin"},403)
         path=urlparse(self.path).path
         try:
             data=self.read_json()
