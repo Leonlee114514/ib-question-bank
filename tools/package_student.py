@@ -64,6 +64,27 @@ def make_entry(name, keep_id, out_path):
     return out_path
 
 
+def sanitize_explorer(html):
+    """Strip repo-level ../../ injections before packaging a self-contained zip.
+
+    The developer repo overlays _ui/ and _wrongbook/ onto the four explorers via
+    ../../ paths. Student packages contain only the subject folder, so those
+    links cannot resolve once unzipped and must be removed at pack time.
+    """
+    patterns = (
+        r'(?m)^[ \t]*<link\b[^>]*\bhref="\.\./\.\./[^"]*"[^>]*>[ \t]*\r?\n?',
+        r'(?s)<script\b[^>]*\bsrc="\.\./\.\./[^"]*"[^>]*>\s*</script>\s*',
+        r'(?s)<a\b[^>]*\bhref="\.\./\.\./[^"]*"[^>]*>[\s\S]*?</a>\s*',
+        r'<img\b[^>]*\bsrc="\.\./\.\./[^"]*"[^>]*>',
+        r'(?m)^[ \t]*<symbol\b[^>]*\bid="i-home"[^>]*>[\s\S]*?</symbol>[ \t]*\r?\n?',
+    )
+    for pat in patterns:
+        html = re.sub(pat, "", html)
+    if "../../" in html:
+        raise ValueError("student explorer still contains a repo-level ../../ reference")
+    return html
+
+
 def zip_one(zipname, top, subj_dir, tmp_entry, guide_path):
     out = os.path.join(DST, zipname)
     t0 = time.time()
@@ -81,7 +102,11 @@ def zip_one(zipname, top, subj_dir, tmp_entry, guide_path):
                 p = os.path.join(dp, fn)
                 rel = os.path.relpath(p, DST).replace("\\", "/")   # e.g. qbank/data/...
                 ct = zipfile.ZIP_DEFLATED if fn.lower().endswith((".html", ".json", ".csv", ".md")) else zipfile.ZIP_STORED
-                add(p, top + "/" + rel, ct)
+                if fn.lower().endswith(".html"):
+                    data = sanitize_explorer(open(p, encoding="utf-8").read()).encode("utf-8")
+                    z.writestr(top + "/" + rel, data, compress_type=ct)
+                else:
+                    add(p, top + "/" + rel, ct)
                 n += 1
                 if n % 5000 == 0:
                     print(f"  {zipname}: {n} files {time.time()-t0:.0f}s", flush=True)

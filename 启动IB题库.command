@@ -1,6 +1,6 @@
 #!/bin/bash
-# IB 题库 - macOS 本地启动
-# 纯离线网页，无需 Python、无需服务器、无需联网。
+# IB 题库 - macOS / Linux 本地启动
+# 无 Python 时直接以 file:// 打开离线题库；有 Python3 + Pillow 时顺带启动错题本服务。
 
 cd "$(dirname "$0")" || exit 1
 
@@ -12,8 +12,19 @@ if [ ! -f "index.html" ]; then
   exit 1
 fi
 
+URL="index.html"
+if command -v python3 >/dev/null 2>&1 && python3 -c 'import PIL' >/dev/null 2>&1; then
+  if curl -fsS --max-time 1 http://127.0.0.1:8931/api/health 2>/dev/null | grep -q 'ib-wrongbook'; then
+    URL="http://127.0.0.1:8931/index.html"
+  else
+    nohup python3 "_wrongbook/server.py" >/dev/null 2>&1 &
+    sleep 1
+    URL="http://127.0.0.1:8931/index.html"
+  fi
+fi
+
 echo "正在打开题库入口页..."
-open "index.html"
+open "$URL"
 
 echo "完成。浏览器里应该已经出现题库入口。"
 echo "如果没有自动打开，请手动双击同目录下的 index.html。"

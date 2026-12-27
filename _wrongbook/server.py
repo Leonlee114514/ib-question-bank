@@ -3,7 +3,7 @@
 
 Run by 启动IB题库.bat. Serves only 127.0.0.1:8931. The wrong-book store is a
 plain JSON file under _wrongbook/store, and exports are ordinary folders + ZIP
-files under 错题本导出 so a human or an external agent can inspect them.
+files under _wrongbook/exports so a human or an external agent can inspect them.
 """
 from __future__ import annotations
 from pathlib import Path
@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 STORE = HERE / "store" / "wrongbook.json"
 CATS = HERE / "catalogs"
-EXPORT_ROOT = ROOT / "错题本导出"
+EXPORT_ROOT = HERE / "exports"
 HOST, PORT = "127.0.0.1", 8931
 LOCK = threading.Lock()
 sys.path.insert(0, str(HERE))
@@ -278,7 +278,7 @@ def do_export(payload):
         for f in sorted(bundle.rglob("*")):
             if f.is_file() and f != zip_path and not f.name.endswith(".zip.tmp"):
                 zf.write(f, f.relative_to(bundle).as_posix())
-    rel_dir=f"错题本导出/{export_id}"
+    rel_dir=f"_wrongbook/exports/{export_id}"
     result={"ok":True,"exportId":export_id,"title":title,"layout":layout,"total":len(manifest_items),"bySubject":dict(by_subj),
             "withAnswer":with_answer,"missingAnswer":missing_answer,"folder":str(bundle),
             "manifest_url":"/"+quote(rel_dir+"/manifest.json",safe="/"),
