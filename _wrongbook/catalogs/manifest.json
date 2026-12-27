@@ -1,0 +1,160 @@
+{
+  "schema": "ib-qbank-catalog/v1",
+  "subjects": [
+    {
+      "id": "chem",
+      "name": "化学",
+      "nameEn": "Chemistry",
+      "color": "#3fb59a",
+      "explorer": "/qbank/IB_CHEM_EXPLORER_V2.html",
+      "total": 5689,
+      "units": [
+        {
+          "id": "structure-1",
+          "label": "Structure 1"
+        },
+        {
+          "id": "structure-2",
+          "label": "Structure 2"
+        },
+        {
+          "id": "structure-3",
+          "label": "Structure 3"
+        },
+        {
+          "id": "reactivity-1",
+          "label": "Reactivity 1"
+        },
+        {
+          "id": "reactivity-2",
+          "label": "Reactivity 2"
+        },
+        {
+          "id": "reactivity-3",
+          "label": "Reactivity 3"
+        }
+      ],
+      "missingAssets": 0
+    },
+    {
+      "id": "bio",
+      "name": "生物",
+      "nameEn": "Biology",
+      "color": "#e0a46b",
+      "explorer": "/Qbankbio/IB_BIO_EXPLORER_V2.html",
+      "total": 5599,
+      "units": [
+        {
+          "id": "a",
+          "label": "A · Unity and diversity"
+        },
+        {
+          "id": "b",
+          "label": "B · Form and function"
+        },
+        {
+          "id": "c",
+          "label": "C · Interaction and interdependence"
+        },
+        {
+          "id": "d",
+          "label": "D · Continuity and change"
+        }
+      ],
+      "missingAssets": 0
+    },
+    {
+      "id": "math",
+      "name": "数学 AA",
+      "nameEn": "Math AA",
+      "color": "#b5a5ee",
+      "explorer": "/Qbankmathaa/IB_MATHAA_EXPLORER_V2.html",
+      "total": 1510,
+      "units": [
+        {
+          "id": "topic-1",
+          "label": "Topic 1 · Number and algebra"
+        },
+        {
+          "id": "topic-2",
+          "label": "Topic 2 · Functions"
+        },
+        {
+          "id": "topic-3",
+          "label": "Topic 3 · Geometry and trigonometry"
+        },
+        {
+          "id": "topic-4",
+          "label": "Topic 4 · Statistics and probability"
+        },
+        {
+          "id": "topic-5",
+          "label": "Topic 5 · Calculus"
+        }
+      ],
+      "missingAssets": 0
+    },
+    {
+      "id": "phys",
+      "name": "物理",
+      "nameEn": "Physics",
+      "color": "#82c7eb",
+      "explorer": "/Qbankphysics/IB_PHYSICS_EXPLORER_V2.html",
+      "total": 5413,
+      "units": [
+        {
+          "id": "a",
+          "label": "A · Space, time and motion"
+        },
+        {
+          "id": "b",
+          "label": "B · The particulate nature of matter"
+        },
+        {
+          "id": "c",
+          "label": "C · Wave behaviour"
+        },
+        {
+          "id": "d",
+          "label": "D · Fields"
+        },
+        {
+          "id": "e",
+          "label": "E · Nuclear and quantum physics"
+        }
+      ],
+      "missingAssets": 0
+    },
+    {
+      "id": "bm",
+      "name": "商管 SL",
+      "nameEn": "Business Management SL",
+      "color": "#f3a1b9",
+      "explorer": "/Qbankbm/IB_BM_EXPLORER_V2.html",
+      "total": 403,
+      "units": [
+        {
+          "id": "1",
+          "label": "Unit 1 · Introduction to business management / 商务管理导论"
+        },
+        {
+          "id": "2",
+          "label": "Unit 2 · Human resource management / 人力资源管理"
+        },
+        {
+          "id": "3",
+          "label": "Unit 3 · Finance and accounts / 财务与会计"
+        },
+        {
+          "id": "4",
+          "label": "Unit 4 · Marketing / 市场营销"
+        },
+        {
+          "id": "5",
+          "label": "Unit 5 · Operations management / 运营管理"
+        }
+      ],
+      "missingAssets": 0
+    }
+  ]
+}

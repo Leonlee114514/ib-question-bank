@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="paper">
+<html lang="zh-CN" data-theme="paper" data-qb="chem">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -54,7 +54,7 @@ input,textarea{caret-color:var(--accent)}
 .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
 
 /* ── shell ───────────────────────────────────────────────────────────── */
-.app{height:100dvh;display:grid;grid-template-rows:58px 1fr;grid-template-columns:266px minmax(340px,1fr) minmax(370px,.92fr)}
+.app{height:100dvh;display:grid;grid-template-rows:58px 1fr;grid-template-columns:266px minmax(280px,24%) minmax(0,1fr)}
 .top{grid-column:1/-1;display:flex;align-items:center;gap:22px;padding:0 20px;border-bottom:1px solid var(--rule);background:var(--paper-2);z-index:20}
 .brand{display:flex;align-items:baseline;gap:11px;white-space:nowrap}
 .brand h1{font-family:var(--read);font-size:19px;font-weight:600;letter-spacing:-.012em;margin:0}
@@ -67,6 +67,8 @@ input,textarea{caret-color:var(--accent)}
 .topmeta{display:flex;align-items:center;gap:16px;color:var(--ink-2);font-size:12px;white-space:nowrap}
 .topmeta b{color:var(--ink);font-weight:600}
 .iconbtn{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:7px;color:var(--ink-2);background:var(--paper-2)}
+.home-btn{width:auto;padding:0 11px;grid-auto-flow:column;gap:6px;font-size:12.5px;font-weight:600;color:var(--accent);text-decoration:none;white-space:nowrap}
+.home-btn:hover{border-color:var(--accent);color:var(--accent-2)}
 .iconbtn:hover{background:var(--paper-3);color:var(--ink);border-color:var(--ink-3)}
 
 /* ── left rail ───────────────────────────────────────────────────────── */
@@ -280,6 +282,8 @@ details.vol pre{white-space:pre-wrap;word-break:break-word;max-height:300px;over
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
+  <link rel="stylesheet" href="../../_ui/compact-dual.css">
+  <link rel="stylesheet" href="../../_ui/level-done.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -297,10 +301,12 @@ details.vol pre{white-space:pre-wrap;word-break:break-word;max-height:300px;over
 <symbol id="i-key" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M8 14h8"/></symbol>
 <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 9v5M12 17h.01"/></symbol>
 <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 4h16v11h-5l-3 3-3-3H4Z"/><path d="M4 15h4l1 2h6l1-2h4"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1Z"/></symbol>
 </defs></svg>
 
 <div class="app">
   <header class="top">
+    <a class="iconbtn home-btn" href="../../index.html" aria-label="返回五科主界面" title="返回五科主界面"><svg><use href="#i-home"/></svg><span>五科主页</span></a>
     <button class="iconbtn menu-btn" id="menuBtn" aria-label="打开筛选栏"><svg><use href="#i-menu"/></svg></button>
     <div class="brand"><h1>IB 化学题库</h1></div>
     <nav class="tabs" role="tablist" aria-label="视图">
@@ -358,8 +364,8 @@ details.vol pre{white-space:pre-wrap;word-break:break-word;max-height:300px;over
   </section>
 
   <section class="page hidden" id="pageTax" aria-label="考纲词表">
-    <h2>2025 考纲词表</h2>
-    <p class="lead">从官方 <em>Chemistry guide · First assessment 2025</em> 抽出的受控知识点标签。点编码即可回到题目浏览并按该知识点筛选。</p>
+    <h2>章节目录 · Cambridge Coursebook</h2>
+    <p class="lead">按 <em>Chemistry for the IB Diploma Coursebook（剑桥版）</em>目录编排：Unit → 第 1–22 章 → X.Y 小节（如 19.1、19.12）。点任意一章或小节即可回到题目浏览并按该部分内容筛选；小节下方灰色字为大纲对应编码。</p>
     <input class="taxfilter" id="taxFilter" type="search" placeholder="筛选编码或标题…" autocomplete="off" aria-label="筛选考纲词表">
     <table class="taxtable"><thead><tr><th style="width:132px">编码</th><th>标题 / 界定</th><th style="width:80px;text-align:right">题目数</th></tr></thead><tbody id="taxBody"></tbody></table>
   </section>
@@ -440,7 +446,9 @@ function applyFilters(resetScroll){
     const r=R[i];
     if(terms.length){const b=BLOBS[i];let ok=true;for(const t of terms){if(!b.includes(t)){ok=false;break;}}if(!ok)continue;}
     if(cq){
-      const hit=[r[C.t1],r[C.t2],r[C.t3],r[C.rrcode]].some(x=>String(x||"").toLowerCase().includes(cq));
+      // cq 为剑桥目录编码（如 "19.1"）或旧大纲编码：经 CAMIDX 展开后精确/前缀匹配 top-1/2/3
+      const codes=(CAMIDX[cq]||[cq]).map(k=>k.toLowerCase());
+      const hit=[r[C.t1],r[C.t2],r[C.t3],r[C.rrcode]].some(x=>{const c=String(x||"").toLowerCase();return codes.some(k=>c===k||c.startsWith(k+"."));});
       if(!hit) continue;
     }
     let ok=true;
@@ -552,10 +560,10 @@ function renderDetail(ri){
   let h="";
   h+='<button class="iconbtn dclose" id="dClose" aria-label="关闭详情">'+ico("x")+'</button>';
   h+='<div class="dhead"><div class="dn">'+esc(r[C.qnum]||"—")+'</div><div class="dt"><div class="id">'+esc(r[C.id])+' · '+esc(r[C.src]||"")+'</div><div class="src" title="'+esc(r[C.file])+'">'+esc(r[C.file])+(r[C.page]?" · 第 "+esc(r[C.page])+" 页":"")+'</div></div></div>';
-  h+='<div class="sec"><h2>题目位图<span class="rule"></span></h2>'
+  h+='<div class="sec sec-question"><h2>题目位图<span class="rule"></span></h2>'
     +'<div class="imgwrap"><img class="qimg" data-img="q" alt="题目裁图" src="'+esc(qimg)+'">'
     +'<div class="imgstate" id="imgStateQ">'+ico("layers")+' 加载位图中…</div></div>'    +'</div>';
-  h+='<div class="sec"><h2>答案<span class="rule"></span></h2>';
+  h+='<div class="sec sec-answer"><h2>答案<span class="rule"></span></h2>';
   if(mcq && r[C.dans]){
     /* MCQ keeps one reveal-on-click letter answer; no option list, no grading */
     h+='<div class="answer'+(state.revealed?" open":"")+'" id="answerBox"><div class="answer-top"><span class="answer-lab">标准答案 · 选择题字母</span><button class="reveal" id="revealBtn">'+ico("eye")+'<span>'+(state.revealed?"隐藏答案":"揭示答案")+'</span></button></div><div class="answer-body"><div class="mcq-letter">'+esc(r[C.dans])+'</div></div></div>';
@@ -582,7 +590,7 @@ function renderDetail(ri){
   h+=doneBar+'</div>';
 
   /* metadata */
-  h+='<div class="sec"><h2>题型与元数据<span class="rule"></span></h2><div class="kv">'
+  h+='<div class="sec sec-meta"><h2>题型与元数据<span class="rule"></span></h2><div class="kv">'
     +kv("题型",pretty("form",r[C.form]))+kv("认知层",pretty("cognitive",r[C.cog]))
     +kv("试卷",pretty("paper",r[C.paper])||"未标注")+kv("层次",r[C.level]||"—")
     +kv("考季",r[C.sess]||"—")+kv("来源",r[C.src]||"—")
@@ -590,7 +598,7 @@ function renderDetail(ri){
     +'</div></div>';
 
   /* topics */
-  h+='<div class="sec"><h2>知识点匹配<span class="rule"></span></h2>';
+  h+='<div class="sec sec-topics"><h2>知识点匹配<span class="rule"></span></h2>';
   const tc=[[C.t1,C.t1s],[C.t2,C.t2s],[C.t3,C.t3s]];
   for(const [ci,si] of tc){
     const code=String(r[ci]||""); if(!code)continue;
@@ -606,7 +614,7 @@ function renderDetail(ri){
   h+='</div>';
 
   /* sources */
-  h+='<div class="sec"><h2>溯源<span class="rule"></span></h2><div class="srclinks">';
+  h+='<div class="sec sec-sources"><h2>溯源<span class="rule"></span></h2><div class="srclinks">';
   if(r[C.pdf]) h+='<a class="srclink" href="'+esc(encodeURI(r[C.pdf]))+'" target="_blank" rel="noopener">'+ico("book")+'<span>本地 PDF · '+esc(r[C.pdf])+'</span></a>';
   if(r[C.url]) h+='<a class="srclink" href="'+esc(r[C.url])+'" target="_blank" rel="noopener noreferrer">'+ico("ext")+'<span>'+esc(r[C.url])+'</span></a>';
   if(qimg) h+='<a class="srclink" href="'+esc(qimg)+'" target="_blank" rel="noopener">'+ico("layers")+'<span>题目裁图 · '+esc(qimg)+'</span></a>';
@@ -675,22 +683,64 @@ function filterByCode(code){
   toast("已跳到 "+code+" 的题目（共 "+state.view.length+" 道）");
 }
 
-/* ── taxonomy view ──────────────────────────────────────────────────── */
+/* ── taxonomy view: Cambridge coursebook 目录（Unit → 第 1–22 章 → X.Y 小节） ── */
+const CAM=[
+ ["Unit 1 · The nature of matter",[
+  ["1","The particulate nature of matter",[["1.1","Elements, compounds and mixtures",["Structure 1.1.1"]],["1.2","Kinetic molecular theory",["Structure 1.1.2"]],["1.3","Temperature and kinetic energy",["Structure 1.1.3"]],["1.4","Changes of state",["Structure 1.1.2"]]]],
+  ["2","The nuclear atom",[["2.1","The structure of atoms",["Structure 1.2.1"]],["2.2","Isotopes",["Structure 1.2.2","Structure 1.2.3"]]]],
+  ["3","Electron configurations",[["3.1","The electromagnetic spectrum",["Structure 1.3.1"]],["3.2","The hydrogen atom spectrum",["Structure 1.3.2","Structure 1.3.6"]],["3.3","Electron configurations",["Structure 1.3.3"]],["3.4","Putting electrons into orbitals",["Structure 1.3.4","Structure 1.3.5"]],["3.5","Ionisation energy",["Structure 1.3.7"]]]],
+  ["4","Counting particles by mass: The mole",[["4.1","Relative masses",["Structure 1.4.2"]],["4.2","Moles",["Structure 1.4.1"]],["4.3","The mass of a molecule",["Structure 1.4.3"]],["4.4","Empirical and molecular formulas",["Structure 1.4.4"]],["4.5","Solutions",["Structure 1.4.5"]],["4.6","Avogadro's law",["Structure 1.4.6"]]]],
+  ["5","Ideal gases",[["5.1","Real gases and ideal gases",["Structure 1.5.1","Structure 1.5.2"]],["5.2","Macroscopic properties of ideal gases",["Structure 1.5.4"]],["5.3","Calculations involving ideal gases",["Structure 1.5.3","Structure 1.5.4"]]]]]],
+ ["Unit 2 · Bonding and structure",[
+  ["6","The ionic model",[["6.1","Ionic and covalent bonding",["Structure 2.1.1","Structure 2.1.2"]],["6.2","Formation of ions",["Structure 2.1.1"]],["6.3","The formation of ionic compounds",["Structure 2.1.2"]],["6.4","Ionic bonding and the structure of ionic compounds",["Structure 2.1.3"]],["6.5","Physical properties of ionic compounds",["Structure 2.1.3"]],["6.6","Lattice enthalpy and strength of ionic bonding",["Reactivity 1.2.5"]]]],
+  ["7","The covalent model",[["7.1","Covalent bonds",["Structure 2.2.1","Structure 2.2.3"]],["7.2","Shapes of molecules: VSEPR theory",["Structure 2.2.4"]],["7.3","Lone pairs and bond angles",["Structure 2.2.4"]],["7.4","Multiple bonds and bond angles",["Structure 2.2.2"]],["7.5","Polarity",["Structure 2.2.5","Structure 2.2.6"]],["7.6","Pauling electronegativities",["Structure 2.2.5"]],["7.7","Intermolecular forces",["Structure 2.2.8"]],["7.8","Melting points and boiling points",["Structure 2.2.9"]],["7.9","Solubility",["Structure 2.2.9"]],["7.10","Covalent network structures",["Structure 2.2.7"]],["7.11","The expanded octet",["Structure 2.2.4"]],["7.12","Formal charge",["Structure 2.2.1"]],["7.13","Shapes of molecules and ions with an expanded octet",["Structure 2.2.4"]],["7.14","Hybridisation",["Structure 2.2.2"]],["7.15","Sigma and pi bonds",["Structure 2.2.2"]],["7.16","Resonance and delocalisation",["Structure 2.2.7"]]]],
+  ["8","The metallic model",[["8.1","Classifying elements as metals",["Structure 3.1.4","Structure 3.1.5"]],["8.2","Metallic bonding",["Structure 2.3.1"]],["8.3","Properties of metals and their uses",["Structure 2.3.2"]],["8.4","Transition metals",["Structure 2.3.3","Structure 3.1.8","Structure 3.1.9"]]]],
+  ["9","From models to materials",[["9.1","Bonding and electronegativity",["Structure 2.4.1","Structure 2.4.2"]],["9.2","Alloys",["Structure 2.4.3"]],["9.3","Polymers",["Structure 2.4.4","Structure 2.4.5"]],["9.4","Condensation polymerisation",["Structure 2.4.6"]]]]]],
+ ["Unit 3 · Classification of matter",[
+  ["10","The periodic table",[["10.1","The periodic table",["Structure 3.1.1","Structure 3.1.2"]],["10.2","Periodicity",["Structure 3.1.3"]],["10.3","The chemistry of Group 1 and Group 17",["Structure 3.1.4"]],["10.4","Oxides",["Structure 3.1.5"]],["10.5","Oxidation state",["Structure 3.1.6"]],["10.6","Exceptions to the general increase in first ionisation energy across a period",["Structure 3.1.7"]],["10.7","The transition elements (d-block)",["Structure 3.1.8","Structure 3.1.9"]]]],
+  ["11","Classification of organic compounds",[["11.1","The structures of organic molecules",["Structure 3.2.1"]],["11.2","Homologous series and functional groups",["Structure 3.2.2","Structure 3.2.3","Structure 3.2.4"]],["11.3","Naming organic molecules",["Structure 3.2.5"]],["11.4","Isomers",["Structure 3.2.6","Structure 3.2.7"]],["11.5","Spectroscopic identification of organic compounds",["Structure 3.2.8","Structure 3.2.9"]]]]]],
+ ["Unit 4 · What drives chemical reactions",[
+  ["12","Measuring enthalpy changes",[["12.1","Heat and temperature",["Reactivity 1.1.1"]],["12.2","Exothermic and endothermic reactions",["Reactivity 1.1.2","Reactivity 1.1.3"]],["12.3","Enthalpy changes and standard conditions",["Reactivity 1.1.4"]],["12.4","Measuring enthalpy changes",["Reactivity 1.1.1","Reactivity 1.1.4"]]]],
+  ["13","Energy cycles in reactions",[["13.1","Bond enthalpies",["Reactivity 1.2.1"]],["13.2","Hess's law",["Reactivity 1.2.2"]],["13.3","Standard enthalpy change of combustion data",["Reactivity 1.2.3","Reactivity 1.2.4"]],["13.4","Standard enthalpy change of formation",["Reactivity 1.2.3"]],["13.5","Energy cycles for ionic compounds",["Reactivity 1.2.5"]]]],
+  ["14","Energy from fuels",[["14.1","Combustion reactions",["Reactivity 1.3.1","Reactivity 1.3.2"]],["14.2","Fuels",["Reactivity 1.3.3"]],["14.3","Renewable and non-renewable energy sources",["Reactivity 1.3.3","Reactivity 1.3.4"]],["14.4","Fuel cells",["Reactivity 1.3.5"]]]],
+  ["15","Entropy and spontaneity",[["15.1","Entropy",["Reactivity 1.4.1"]],["15.2","Spontaneous reactions",["Reactivity 1.4.2","Reactivity 1.4.3"]],["15.3","Gibbs energy and equilibrium",["Reactivity 1.4.4"]]]]]],
+ ["Unit 5 · How much, how fast, how far?",[
+  ["16","How much? The amount of chemical change",[["16.1","The meaning of chemical equations",["Reactivity 2.1.1"]],["16.2","Yield and atom economy of chemical reactions",["Reactivity 2.1.4","Reactivity 2.1.5"]],["16.3","Titrations",["Reactivity 2.1.2","Reactivity 2.1.3"]]]],
+  ["17","How fast? The rate of chemical change",[["17.1","What is 'rate' of reaction?",["Reactivity 2.2.1"]],["17.2","Experiments to measure the rate of reaction",["Reactivity 2.2.1"]],["17.3","Collision theory",["Reactivity 2.2.2"]],["17.4","Factors affecting reaction rate",["Reactivity 2.2.3","Reactivity 2.2.5"]],["17.5","The rate equation",["Reactivity 2.2.9"]],["17.6","Mechanisms of reactions",["Reactivity 2.2.6","Reactivity 2.2.8"]],["17.7","Variation of the rate constant with temperature",["Reactivity 2.2.4","Reactivity 2.2.7"]]]],
+  ["18","How far? The extent of chemical change",[["18.1","Reversible reactions and equilibrium",["Reactivity 2.3.1"]],["18.2","The position of equilibrium",["Reactivity 2.3.4"]],["18.3","Equilibrium constants",["Reactivity 2.3.2","Reactivity 2.3.3"]],["18.4","Calculations involving equilibrium constants",["Reactivity 2.3.5","Reactivity 2.3.6"]],["18.5","Relationship between equilibrium constants and Gibbs energy",["Reactivity 2.3.7"]]]]]],
+ ["Unit 6 · Mechanisms of chemical change",[
+  ["19","Proton transfer reactions",[["19.1","Acids, bases and salts",["Reactivity 3.1.7"]],["19.2","Reactions of acids",["Reactivity 3.1.7"]],["19.3","Brønsted–Lowry acids and bases",["Reactivity 3.1.1","Reactivity 3.1.3"]],["19.4","pH",["Reactivity 3.1.4"]],["19.5","Strong and weak acids and bases",["Reactivity 3.1.6"]],["19.6","The dissociation of water",["Reactivity 3.1.5"]],["19.7","Calculating pH values",["Reactivity 3.1.4","Reactivity 3.1.5"]],["19.8","Acid–base titrations",["Reactivity 3.1.8"]],["19.9","pOH",["Reactivity 3.1.9"]],["19.10","Ionisation constants for acids and bases",["Reactivity 3.1.6"]],["19.11","The base ionisation constant, Kb",["Reactivity 3.1.9"]],["19.12","The strength of an acid and its conjugate base",["Reactivity 3.1.2"]],["19.13","The pH of salt solutions",["Reactivity 3.1.8"]],["19.14","More pH curves",["Reactivity 3.1.8"]],["19.15","Buffer solutions",["Reactivity 3.1.8"]]]],
+  ["20","Electron transfer reactions",[["20.1","Redox reactions",["Reactivity 3.2.1"]],["20.2","Redox equations",["Reactivity 3.2.2"]],["20.3","Arranging metals in order of reactivity",["Reactivity 3.2.3","Reactivity 3.2.4"]],["20.4","Electrochemical cells",["Reactivity 3.2.5","Reactivity 3.2.6"]],["20.5","Rechargeable batteries",["Reactivity 3.2.7"]],["20.6","Electrolysis",["Reactivity 3.2.8"]],["20.7","Redox reactions in organic chemistry",["Reactivity 3.2.9"]],["20.8","Reduction reactions",["Reactivity 3.2.9"]],["20.9","Standard electrode potentials",["Reactivity 3.2.5","Reactivity 3.2.6"]],["20.10","Electrolysis of aqueous solutions",["Reactivity 3.2.8"]]]],
+  ["21","Electron sharing reactions",[["21.1","Radicals",["Reactivity 3.3.1","Reactivity 3.3.2"]],["21.2","The radical substitution mechanism",["Reactivity 3.3.3"]]]],
+  ["22","Electron-pair sharing reactions",[["22.1","Nucleophilic substitution reactions",["Reactivity 3.4.1","Reactivity 3.4.2","Reactivity 3.4.9"]],["22.2","Addition reactions",["Reactivity 3.4.5"]],["22.3","Lewis acids and bases",["Reactivity 3.4.6","Reactivity 3.4.7","Reactivity 3.4.8"]],["22.4","Nucleophilic substitution mechanisms",["Reactivity 3.4.2","Reactivity 3.4.3"]],["22.5","Electrophilic addition reactions of alkenes",["Reactivity 3.4.4","Reactivity 3.4.5"]],["22.6","Electrophilic substitution reactions",["Reactivity 3.4.4"]]]]]]];
+const CAMIDX={};
+for(const [unit,chs] of CAM) for(const [no,title,subs] of chs){
+  // 章级映射 = 小节映射 + 相关大纲章节级编码（如 "Structure 1.3"），保证只预测到章的题目也能被章行筛出
+  const bases=[...new Set(subs.flatMap(s=>s[2]).map(k=>k.split(".").slice(0,2).join(".")))];
+  CAMIDX[no]=bases.concat(subs.flatMap(s=>s[2]));
+  for(const [sn,st,ib] of subs) CAMIDX[sn]=ib;
+}
+const CAMSET={}; for(const k in CAMIDX) CAMSET[k]=new Set(CAMIDX[k].map(x=>x.toLowerCase()));
 const taxCounts={};
 for(const r of R) for(const i of [C.t1,C.t2,C.t3]){const c=String(r[i]||"");if(c)taxCounts[c]=(taxCounts[c]||0)+1;}
 function renderTax(){
   const f=$("#taxFilter").value.trim().toLowerCase();
-  const rows=Object.keys(TAX).sort((a,b)=>{
-    const pa=a.split(" ").map(Number),pb=b.split(" ").map(Number);
-    return pa[0]&&0 || (a<b?-1:1);
-  }).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
+  // 题目数按题目去重：该题 top-1/2/3 中任一大纲编码落入本剑桥小节/章即计 1
+  const cnt=code=>{const s=CAMSET[code];if(!s)return taxCounts[code]||0;let n=0;for(const r of R){if([r[C.t1],r[C.t2],r[C.t3]].some(x=>s.has(String(x||"").toLowerCase())))n++;}return n;};
+  const match=(code,title)=>!f||(code+" "+title).toLowerCase().includes(f);
   let h="";
-  for(const code of rows){
-    const t=TAX[code];
-    if(f && !(code+" "+t.title+" "+t.desc).toLowerCase().includes(f)) continue;
-    h+='<tr class="taxrow" data-code="'+esc(code)+'"><td class="code">'+esc(code)+'</td><td><div style="font-weight:600">'+esc(t.title)+'</div><div style="color:var(--ink-3);font-size:12px;line-height:1.55">'+esc(t.desc)+'</div></td><td class="cnt">'+(taxCounts[code]||0)+'</td></tr>';
+  for(const [unit,chs] of CAM){
+    let uh="";
+    for(const [no,title,subs] of chs){
+      const rows=subs.filter(s=>match(s[0],s[1]));
+      if(!rows.length) continue;
+      uh+='<tr class="taxrow" data-code="'+esc(no)+'"><td class="code" style="font-weight:700;color:var(--accent)">'+esc(no)+'</td><td><div style="font-weight:700">'+esc(title)+'</div></td><td class="cnt">'+cnt(no)+'</td></tr>';
+      for(const [sn,st,ib] of rows)
+        uh+='<tr class="taxrow" data-code="'+esc(sn)+'"><td class="code" style="padding-left:18px">'+esc(sn)+'</td><td><div style="font-weight:600">'+esc(st)+'</div><div style="color:var(--ink-3);font-size:11px;line-height:1.5;font-family:var(--mono)">'+esc(ib.join(" · "))+'</div></td><td class="cnt">'+cnt(sn)+'</td></tr>';
+    }
+    if(uh) h+='<tr><td colspan="3" style="padding:16px 0 6px;font-size:12px;font-weight:700;letter-spacing:.09em;color:var(--accent)">'+esc(unit)+'</td></tr>'+uh;
   }
-  $("#taxBody").innerHTML=h||'<tr><td colspan="3" style="color:var(--ink-3);padding:24px">没有匹配的知识点。</td></tr>';
+  $("#taxBody").innerHTML=h||'<tr><td colspan="3" style="color:var(--ink-3);padding:24px">没有匹配的章节。</td></tr>';
   $("#taxBody").querySelectorAll("tr[data-code]").forEach(tr=>tr.addEventListener("click",()=>filterByCode(tr.dataset.code)));
 }
 
@@ -808,5 +858,7 @@ switchView("browse");
 applyFilters();
 if(state.view.length) selectPos(0,false);
 </script>
+<script src="../../_wrongbook/assets/wb-bridge.js" data-subject="chem"></script>
+<script src="../../_ui/level-switch.js" data-subject="chem"></script>
 </body>
 </html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>错题本 · 五科复习与 PDF 交接包</title>
+<meta name="description" content="五科统一错题本：按单元或跨单元查看错题，勾选后导出题目、对应答案、清单与可拼卷的 PDF 交接包。">
+<link rel="stylesheet" href="assets/wrongbook.css">
+</head>
+<body>
+<header class="wb-top">
+  <a class="brand" href="/index.html" title="返回五科题库总入口">
+    <span class="brand-mark">错</span>
+    <span><strong>错题本</strong><small>FIVE SUBJECTS · REVIEW DESK</small></span>
+  </a>
+  <div class="top-stats">
+    <div class="top-stat"><b id="topTotal">0</b><span>错题总数</span></div>
+    <div class="top-stat"><b id="topVisible" class="teal">0</b><span>当前筛选</span></div>
+    <div class="top-stat"><b id="topPicked" class="gold">0</b><span>已选导出</span></div>
+  </div>
+  <div class="top-spacer"></div>
+  <div class="top-actions">
+    <a class="btn ghost" href="/index.html"><span class="ico"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></span>题库总入口</a>
+    <button type="button" class="btn iconbtn" id="refreshBtn" title="刷新错题数据" aria-label="刷新错题数据"><span class="ico"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 5v6h-6"/></svg></span></button>
+    <button type="button" class="btn iconbtn" id="themeBtn" title="切换浅色 / 深色主题" aria-label="切换主题"><span class="ico"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></span></button>
+  </div>
+</header>
+
+<div class="wb-layout">
+  <aside class="wb-side">
+    <div class="side-head">
+      <span class="eyebrow">WRONG BOOK · 查看范围</span>
+      <h2>按科目与单元看错题</h2>
+      <p>勾选一个单元查看本单元；同时勾选多个即跨单元查看。全选所有单元可看五科全部错题。</p>
+    </div>
+    <div class="range-actions">
+      <button type="button" class="btn" id="selectAllUnits"><span class="ico"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>全选所有单元</button>
+      <button type="button" class="btn ghost" id="clearUnits">清空范围</button>
+    </div>
+    <div class="side-tree" id="subjectTree" aria-label="科目与单元范围"></div>
+    <div class="wb-side-note"><strong>如何收录错题？</strong>进入任意一科题库，点开一道题，再点右下角 <code>＋ 收录本题为错题</code>。系统会自动记录题目 ID，导出时再去收集题图与对应答案图。</div>
+  </aside>
+
+  <main class="wb-main">
+    <div class="wb-hero">
+      <div>
+        <span class="eyebrow">REVIEW · EXPORT · MASTER</span>
+        <h1>把错题，整理成下一次的得分点。</h1>
+        <p>这里集中收纳五科做错的题。可按单元查看、跨单元组合；勾选想重做的错题，一键收集题图、对应答案、评分标准页与清单，交给外部 Agent 或内置渲染器拼成 PDF。</p>
+      </div>
+      <div class="hero-seal" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M11 9h21a5 5 0 0 1 5 5v25H16a5 5 0 0 1-5-5z"/><path d="M11 34a5 5 0 0 1 5-5h21M18 17h12M18 23h9"/><circle cx="37" cy="13" r="7" fill="var(--goldSoft)" stroke="var(--gold)"/><path d="m34 13 2 2 4-4" stroke="var(--gold)"/></svg></div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><div><small>错题总数</small><b id="statTotal">0</b></div><div class="stat-ico"><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h14v16l-7-4-7 4z"/></svg></span></div></div>
+      <div class="stat-card teal"><div><small>当前范围</small><b id="statVisible">0</b></div><div class="stat-ico"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18.5" cy="18" r="2.5"/></svg></span></div></div>
+      <div class="stat-card gold"><div><small>已选导出</small><b id="statPicked">0</b></div><div class="stat-ico"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14"/></svg></span></div></div>
+      <div class="stat-card"><div><small>有逐题答案</small><b id="statAnswer">0</b></div><div class="stat-ico"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 7.7 8 9 4.5-1.3 8-4 8-9V6z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></span></div></div>
+    </div>
+
+    <div id="apiError" class="w-api-error" hidden></div>
+
+    <div class="wb-tools">
+      <div class="wb-search">
+        <span class="search-ico"><svg viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.4"/><path d="m15.5 15.5 5.6 5.6"/></svg></span>
+        <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="在当前范围搜索题干、年份、题号或单元…" aria-label="搜索错题">
+        <kbd>/</kbd>
+      </div>
+      <label class="wb-check-label"><input type="checkbox" id="onlyPicked"> 只看已勾选导出的题</label>
+    </div>
+
+    <div class="selection-bar">
+      <div class="sel-summary"><span class="strong">导出选择</span>　已勾选 <b id="pickedCount">0</b> 题，当前显示 <span id="visibleInline">0</span> 题</div>
+      <button type="button" class="btn" id="pickVisibleBtn">全选当前范围</button>
+      <button type="button" class="btn" id="pickAllBtn">全选所有错题</button>
+      <button type="button" class="btn ghost" id="clearPickedBtn">取消全部选择</button>
+      <button type="button" class="btn gold big" id="openExportBtn" disabled><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14"/></svg></span>导出 PDF 交接包 <span id="exportBtnCount"></span></button>
+    </div>
+
+    <div id="wrongList"><div class="w-loading">正在读取错题本…</div></div>
+  </main>
+</div>
+
+<!-- Preview modal -->
+<div class="modal" id="previewModal" hidden role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+  <div class="modal-box">
+    <div class="modal-head"><div><h2 id="previewTitle">错题预览</h2><p id="previewSubtitle"></p></div><button type="button" class="modal-close" data-close="previewModal" aria-label="关闭预览">×</button></div>
+    <div class="modal-body" id="previewBody"></div>
+    <div class="modal-foot"><button type="button" class="btn" data-close="previewModal">关闭预览</button><button type="button" class="btn primary" id="previewToPick">加入 / 移出导出选择</button></div>
+  </div>
+</div>
+
+<!-- Export modal -->
+<div class="modal" id="exportModal" hidden role="dialog" aria-modal="true" aria-labelledby="exportTitle">
+  <div class="modal-box narrow">
+    <div class="modal-head"><div><h2 id="exportTitle">导出 PDF 交接包</h2><p>题目、答案图片、顺序清单一起打包；可让外部 Agent 拼卷，也可直接生成 PDF。</p></div><button type="button" class="modal-close" data-close="exportModal" aria-label="关闭导出窗口">×</button></div>
+    <div class="modal-body" id="exportBody"></div>
+    <div class="modal-foot" id="exportFoot"></div>
+  </div>
+</div>
+<div id="wbToast" role="status" aria-live="polite"></div>
+
+<script src="assets/wrongbook.js"></script>
+</body>
+</html>

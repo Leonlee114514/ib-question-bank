@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IB 商管 SL 题库 · Business Management Explorer</title>
+<meta name="description" content="IB Business Management SL 历年真题分主题题库，按 2022 牛津教材目录整理，支持整章、小节和跨章节范围选择。">
+<link rel="stylesheet" href="assets/explorer.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="iconbtn home-btn" href="../index.html" aria-label="返回五科主界面" title="返回五科主界面"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1Z"/></svg><span>五科主页</span></a>
+  <div class="brand">
+    <div class="brand-mark">BM</div>
+    <div><h1>IB 商管 SL 题库</h1><p>Business Management · Standard Level</p></div>
+  </div>
+  <nav class="viewtabs" aria-label="主视图">
+    <button type="button" class="viewtab active" data-view="browser">题库浏览</button>
+    <button type="button" class="viewtab" data-view="library">整卷资料库 <span class="count-badge" id="libTotal">185</span></button>
+  </nav>
+  <div class="top-spacer"></div>
+  <div class="top-actions">
+    <div class="top-stat"><strong id="topTotal">403</strong><small id="topSub">76 套卷 · 2010–2025</small></div>
+    <button type="button" class="iconbtn" id="themeBtn" aria-label="切换浅色 / 深色主题" title="切换主题 (T)"></button>
+  </div>
+</header>
+
+<section class="workspace" id="browserView">
+  <aside class="sidebar" aria-label="教材目录筛选">
+    <div class="side-head">
+      <span class="eyebrow">OXFORD 2022 · SL</span>
+      <h2>按教材目录筛选</h2>
+      <p>选整章、单节，或设定一个小节范围。题组会随勾选实时更新。</p>
+    </div>
+    <div class="search-wrap">
+      <span class="search-ico"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 21 21"/></svg></span>
+      <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="搜索题干或术语，如 break-even" aria-label="搜索题干或术语">
+      <button type="button" class="search-clear" id="searchClear" aria-label="清空搜索">×</button>
+    </div>
+
+    <div class="range-card">
+      <div class="range-title"><span>跨章节范围选择</span><small>SL 连续范围</small></div>
+      <div class="range-row">
+        <select id="rangeFrom" aria-label="范围起点"></select>
+        <span>→</span>
+        <select id="rangeTo" aria-label="范围终点"></select>
+      </div>
+      <button type="button" class="range-apply" id="rangeApply">选中这段范围内的全部 SL 小节</button>
+      <div class="range-hint">例如从 <b>3.2</b> 到 <b>4.1</b>，会把中间所有 SL 小节一起选中，并自动跳过 HL only。</div>
+    </div>
+
+    <div class="selection-bar"><span><b id="selectedCount">0</b> 个知识点已选</span><button type="button" class="linkbtn" id="clearTopics" disabled>清空知识点</button></div>
+    <div id="topicTree" aria-label="Units and subtopics"></div>
+
+    <div class="side-progress"><span>已做进度</span><div class="bar"><i id="progressBar"></i></div><span id="progressText">0 / 403</span></div>
+    <div class="side-note"><strong>使用提示：</strong>点击 Unit 复选框可选整章；也可以点击单元名称切换整章。题目标签按你提供的 2022 牛津教材目录自动归类，并非 IB 官方分类，适合用来安排专项练习，做完请以评分标准为准。</div>
+  </aside>
+
+  <section class="results-pane" aria-label="筛选结果">
+    <div class="results-head">
+      <div class="results-count" id="resultCount"><strong>403</strong> 个题组</div>
+      <select id="sortSelect" aria-label="排序方式">
+        <option value="new">最新年份优先</option>
+        <option value="old">最早年份优先</option>
+        <option value="number">按题号排序</option>
+      </select>
+    </div>
+    <div class="active-filters" id="activeFilters" hidden></div>
+    <div class="result-list" id="resultList" aria-label="题组列表"></div>
+  </section>
+
+  <main class="detail-pane" id="detailPane" aria-label="题目和评分标准对照"></main>
+</section>
+
+<section class="library-view" id="libraryView" hidden>
+  <div class="library-inner">
+    <div class="lib-hero">
+      <span class="eyebrow">ARCHIVE · BUSINESS MANAGEMENT SL</span>
+      <h2>整卷与评分标准资料库</h2>
+      <p>这里保留英文 SL 历年原卷、评分标准，以及 Paper 1 共用的案例资料和考前材料。点击任意卡片即可打开原始 PDF；它们也是右侧题目对照页面的来源。</p>
+      <div class="lib-stats"><span class="lib-stat"><b id="libDocCount">185</b>份 PDF</span><span class="lib-stat"><b>75</b>套有评分标准的 SL 卷</span><span class="lib-stat"><b>2010–2025</b>16 个考试年</span><span class="lib-stat"><b>403</b>个可浏览题组</span></div>
+    </div>
+    <div class="lib-tools">
+      <div class="search-wrap lib-search">
+        <span class="search-ico"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 21 21"/></svg></span>
+        <input id="libSearch" type="search" autocomplete="off" placeholder="搜索年份、Paper、评分标准或案例…" aria-label="搜索资料库">
+      </div>
+      <div class="lib-filters" role="group" aria-label="资料类型">
+        <button type="button" class="lib-filter active" data-lib-kind="all">全部 <b>185</b></button>
+        <button type="button" class="lib-filter" data-lib-kind="paper">试卷 <b>76</b></button>
+        <button type="button" class="lib-filter" data-lib-kind="markscheme">评分标准 <b>76</b></button>
+        <button type="button" class="lib-filter" data-lib-kind="case">案例与考前材料 <b>33</b></button>
+      </div>
+    </div>
+    <div id="libList"></div>
+  </div>
+</section>
+
+<script src="data/qbank-data.js"></script>
+<script src="assets/explorer.js"></script>
+<script src="../_wrongbook/assets/wb-bridge.js" data-subject="bm"></script>
+</body>
+</html>

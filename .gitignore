@@ -50,3 +50,15 @@ Qbankmathaa/probe_coverage.py
 **/*.pyc
 **/.DS_Store
 **/Thumbs.db
+
+# 7. v1.0.0 增量：商管 SL、错题本、层次切换 UI、使用说明
+!Qbankbm/
+!Qbankbm/**
+!_wrongbook/
+!_wrongbook/**
+!_ui/
+!_ui/**
+!错题本使用说明.md
+# 错题本运行期产物不入库
+_wrongbook/store/
+_wrongbook/exports/
